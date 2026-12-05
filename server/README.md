@@ -26,6 +26,8 @@ Replace `USER` with your hPanel username (the `u123456789` part of your home pat
 
 Nothing else is needed. Every later run is a single small HTTPS request when nothing changed.
 
+5. **Auto-OCR data (optional, docs/AUTO_OCR.md).** Upload `import-ocr.php` next to `import.php`, add the three `ocr_*` lines of `import-config.sample.php` to `import-config.php`, and add a second cron job: type **PHP**, command `/home/USER/domains/tellidar.com/tellidar-mirror/import-ocr.php`, every 30 minutes (`7,37 * * * *`). It installs `tellidar-app/storage/auto_ocr.sqlite` (resumable download, sha256-checked, atomic rename); log: `storage/logs/auto-ocr-import.log`; `php import-ocr.php --status` shows what is installed.
+
 ## What each run does
 
 1. Takes a lock, so overlapping runs exit at once, and reads `index.json` from the latest GitHub release.

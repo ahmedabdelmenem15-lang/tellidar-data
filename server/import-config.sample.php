@@ -30,4 +30,12 @@ return [
 
     // true = keep off_mirror.sqlite.previous after a swap (needs one more database's worth of disk).
     'keep_previous' => false,
+
+    // ---- import-ocr.php (auto-OCR data, docs/AUTO_OCR.md) ----
+    // Fixed release tag "auto-ocr" of the same public repo (a pre-release, never "latest").
+    'ocr_index_url' => 'https://github.com/OWNER/tellidar-data/releases/download/auto-ocr/auto-ocr-index.json',
+    // Where the app's AutoOcrSource reads it (config 'auto_ocr.path' => 'auto' = storage/auto_ocr.sqlite).
+    'ocr_db_path' => '/home/USER/domains/tellidar.com/tellidar-app/storage/auto_ocr.sqlite',
+    // Refuse a new auto-OCR build with fewer than 50 % of the installed rows (truncated or broken run).
+    'ocr_min_ratio' => 0.5,
 ];
