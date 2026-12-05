@@ -86,6 +86,7 @@ jobs:
             --asset-base-url "https://github.com/$GITHUB_REPOSITORY/releases/download/mirror-$BUILD_ID/" \
             $EXTRA
           ls -la out out/parts
+          python -c "import json; m=json.load(open('out/manifest.json')); print('auto-OCR candidates:', json.dumps((m.get('ocr') or {}).get('stats'), indent=1))"
           df -h .
 
       - name: Upload guard report on failure
@@ -112,6 +113,10 @@ jobs:
           EOF
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --draft --title "Mirror $BUILD_ID" --notes-file notes.md
           gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" out/parts/*.gz out/manifest.json ATTRIBUTION.md
+          # Input of the auto-OCR workflow (auto-ocr.yml): products missing ingredients/nutrition that have a photo.
+          for f in out/ocr-candidates.jsonl.gz out/ocr-vocab.json.gz; do
+            if [ -f "$f" ]; then gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" "$f"; fi
+          done
           # index.json last: a release is only usable once its index is there.
           gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" out/index.json
           gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest

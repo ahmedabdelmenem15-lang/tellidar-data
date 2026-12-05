@@ -1,0 +1,128 @@
+# Tellidar auto-OCR: turns open pack photos of Open Food Facts family products that lack an
+# ingredient list (cosmetics, food) or a nutrition table (food) into "read automatically from the
+# pack photo, not checked by a person" data. Incremental: each run continues where the last one
+# stopped (state in the "auto-ocr" release), until every eligible product has been tried.
+#
+#   input   ocr-candidates.jsonl.gz + ocr-vocab.json.gz   (latest mirror release, weekly)
+#           auto-ocr-state.sqlite.gz                       (release "auto-ocr", previous run)
+#           barcodes Tellidar users looked up that came back incomplete (public list, barcodes only):
+#             https://tellidar.com/data/ocr-wanted.txt   (optional: a 404 or timeout is ignored)
+#   output  release "auto-ocr" (pre-release, never "latest"):
+#             tellidar-auto-ocr-<build>.sqlite.gz + auto-ocr-index.json   -> server/import-ocr.php
+#             auto-ocr-state.sqlite.gz                                     -> next run
+#
+# Rate rules (docs/AUTO_OCR.md): Open Food Facts photos are read from OFF's AWS open-data bucket
+# (its documented bulk channel); every request to an OFF-family server (Open Beauty Facts / Open Pet
+# Food Facts image servers, Robotoff) shares ONE budget of 15 requests/minute, one at a time.
+name: auto-ocr
+
+on:
+  schedule:
+    - cron: "17 1,7,13,19 * * *"   # every 6 hours; one run at a time (concurrency below)
+  workflow_dispatch:
+    inputs:
+      budget_minutes:
+        description: "Minutes of reading per run (the job stops itself well before GitHub's 6 h limit)"
+        default: "300"
+      host_rate:
+        description: "Max requests/minute to Open Food Facts family servers (images, Robotoff), in total"
+        default: "15"
+
+permissions:
+  contents: write   # release "auto-ocr"
+
+concurrency:
+  group: tellidar-auto-ocr
+  cancel-in-progress: false
+
+env:
+  MIRROR_USER_AGENT: "Tellidar-Mirror/1.0 (contact@tellidar.com)"
+  OCR_TAG: auto-ocr
+  WANTED_URL: https://tellidar.com/data/ocr-wanted.txt
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tesseract (fallback reader when no published OCR exists)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-ara tesseract-ocr-fra tesseract-ocr-deu \
+            tesseract-ocr-spa tesseract-ocr-ita tesseract-ocr-nld \
+            || echo "Tesseract not installed: published OCR text only"
+
+      - name: Inputs
+        id: inputs
+        run: |
+          mkdir -p in state out
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern 'ocr-candidates.jsonl.gz' --pattern 'ocr-vocab.json.gz' --dir in \
+            || true
+          if [ ! -s in/ocr-candidates.jsonl.gz ]; then
+            echo "No ocr-candidates.jsonl.gz on the latest mirror release yet (the next weekly full build makes it)."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if gh release download "$OCR_TAG" --repo "$GITHUB_REPOSITORY" --pattern 'auto-ocr-state.sqlite.gz' --dir state; then
+            gunzip -f state/auto-ocr-state.sqlite.gz
+          else
+            echo "first run: no previous state"
+          fi
+          if curl -fsS --max-time 60 --retry 2 -A "$MIRROR_USER_AGENT" "$WANTED_URL" -o in/wanted.txt; then
+            echo "$(wc -l < in/wanted.txt) scanned barcodes first"
+          else
+            echo "wanted list unavailable (404/timeout); continuing without it"
+            rm -f in/wanted.txt
+          fi
+          echo "BUILD_ID=$(date -u +%Y%m%d-%H%M)" >> "$GITHUB_ENV"
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+
+      - name: Read photos
+        if: steps.inputs.outputs.ready == 'true'
+        run: |
+          WANTED=""
+          if [ -s in/wanted.txt ]; then WANTED="--wanted in/wanted.txt"; fi
+          python ocr/auto_ocr.py \
+            --candidates in/ocr-candidates.jsonl.gz \
+            --vocab in/ocr-vocab.json.gz \
+            --state state/auto-ocr-state.sqlite \
+            --out-dir out \
+            --budget-minutes "${{ inputs.budget_minutes || '300' }}" \
+            --host-rate "${{ inputs.host_rate || '15' }}" \
+            --build-id "$BUILD_ID" \
+            --asset-base-url "https://github.com/$GITHUB_REPOSITORY/releases/download/$OCR_TAG/" \
+            $WANTED
+          ls -la out
+
+      - name: Publish
+        if: steps.inputs.outputs.ready == 'true'
+        run: |
+          if ! gh release view "$OCR_TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release create "$OCR_TAG" --repo "$GITHUB_REPOSITORY" --prerelease --latest=false --title "Auto-OCR data" \
+              --notes "Ingredient lists and nutrition values read automatically from product photos of Open Food Facts, Open Beauty Facts and Open Pet Food Facts (photos CC BY-SA 3.0; product data ODbL 1.0, see ATTRIBUTION.md). Not checked by a person. Updated by auto-ocr.yml."
+          fi
+          gh release upload "$OCR_TAG" --repo "$GITHUB_REPOSITORY" --clobber \
+            out/tellidar-auto-ocr-"$BUILD_ID".sqlite.gz out/auto-ocr-state.sqlite.gz ATTRIBUTION.md
+          # index last: the server only ever follows the index, so it never sees a half-uploaded file.
+          gh release upload "$OCR_TAG" --repo "$GITHUB_REPOSITORY" --clobber out/auto-ocr-index.json
+          # Keep the current data file and the previous one (a server may still be downloading it).
+          gh release view "$OCR_TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' \
+            | grep -E '^tellidar-auto-ocr-.*\.sqlite\.gz$' | sort | head -n -2 \
+            | while read -r a; do gh release delete-asset "$OCR_TAG" "$a" --repo "$GITHUB_REPOSITORY" --yes; done
+
+      - name: Run report
+        if: always() && steps.inputs.outputs.ready == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: auto-ocr-run-${{ env.BUILD_ID }}
+          path: out/auto-ocr-run.json
+          if-no-files-found: ignore
+          retention-days: 30
