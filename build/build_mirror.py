@@ -29,7 +29,9 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ocr"))
 import mirror_common as mc  # noqa: E402
+from ocr_candidates import CandidateCollector  # noqa: E402
 
 DB_NAME = "tellidar-mirror.sqlite"
 MAX_PART_GZ = int(1.9 * 1024 ** 3)       # hard limit per release asset (GitHub: < 2 GiB)
@@ -58,7 +60,7 @@ def sha256_file(path: str) -> str:
 
 
 def load_source(con: sqlite3.Connection, source: str, spec: str, fetched_at: int, keep_empty: bool, batch_size: int,
-                payload_encoding: str = "zlib") -> dict:
+                payload_encoding: str = "zlib", collector: CandidateCollector | None = None) -> dict:
     mc.log(f"[{source}] reading {spec}")
     ex = mc.Export(spec)
     stats = {"name": mc.SOURCES[source]["name"], "url": spec, "lines": 0, "kept": 0, "bad_code": 0,
@@ -78,6 +80,9 @@ def load_source(con: sqlite3.Connection, source: str, spec: str, fetched_at: int
             stats[why] = stats.get(why, 0) + 1
             continue
         stats["kept"] += 1
+        if collector is not None:
+            # Auto-OCR side output: products missing ingredients/nutrition that have a photo of them.
+            collector.observe(doc, source, row)
         if row["off_last_modified"] and row["off_last_modified"] > stats["max_last_modified"]:
             stats["max_last_modified"] = row["off_last_modified"]
         row["payload"] = mc.encode_payload(row["payload"], payload_encoding)
@@ -172,6 +177,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--asset-base-url", default="", help="URL prefix where the parts will be downloadable (release download URL)")
     ap.add_argument("--integrity", choices=["quick", "full", "none"], default="full")
     ap.add_argument("--keep-db", action="store_true", help="keep the uncompressed SQLite file after splitting")
+    ap.add_argument("--no-ocr-candidates", action="store_true",
+                    help="do not write ocr-candidates.jsonl.gz / ocr-vocab.json.gz (auto-OCR workflow input)")
     ap.add_argument("--payload", choices=mc.PAYLOAD_ENCODINGS, default="zlib",
                     help="payload storage: zlib-compressed JSON (default, about half the size) or plain JSON")
     args = ap.parse_args(argv)
@@ -206,14 +213,19 @@ def main(argv: list[str] | None = None) -> int:
     """)
     con.executescript(mc.SCHEMA_SQL)
     sources_meta: dict[str, dict] = {}
+    collector = None if args.no_ocr_candidates else CandidateCollector(args.out_dir)
     try:
         for source in mc.SOURCES:  # fixed priority order
             if source in specs:
-                sources_meta[source] = load_source(con, source, specs[source], now, args.keep_empty, args.batch, args.payload)
+                sources_meta[source] = load_source(con, source, specs[source], now, args.keep_empty, args.batch, args.payload,
+                                                   collector)
     except (OSError, EOFError, ValueError) as e:
         mc.log(f"INPUT ERROR: {e}")
         con.close()
         return 2
+    ocr_info = collector.finish() if collector is not None else None
+    if ocr_info:
+        mc.log(f"auto-OCR candidates: {json.dumps(ocr_info['stats'])}; vocabulary {ocr_info['vocab_words']}")
 
     mc.log("building full-text index")
     con.executescript(mc.FTS_SQL)
@@ -290,6 +302,7 @@ def main(argv: list[str] | None = None) -> int:
         "db": {"file": DB_NAME, "size": db_size, "sha256": db_sha},
         "parts": parts,
         "guard": guard_info,
+        "ocr": ocr_info,
     }
     with open(os.path.join(args.out_dir, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
