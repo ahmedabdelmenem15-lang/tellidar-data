@@ -39,3 +39,13 @@ Under ODbL you must:
 1. **Attribute.** Keep the notice above and link to the projects and to the ODbL.
 2. **Share alike.** Publish any database you derive from this one, if you use it publicly, under the ODbL.
 3. **Keep it open.** Do not lock it behind technical restrictions without also offering an unrestricted copy.
+
+## Auto-OCR files (`ocr-candidates.jsonl.gz`, `ocr-vocab.json.gz`, release `auto-ocr`)
+
+- `ocr-candidates.jsonl.gz` and `ocr-vocab.json.gz` are derived from the same exports as the mirror: they list products that lack an ingredient list or nutrition table but have a photo of it, and the words that appear in ingredient lists typed by contributors. They are covered by the **ODbL** like the mirror.
+- The `auto-ocr` release holds `tellidar-auto-ocr-<build>.sqlite.gz`: ingredient lists and nutrition values **read automatically from product photos** of Open Food Facts, Open Beauty Facts and Open Pet Food Facts. The text comes from the OCR results the projects publish with each photo (Google Cloud Vision JSON, on the image servers and in Open Food Facts' AWS open-data bucket `s3://openfoodfacts-images`), from Robotoff's `nutrient_extraction` predictions, or, when neither exists, from Tesseract run on the photo.
+  - The photos are licensed by their contributors under **Creative Commons Attribution-ShareAlike 3.0** (https://creativecommons.org/licenses/by-sa/3.0/). The text read from them is shared under the same licence, and the database under the **ODbL**. Every row keeps a link to the photo it was read from (`image_url`).
+  - **Nothing in it was checked by a person.** Tellidar shows it only to fill fields the open record lacks, labels it on every page, keeps those pages out of search engines, and never sends it back to the projects.
+  - The code that produced it is `ocr/` in this repository (not covered by the ODbL).
+
+> Ingredient lists and nutrition values read automatically from product photos of Open Food Facts, Open Beauty Facts and Open Pet Food Facts (CC BY-SA). Not checked by a person.

@@ -26,7 +26,8 @@ daily   build/delta.py                                     storage/off_mirror.sq
 | `server/import.php` + `server/README.md` | Hostinger cron importer and its exact setup |
 | `integration/MirrorSource.php`, `integration/app-integration.patch`, `INTEGRATION.md` | The small app change (for the app engineer) |
 | `tests/` | End-to-end tests on synthetic exports (`python3 tests/test_mirror.py`) and a scale benchmark |
-| `ATTRIBUTION.md` | ODbL notice, shipped in every release |
+| `ATTRIBUTION.md` | ODbL notice, shipped in every release (also covers the auto-OCR files) |
+| `ocr/` + `.github/workflows/auto-ocr.yml` + `server/import-ocr.php` | Auto-OCR: ingredient lists / nutrition tables read from open pack photos for products that lack them (labelled "not checked by a person"), release `auto-ocr`. See `docs/AUTO_OCR.md` in the main project |
 
 ## Licence obligations (read before publishing)
 
@@ -93,5 +94,6 @@ This is a summary for planning, not legal advice.
 
 ```
 python3 tests/test_mirror.py          # 14 end-to-end tests, about 3 s, needs python3 + php
+python3 tests/test_ocr.py             # 16 auto-OCR tests (extraction, gates, runner, importer), about 5 s; node optional
 python3 tests/bench_scale.py 200000   # optional scale benchmark
 ```
