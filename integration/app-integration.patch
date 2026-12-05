@@ -1,0 +1,492 @@
+diff -ruN -x storage -x '*.zip' pa/app/src/App.php pb/app/src/App.php
+--- a/app/src/App.php	2026-12-05 03:25:26.804892156 +0200
++++ b/app/src/App.php	2026-12-05 03:25:26.810910905 +0200
+@@ -13,6 +13,7 @@
+ use Tellidar\Controllers\SearchController;
+ use Tellidar\Controllers\SeoController;
+ use Tellidar\Data\FixtureSource;
++use Tellidar\Data\MirrorSource;
+ use Tellidar\Data\OffApiSource;
+ use Tellidar\Data\ProductRepository;
+ use Tellidar\Data\ProductSource;
+@@ -40,6 +41,8 @@
+     private ?AdditiveKb $additives = null;
+     private ?CosmeticKb $cosmetics = null;
+     private ?ProductRepository $products = null;
++    private ?MirrorSource $mirror = null;
++    private bool $mirrorChecked = false;
+     private ?RateLimiter $limiter = null;
+     public ?Request $request = null;
+ 
+@@ -135,9 +138,32 @@
+             $this->analyzer(),
+             (int) $this->config->get('off.cache_ttl_days', 30) * 86400,
+             (int) $this->config->get('off.not_found_ttl_hours', 168) * 3600,
++            $this->mirror(),
+         );
+     }
+ 
++    /** The local OFF/OBF mirror, or null when no mirror file is installed (or fixtures are used). */
++    public function mirror(): ?MirrorSource
++    {
++        if (!$this->mirrorChecked) {
++            $this->mirrorChecked = true;
++            $fixtures = $this->config->get('off.fixtures_dir');
++            if (!is_string($fixtures) || $fixtures === '') {
++                $path = $this->config->get('mirror.path');
++                $sources = $this->config->get('mirror.sources', ['off', 'obf']);
++                $this->mirror = MirrorSource::open(is_string($path) ? $path : null, is_array($sources) ? $sources : ['off', 'obf']);
++            }
++        }
++        return $this->mirror;
++    }
++
++    public function setMirror(?MirrorSource $m): void
++    {
++        $this->mirror = $m;
++        $this->mirrorChecked = true;
++        $this->products = null;
++    }
++
+     public function limiter(): RateLimiter
+     {
+         return $this->limiter ??= new RateLimiter($this->db(), $this->config->secret());
+diff -ruN -x storage -x '*.zip' pa/app/src/Controllers/SearchController.php pb/app/src/Controllers/SearchController.php
+--- a/app/src/Controllers/SearchController.php	2026-12-05 03:25:26.804546287 +0200
++++ b/app/src/Controllers/SearchController.php	2026-12-05 03:25:26.810595225 +0200
+@@ -49,7 +49,9 @@
+         $remote = [];
+         $remoteState = null;
+         $limited = false;
+-        if ($q !== '' && mb_strlen($q) >= 3 && $this->app->config->get('off.search_enabled')) {
++        // With the local mirror, search never needs the rate-limited OFF search API.
++        $mirrorSearch = $this->app->mirror() !== null && $this->app->config->get('mirror.search', true);
++        if ($q !== '' && mb_strlen($q) >= 3 && $this->app->config->get('off.search_enabled') && !$mirrorSearch) {
+             [$remote, $remoteState, $limited] = $this->remote($req, $q, array_map(static fn($r) => $r['product']->barcode, $local));
+         }
+ 
+diff -ruN -x storage -x '*.zip' pa/app/src/Data/MirrorSource.php pb/app/src/Data/MirrorSource.php
+--- a/app/src/Data/MirrorSource.php	1970-01-01 02:00:00.000000000 +0200
++++ b/app/src/Data/MirrorSource.php	2026-12-05 03:25:26.809981282 +0200
+@@ -0,0 +1,232 @@
++<?php
++declare(strict_types=1);
++
++namespace Tellidar\Data;
++
++/**
++ * Read-only access to the local Open Food Facts family mirror (storage/off_mirror.sqlite),
++ * built weekly by the tellidar-data GitHub workflow and kept fresh by mirror/server/import.php.
++ *
++ * Drop-in file for app/src/Data/ (see mirror/INTEGRATION.md). No dependency on other app classes.
++ *
++ *  - fetch()  : barcode lookup, same return shape as ProductSource::fetch(), plus 'unavailable'
++ *               when the file is missing/locked/corrupt (the caller then uses the live API).
++ *  - search() : FTS5 name/brand search, Arabic-normalised (alef/ya/ta-marbuta/hamza forms,
++ *               harakat, tatweel, Arabic-Indic digits) - the twin of mirror_common.normalize_text.
++ *
++ * The file is opened read-only and never switched to WAL: the importer swaps it with rename()
++ * and applies patches with a rollback journal.
++ */
++final class MirrorSource
++{
++    /** Same table as the app's off_products, plus fts_names/fts_brands. */
++    private const COLUMNS = 'barcode, source, payload, off_last_modified, fetched_at';
++
++    /** Arabic letter variants (fallback for hosts without intl; with intl NFD already handles hamza forms). */
++    private const AR_MAP = [
++        "\u{0640}" => '',
++        "\u{0622}" => "\u{0627}", "\u{0623}" => "\u{0627}", "\u{0625}" => "\u{0627}", "\u{0671}" => "\u{0627}",
++        "\u{0649}" => "\u{064A}", "\u{06CC}" => "\u{064A}",
++        "\u{0629}" => "\u{0647}",
++        "\u{0624}" => "\u{0648}", "\u{0626}" => "\u{064A}",
++        "\u{06A9}" => "\u{0643}",
++        "\u{0660}" => '0', "\u{0661}" => '1', "\u{0662}" => '2', "\u{0663}" => '3', "\u{0664}" => '4',
++        "\u{0665}" => '5', "\u{0666}" => '6', "\u{0667}" => '7', "\u{0668}" => '8', "\u{0669}" => '9',
++        "\u{06F0}" => '0', "\u{06F1}" => '1', "\u{06F2}" => '2', "\u{06F3}" => '3', "\u{06F4}" => '4',
++        "\u{06F5}" => '5', "\u{06F6}" => '6', "\u{06F7}" => '7', "\u{06F8}" => '8', "\u{06F9}" => '9',
++    ];
++
++    private ?\PDO $pdo = null;
++
++    /** @param list<string> $sources mirror sources the app is ready to display (default OFF + OBF) */
++    public function __construct(
++        private string $path,
++        private array $sources = ['off', 'obf'],
++        private int $busyMs = 2000,
++    ) {
++    }
++
++    /** null when no mirror file is installed (the app then behaves exactly as before). */
++    public static function open(?string $path, array $sources = ['off', 'obf']): ?self
++    {
++        if ($path === null || $path === '' || !is_file($path) || !is_readable($path)) {
++            return null;
++        }
++        return new self($path, $sources);
++    }
++
++    private function pdo(): \PDO
++    {
++        if ($this->pdo === null) {
++            $pdo = new \PDO('sqlite:' . $this->path, null, null, [
++                \PDO::ATTR_ERRMODE => \PDO::ERRMODE_EXCEPTION,
++                \PDO::ATTR_DEFAULT_FETCH_MODE => \PDO::FETCH_ASSOC,
++                \PDO::SQLITE_ATTR_OPEN_FLAGS => \PDO::SQLITE_OPEN_READONLY,
++            ]);
++            $pdo->exec('PRAGMA busy_timeout = ' . max(0, $this->busyMs));
++            $this->pdo = $pdo;
++        }
++        return $this->pdo;
++    }
++
++    /**
++     * @return array{status:'found',source:string,product:array<string,mixed>,barcode:string,last_modified:?int}
++     *        |array{status:'not_found'}|array{status:'unavailable'}
++     */
++    public function fetch(string $barcode): array
++    {
++        if (!preg_match('/^\d{8,14}$/', $barcode)) {
++            return ['status' => 'not_found'];
++        }
++        $candidates = [$barcode];
++        if (strlen($barcode) === 12) {
++            $candidates[] = '0' . $barcode;          // UPC-A stored as EAN-13
++        } elseif (strlen($barcode) === 13 && $barcode[0] === '0') {
++            $candidates[] = substr($barcode, 1);
++        }
++        try {
++            $stmt = $this->pdo()->prepare('SELECT ' . self::COLUMNS . " FROM off_products WHERE barcode = ? AND status = 'found'");
++            foreach ($candidates as $c) {
++                $stmt->execute([$c]);
++                $row = $stmt->fetch();
++                $stmt->closeCursor();
++                if (!$row || !in_array((string) $row['source'], $this->sources, true)) {
++                    continue;
++                }
++                $product = self::decodePayload($row['payload']);
++                if ($product === null) {
++                    continue;
++                }
++                $product['code'] = (string) $row['barcode'];
++                return [
++                    'status' => 'found',
++                    'source' => (string) $row['source'],
++                    'product' => $product,
++                    'barcode' => (string) $row['barcode'],
++                    'last_modified' => $row['off_last_modified'] !== null ? (int) $row['off_last_modified'] : null,
++                ];
++            }
++        } catch (\PDOException $e) {
++            error_log('Tellidar mirror unavailable: ' . $e->getMessage());
++            $this->pdo = null;
++            return ['status' => 'unavailable'];
++        }
++        return ['status' => 'not_found'];
++    }
++
++    /**
++     * Name/brand search. Best matches first; among the 200 best text matches, products with an
++     * image, ingredients and nutrition come first.
++     * @return list<array{barcode:string,source:string,product:array<string,mixed>}>
++     */
++    public function search(string $query, int $limit = 24): array
++    {
++        $match = self::ftsQuery($query);
++        if ($match === null) {
++            return [];
++        }
++        $limit = max(1, min(50, $limit));
++        $in = implode(',', array_fill(0, count($this->sources), '?'));
++        try {
++            $stmt = $this->pdo()->prepare(
++                "SELECT barcode, source, payload FROM (
++                    SELECT p.barcode, p.source, p.payload, p.has_image + p.has_ingredients + p.has_nutrition AS richness,
++                           bm25(off_products_fts, 4.0, 1.0) AS score
++                    FROM off_products_fts JOIN off_products p ON p.rowid = off_products_fts.rowid
++                    WHERE off_products_fts MATCH ? AND p.status = 'found' AND p.source IN ($in)
++                    ORDER BY score LIMIT 200
++                 ) ORDER BY richness DESC, score ASC LIMIT $limit"
++            );
++            $stmt->execute(array_merge([$match], $this->sources));
++            $out = [];
++            foreach ($stmt->fetchAll() as $r) {
++                $p = self::decodePayload($r['payload']);
++                if ($p !== null) {
++                    $p['code'] = (string) $r['barcode'];
++                    $out[] = ['barcode' => (string) $r['barcode'], 'source' => (string) $r['source'], 'product' => $p];
++                }
++            }
++            return $out;
++        } catch (\PDOException $e) {
++            error_log('Tellidar mirror search failed: ' . $e->getMessage());
++            $this->pdo = null;
++            return [];
++        }
++    }
++
++    /** Build id, build time, patches applied, row count (for an admin/status page). @return array<string,string> */
++    public function info(): array
++    {
++        try {
++            $rows = $this->pdo()->query('SELECT k, v FROM mirror_meta')->fetchAll();
++            $out = [];
++            foreach ($rows as $r) {
++                $out[(string) $r['k']] = (string) $r['v'];
++            }
++            return $out;
++        } catch (\PDOException) {
++            return [];
++        }
++    }
++
++    /**
++     * Stored payload -> the product array the app's Product class expects (API v2 field names).
++     * Payloads are zlib-compressed JSON (or plain JSON, which always starts with "{"); the 200 px
++     * front image URL is rebuilt from the 400 px one when the build left it out to save space.
++     * @return array<string,mixed>|null
++     */
++    public static function decodePayload(mixed $stored): ?array
++    {
++        if (!is_string($stored) || $stored === '') {
++            return null;
++        }
++        if ($stored[0] !== '{') {
++            $stored = @gzuncompress($stored);
++            if ($stored === false) {
++                return null;
++            }
++        }
++        $p = json_decode($stored, true);
++        if (!is_array($p)) {
++            return null;
++        }
++        $big = $p['image_front_url'] ?? null;
++        if (!isset($p['image_front_small_url']) && is_string($big) && str_ends_with($big, '.400.jpg')) {
++            $p['image_front_small_url'] = substr($big, 0, -8) . '.200.jpg';
++        }
++        return $p;
++    }
++
++    /** Search normaliser. MUST stay identical to build/mirror_common.py normalize_text(). */
++    public static function normalize(string $s): string
++    {
++        if ($s === '') {
++            return '';
++        }
++        $s = mb_convert_encoding($s, 'UTF-8', 'UTF-8'); // scrub invalid UTF-8 (preg /u would fail)
++        $intl = class_exists(\Normalizer::class);
++        if ($intl) {
++            $s = \Normalizer::normalize($s, \Normalizer::FORM_KC) ?: $s;
++        }
++        $s = mb_strtolower($s, 'UTF-8');
++        if ($intl) {
++            $s = \Normalizer::normalize($s, \Normalizer::FORM_D) ?: $s;
++        }
++        $s = preg_replace('/\p{Mn}+/u', '', $s) ?? '';
++        $s = strtr($s, self::AR_MAP);
++        $s = preg_replace('/[^\p{L}\p{N}]+/u', ' ', $s) ?? '';
++        return trim(preg_replace('/ {2,}/', ' ', $s) ?? '');
++    }
++
++    /** FTS5 MATCH expression: every word must match, as a prefix when it has 2+ letters. */
++    public static function ftsQuery(string $q, int $maxTerms = 8): ?string
++    {
++        $norm = self::normalize($q);
++        if ($norm === '') {
++            return null;
++        }
++        $terms = array_slice(explode(' ', $norm), 0, $maxTerms);
++        // Terms contain only letters and digits (no quotes), so quoting them is safe.
++        return implode(' ', array_map(static fn(string $t) => mb_strlen($t) >= 2 ? '"' . $t . '"*' : '"' . $t . '"', $terms));
++    }
++}
+diff -ruN -x storage -x '*.zip' pa/app/src/Data/ProductRepository.php pb/app/src/Data/ProductRepository.php
+--- a/app/src/Data/ProductRepository.php	2026-12-05 03:25:26.803993452 +0200
++++ b/app/src/Data/ProductRepository.php	2026-12-05 03:25:26.810091675 +0200
+@@ -28,9 +28,28 @@
+         private Analyzer $analyzer,
+         private int $ttlSeconds = 30 * 86400,
+         private int $notFoundTtlSeconds = 7 * 86400,
++        private ?MirrorSource $mirror = null,
+     ) {
+     }
+ 
++    /**
++     * The local mirror's copy of a barcode, stored in the cache like an upstream answer.
++     * Costs no upstream request (and no rate-limit budget). null = not in the mirror / no mirror.
++     */
++    private function fromMirror(string $barcode, int $now): ?Product
++    {
++        if ($this->mirror === null) {
++            return null;
++        }
++        $m = $this->mirror->fetch($barcode);
++        if ($m['status'] !== 'found') {
++            return null; // not_found or unavailable: the caller asks upstream as before
++        }
++        $product = new Product($m['barcode'], $m['source'], $m['product'], $now);
++        $this->store($product);
++        return $product;
++    }
++
+     /** Cached product only (never calls upstream). */
+     public function cached(string $barcode): ?Product
+     {
+@@ -71,6 +90,10 @@
+             }
+         }
+ 
++        if (($fromMirror = $this->fromMirror($barcode, $now)) !== null) {
++            return ['status' => self::LOOKUP_FOUND, 'product' => $fromMirror];
++        }
++
+         $stale = ($row && $row['status'] === 'found') ? $this->hydrate($row) : null;
+         if (!$mayFetch()) {
+             return $stale
+@@ -139,6 +162,10 @@
+                 $this->db->run('DELETE FROM tl_refresh_queue WHERE barcode = ?', [$code]);
+                 continue;
+             }
++            if ($this->fromMirror($code, time()) !== null) {
++                $this->db->run('DELETE FROM tl_refresh_queue WHERE barcode = ?', [$code]);
++                continue;
++            }
+             if (!$mayFetch()) {
+                 break;
+             }
+@@ -258,7 +285,26 @@
+              LIMIT " . max(1, min(50, $limit)),
+             ['q1' => $like, 'q2' => $like, 'q3' => $like, 'q4' => $like]
+         );
+-        return array_map(fn($r) => ['product' => $this->hydrate($r), 'score' => $r['tl_score'] !== null ? (int) $r['tl_score'] : null], $rows);
++        $out = array_map(fn($r) => ['product' => $this->hydrate($r), 'score' => $r['tl_score'] !== null ? (int) $r['tl_score'] : null], $rows);
++        $limit = max(1, min(50, $limit));
++        if ($this->mirror !== null && count($out) < $limit) {
++            // Then the local mirror (full-text, Arabic-normalised), skipping what the cache already showed.
++            $seen = [];
++            foreach ($out as $r) {
++                $seen[$r['product']->barcode] = true;
++            }
++            foreach ($this->mirror->search($q, $limit) as $m) {
++                if (isset($seen[$m['barcode']])) {
++                    continue;
++                }
++                $score = $this->db->scalar('SELECT score FROM tl_scores WHERE barcode = ?', [$m['barcode']]);
++                $out[] = ['product' => new Product($m['barcode'], $m['source'], $m['product'], time()), 'score' => $score !== null ? (int) $score : null];
++                if (count($out) >= $limit) {
++                    break;
++                }
++            }
++        }
++        return $out;
+     }
+ 
+     /** Barcodes for sitemaps: only indexable products. @return list<array{barcode:string,lastmod:int}> */
+diff -ruN -x storage -x '*.zip' pa/app/src/Support/Config.php pb/app/src/Support/Config.php
+--- a/app/src/Support/Config.php	2026-12-05 03:25:26.804736433 +0200
++++ b/app/src/Support/Config.php	2026-12-05 03:25:26.810784128 +0200
+@@ -78,6 +78,16 @@
+                 // When set, products are read from <dir>/<barcode>.json instead of the network.
+                 'fixtures_dir' => null,
+             ],
++            // Local copy of the Open Food Facts family (installed by the mirror cron job, see
++            // mirror/server/README.md). No file = feature off, the app works exactly as before.
++            'mirror' => [
++                'path' => $root . '/storage/off_mirror.sqlite',
++                // Only sources the app can display. Add 'opff' / 'opf' after Product::kind() and the
++                // CSP img-src handle pet food / other products.
++                'sources' => ['off', 'obf'],
++                // Name search from the mirror instead of the rate-limited OFF search API.
++                'search' => true,
++            ],
+             'rate_limit' => [
+                 'lookups_per_minute' => 15,
+                 'lookups_per_day' => 300,
+diff -ruN -x storage -x '*.zip' pa/app/tests/unit/MirrorTest.php pb/app/tests/unit/MirrorTest.php
+--- a/app/tests/unit/MirrorTest.php	1970-01-01 02:00:00.000000000 +0200
++++ b/app/tests/unit/MirrorTest.php	2026-12-05 03:25:26.812832470 +0200
+@@ -0,0 +1,83 @@
++<?php
++declare(strict_types=1);
++
++use Tellidar\Data\FixtureSource;
++use Tellidar\Data\MirrorSource;
++
++/** Builds a tiny mirror file shaped like the one tellidar-data publishes (schema 1). */
++function mirror_fixture(): string
++{
++    $path = sys_get_temp_dir() . '/tellidar-mirror-test-' . bin2hex(random_bytes(4)) . '.sqlite';
++    $pdo = new PDO('sqlite:' . $path, null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]);
++    $pdo->exec("CREATE TABLE off_products (barcode TEXT NOT NULL, source TEXT NOT NULL DEFAULT 'off', status TEXT NOT NULL DEFAULT 'found',
++        product_name TEXT, product_name_ar TEXT, product_name_en TEXT, brands TEXT, main_category TEXT, image_url TEXT,
++        has_ingredients INTEGER NOT NULL DEFAULT 0, has_nutrition INTEGER NOT NULL DEFAULT 0, has_image INTEGER NOT NULL DEFAULT 0,
++        off_last_modified INTEGER, payload TEXT, fetched_at INTEGER NOT NULL, fts_names TEXT NOT NULL DEFAULT '', fts_brands TEXT NOT NULL DEFAULT '')");
++    $pdo->exec('CREATE UNIQUE INDEX idx_off_products_barcode ON off_products (barcode)');
++    $pdo->exec('CREATE TABLE mirror_meta (k TEXT PRIMARY KEY, v TEXT)');
++    $pdo->exec("CREATE VIRTUAL TABLE off_products_fts USING fts5(fts_names, fts_brands, content='off_products', content_rowid='rowid', tokenize='unicode61 remove_diacritics 2')");
++    $rows = [
++        ['6221007099991', 'off', ['product_name_ar' => 'الحليب المراعى', 'product_name_en' => 'Almarai milk', 'brands' => 'المراعي', 'lang' => 'ar',
++            'categories_tags' => ['en:milks'], 'ingredients_text_ar' => 'حليب بقري',
++            'nutriments' => ['energy-kcal_100g' => 61, 'proteins_100g' => 3.2, 'sugars_100g' => 4.7, 'saturated-fat_100g' => 2.1, 'salt_100g' => 0.1, 'fat_100g' => 3.3],
++            'image_front_url' => 'https://images.openfoodfacts.org/images/products/622/100/709/9991/front_ar.5.400.jpg']],
++        ['3600523699992', 'obf', ['product_type' => 'beauty', 'product_name_ar' => 'كريم مرطب', 'brands' => 'Nivea', 'ingredients_text' => 'AQUA, GLYCERIN']],
++    ];
++    $ins = $pdo->prepare('INSERT INTO off_products (barcode, source, product_name, product_name_ar, brands, payload, fetched_at, off_last_modified, fts_names, fts_brands) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)');
++    foreach ($rows as [$code, $src, $p]) {
++        $names = MirrorSource::normalize(implode(' ', array_filter([$p['product_name'] ?? '', $p['product_name_ar'] ?? '', $p['product_name_en'] ?? ''])));
++        $names .= ' ' . preg_replace('/(^| )ال(\S{2,})/u', '$1$2', $names); // article-less forms, like the build
++        $ins->bindValue(1, $code);
++        $ins->bindValue(2, $src);
++        $ins->bindValue(3, $p['product_name'] ?? null);
++        $ins->bindValue(4, $p['product_name_ar'] ?? null);
++        $ins->bindValue(5, $p['brands'] ?? null);
++        $ins->bindValue(6, gzcompress(json_encode($p + ['code' => $code], JSON_UNESCAPED_UNICODE)), PDO::PARAM_LOB);
++        $ins->bindValue(7, 1);
++        $ins->bindValue(8, 1796000000);
++        $ins->bindValue(9, $names);
++        $ins->bindValue(10, MirrorSource::normalize($p['brands'] ?? ''));
++        $ins->execute();
++    }
++    $pdo->exec("INSERT INTO off_products_fts(off_products_fts) VALUES ('rebuild')");
++    $pdo->exec("INSERT INTO mirror_meta (k, v) VALUES ('build_id', 'test'), ('applied_seq', '0')");
++    return $path;
++}
++
++test('MIRROR-1 a barcode in the mirror is served without any upstream request or rate-limit budget', function () {
++    $app = test_app();
++    $src = new FixtureSource(TELLIDAR_ROOT . '/tests/fixtures/off');
++    $app->setSource($src);
++    $app->setMirror(MirrorSource::open(mirror_fixture()));
++    $res = $app->products()->lookup('6221007099991', static fn() => false); // budget exhausted
++    eq('found', $res['status']);
++    eq(0, $src->fetchCount, 'no upstream call');
++    eq('الحليب المراعى', $res['product']->name('ar'));
++    ok($res['product']->hasNutrition() && $res['product']->hasImage());
++    eq('https://images.openfoodfacts.org/images/products/622/100/709/9991/front_ar.5.200.jpg', $res['product']->imageSmallUrl());
++    ok($app->products()->cached('6221007099991') !== null, 'stored in the cache like an upstream answer');
++    eq('beauty', $app->products()->lookup('3600523699992', static fn() => false)['product']->kind());
++});
++
++test('MIRROR-2 a barcode missing from the mirror still goes upstream; no mirror file = old behaviour', function () {
++    $app = test_app();
++    $src = new FixtureSource(TELLIDAR_ROOT . '/tests/fixtures/off');
++    $app->setSource($src);
++    $app->setMirror(MirrorSource::open(mirror_fixture()));
++    $app->products()->lookup('9999999999994', static fn() => true);
++    eq(1, $src->fetchCount);
++    ok(MirrorSource::open('/nonexistent/off_mirror.sqlite') === null);
++    ok(test_app()->mirror() === null, 'fixtures mode never opens a mirror');
++});
++
++test('MIRROR-3 search uses the mirror (Arabic-normalised) and never the OFF search API', function () {
++    $app = test_app();
++    $src = new FixtureSource(TELLIDAR_ROOT . '/tests/fixtures/off');
++    $app->setSource($src);
++    $app->setMirror(MirrorSource::open(mirror_fixture()));
++    $local = $app->products()->searchLocal('حليب المراعي');
++    eq(['6221007099991'], array_map(static fn($r) => $r['product']->barcode, $local));
++    $body = $app->handle(request('GET', '/ar/search', ['q' => 'كريم']))->body;
++    contains('/ar/p/3600523699992', $body);
++    eq(['food' => 0, 'beauty' => 0], $src->searchCount, 'no upstream search');
++});
