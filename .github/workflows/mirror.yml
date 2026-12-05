@@ -1,0 +1,168 @@
+# Tellidar product mirror: weekly full build + daily delta patch, published as GitHub Releases.
+#
+# Lives in a PUBLIC repository (free, unlimited Actions minutes on standard runners), e.g.
+# github.com/OWNER/tellidar-data, whose root is the contents of this mirror/ folder.
+#
+#   weekly (Sunday)  full:  4 JSONL exports -> tellidar-mirror.sqlite -> gzipped parts
+#                           -> new release "mirror-<build_id>" (made "latest" only when complete)
+#   daily            delta: official delta files -> patch-<build>-<seq>.jsonl.gz
+#                           -> appended to the latest release, index.json replaced
+#
+# The Hostinger cron job (server/import.php) only ever reads
+#   https://github.com/OWNER/tellidar-data/releases/latest/download/index.json
+name: mirror
+
+on:
+  schedule:
+    - cron: "23 2 * * 0"    # full build, Sundays 02:23 UTC
+    - cron: "41 5 * * *"    # delta patch, every day 05:41 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = rebuild everything, delta = daily patch only"
+        type: choice
+        options: [delta, full]
+        default: delta
+      allow_drop:
+        description: "Publish a full build even if row counts dropped more than 5% (only after checking why)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # create releases and upload assets with GITHUB_TOKEN
+  actions: write    # the delta job may start a full build (workflow_dispatch) after a gap
+
+concurrency:
+  group: tellidar-mirror   # never run a full build and a delta at the same time
+  cancel-in-progress: false
+
+env:
+  MIRROR_USER_AGENT: "Tellidar-Mirror/1.0 (contact@tellidar.com)"
+  KEEP_RELEASES: "3"
+
+jobs:
+  full:
+    if: >-
+      (github.event_name == 'schedule' && github.event.schedule == '23 2 * * 0') ||
+      (github.event_name == 'workflow_dispatch' && inputs.mode == 'full')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Speed-up (optional) and self-test
+        run: |
+          pip install --quiet "orjson>=3.9" || echo "orjson not installed, using json"
+          python -c "import sqlite3; c=sqlite3.connect(':memory:'); c.execute('create virtual table t using fts5(a)'); print('SQLite', sqlite3.sqlite_version, 'FTS5 ok')"
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h .
+
+      - name: Previous manifest (truncated-export guard)
+        run: |
+          mkdir -p prev
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern manifest.json --dir prev \
+            || echo "no previous release: first build (absolute floors still apply)"
+
+      - name: Build
+        run: |
+          BUILD_ID=$(date -u +%Y%m%d-%H%M)
+          echo "BUILD_ID=$BUILD_ID" >> "$GITHUB_ENV"
+          EXTRA=""
+          if [ "${{ inputs.allow_drop }}" = "true" ]; then EXTRA="--allow-drop"; fi
+          python build/build_mirror.py \
+            --out-dir out \
+            --build-id "$BUILD_ID" \
+            --previous-manifest prev/manifest.json \
+            --min-rows off=2500000 --min-rows obf=40000 --min-rows opf=20000 --min-rows opff=8000 \
+            --asset-base-url "https://github.com/$GITHUB_REPOSITORY/releases/download/mirror-$BUILD_ID/" \
+            $EXTRA
+          ls -la out out/parts
+          df -h .
+
+      - name: Upload guard report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: guard-report
+          path: out/guard-failed.json
+          if-no-files-found: ignore
+
+      - name: Publish release
+        run: |
+          TAG="mirror-$BUILD_ID"
+          python - <<'EOF' > notes.md
+          import json
+          m = json.load(open("out/manifest.json"))
+          print(f"Tellidar product mirror, build {m['build_id']} ({m['built_at']}).\n")
+          print("Contains data from Open Food Facts, Open Beauty Facts, Open Pet Food Facts and Open Products Facts,")
+          print("available under the Open Database License (ODbL). See ATTRIBUTION.md.\n")
+          print("| source | rows | export last modified |\n|---|---|---|")
+          for s, v in m["sources"].items():
+              print(f"| {v['name']} | {v['rows']:,} | {v.get('export_last_modified')} |")
+          print(f"\nTotal rows: {m['total_rows']:,}. Join the parts in order (each is a separate gzip file) to rebuild tellidar-mirror.sqlite.")
+          EOF
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --draft --title "Mirror $BUILD_ID" --notes-file notes.md
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" out/parts/*.gz out/manifest.json ATTRIBUTION.md
+          # index.json last: a release is only usable once its index is there.
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" out/index.json
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest
+
+      - name: Prune old releases
+        run: |
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 100 --json tagName,createdAt \
+            --jq '[.[] | select(.tagName | startswith("mirror-"))] | sort_by(.createdAt) | reverse | .[(env.KEEP_RELEASES | tonumber):] | .[].tagName' \
+          | while read -r tag; do
+              echo "deleting $tag"
+              gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag
+            done
+
+  delta:
+    if: >-
+      (github.event_name == 'schedule' && github.event.schedule == '41 5 * * *') ||
+      (github.event_name == 'workflow_dispatch' && inputs.mode == 'delta')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Current index
+        run: |
+          mkdir -p current
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern index.json --dir current
+          python -c "import json; i=json.load(open('current/index.json')); print(i['release_tag'], len(i['patches']), 'patches')"
+
+      - name: Build patch
+        id: patch
+        run: |
+          set +e
+          python build/delta.py --index current/index.json --out-dir out
+          rc=$?
+          set -e
+          if [ $rc -eq 4 ]; then
+            echo "Deltas no longer reach the last build: starting a full build."
+            gh workflow run mirror.yml --repo "$GITHUB_REPOSITORY" -f mode=full
+            exit 0
+          fi
+          exit $rc
+
+      - name: Publish patch
+        run: |
+          if [ ! -f out/index.json ]; then echo "nothing new today"; exit 0; fi
+          TAG=$(python -c "import json; print(json.load(open('current/index.json'))['release_tag'])")
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" out/patch-*.jsonl.gz out/patch-*.json
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" out/index.json --clobber
