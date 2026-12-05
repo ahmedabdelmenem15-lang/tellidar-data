@@ -1,0 +1,251 @@
+{
+ "ingredients": [
+  {
+   "id": "beauty_en_nivea",
+   "kind": "beauty",
+   "lang": "de",
+   "expect": "ok",
+   "text": "NIVEA\nSoft\nIngredients: Aqua, Paraffinum Liquidum, Cera Microcristallina, Glycerin,\nLanolin Alcohol (Eucerit®), Paraffin, Panthenol, Magnesium\nSulfate, Decyl Oleate, Octyldodecanol, Aluminum Stearates,\nCitric Acid, Magnesium Stearate, Limonene, Geraniol,\nHydroxycitronellal, Linalool, Citronellol, Benzyl Alcohol,\nAlpha-Isomethyl Ionone, Parfum.\nBeiersdorf AG, D-20245 Hamburg\nMade in Germany\nPAO 12M",
+   "starts": "Aqua, Paraffinum Liquidum",
+   "ends": "Alpha-Isomethyl Ionone, Parfum"
+  },
+  {
+   "id": "beauty_fr_cream",
+   "kind": "beauty",
+   "lang": "fr",
+   "expect": "ok",
+   "text": "Mode d'emploi : appliquer matin et soir sur le visage.\nINGRÉDIENTS : AQUA / WATER, GLYCERIN, CETEARYL ALCOHOL, CAPRYLIC/CAPRIC TRIGLYCERIDE, BUTYROSPERMUM PARKII BUTTER, GLYCERYL STEARATE, PHENOXYETHANOL, XANTHAN GUM, TOCOPHEROL, PARFUM / FRAGRANCE.\nFabriqué en France - 50 ml",
+   "starts": "AQUA / WATER",
+   "ends": "PARFUM / FRAGRANCE"
+  },
+  {
+   "id": "beauty_de_shampoo",
+   "kind": "beauty",
+   "lang": "de",
+   "expect": "ok",
+   "text": "Inhaltsstoffe: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Sodium Chloride, Parfum, Citric Acid, Sodium Benzoate, Polyquaternium-10, Limonene\nAnwendung: Ins nasse Haar einmassieren und ausspülen.",
+   "starts": "Aqua, Sodium Laureth Sulfate",
+   "ends": "Polyquaternium-10, Limonene"
+  },
+  {
+   "id": "beauty_ar_heading_latin_inci",
+   "kind": "beauty",
+   "lang": "ar",
+   "expect": "ok",
+   "text": "كريم مرطب\nالمكونات: Aqua, Glycerin, Cetearyl Alcohol, Paraffinum Liquidum, Dimethicone, Phenoxyethanol, Parfum, Ethylhexylglycerin\nللاستعمال الخارجي فقط\nصنع في مصر",
+   "starts": "Aqua, Glycerin",
+   "ends": "Parfum, Ethylhexylglycerin"
+  },
+  {
+   "id": "beauty_no_heading",
+   "kind": "beauty",
+   "lang": "it",
+   "expect": "ok",
+   "text": "Hydra\nAqua, Glycerin, Isopropyl Myristate, Cetyl Alcohol, Stearic Acid, Dimethicone, Carbomer, Sodium Hydroxide, Methylparaben, Parfum\nMade in Italy",
+   "starts": "Aqua, Glycerin",
+   "ends": "Methylparaben, Parfum"
+  },
+  {
+   "id": "beauty_ar_script",
+   "kind": "beauty",
+   "lang": "ar",
+   "expect": "reject",
+   "text": "المكونات: ماء، جليسرين، كحول سيتيريل، بارافين، عطر، فينوكسي إيثانول"
+  },
+  {
+   "id": "beauty_garbage",
+   "kind": "beauty",
+   "lang": "en",
+   "expect": "reject",
+   "text": "Ingredients: lk3j fj#q, qpxz wrrt, zzkq plo, mmnb vvc, xxw, trrp"
+  },
+  {
+   "id": "beauty_front_only",
+   "kind": "beauty",
+   "lang": "fr",
+   "expect": "reject",
+   "text": "GARNIER\nUltra Doux\nShampooing\nAvocat & Karité\n250 ml\nNutrition intense"
+  },
+  {
+   "id": "food_fr_spread",
+   "kind": "food",
+   "lang": "fr",
+   "expect": "ok",
+   "out_lang": "fr",
+   "text": "NUTELLA\nIngrédients : sucre, huile de palme, NOISETTES 13%, cacao maigre 7,4%, LAIT écrémé en poudre 6,6%, LACTOSERUM en poudre, émulsifiants : lécithines [SOJA], vanilline. Sans gluten\nA conserver à l'abri de la chaleur",
+   "starts": "sucre, huile de palme",
+   "ends": "vanilline"
+  },
+  {
+   "id": "food_en_us",
+   "kind": "food",
+   "lang": "en",
+   "expect": "ok",
+   "out_lang": "en",
+   "text": "INGREDIENTS: ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON,\nTHIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, SOYBEAN OIL,\nHIGH FRUCTOSE CORN SYRUP, LEAVENING (BAKING SODA), SALT, DEXTROSE,\nCORNSTARCH, ARTIFICIAL FLAVOR. CONTAINS: WHEAT, SOY.\nDISTRIBUTED BY ACME FOODS",
+   "starts": "ENRICHED FLOUR (WHEAT FLOUR",
+   "ends": "ARTIFICIAL FLAVOR"
+  },
+  {
+   "id": "food_ar_biscuit",
+   "kind": "food",
+   "lang": "ar",
+   "expect": "ok",
+   "out_lang": "ar",
+   "text": "بسكويت\nالمكونات: دقيق القمح، سكر، زيت نباتي (نخيل)، حليب بودرة، ملح، مستحلب (ليسيثين الصويا)، منكهات طبيعية مطابقة. يحفظ في مكان بارد وجاف\nتاريخ الإنتاج",
+   "starts": "دقيق القمح، سكر",
+   "ends": "منكهات طبيعية مطابقة"
+  },
+  {
+   "id": "food_de_biscuit",
+   "kind": "food",
+   "lang": "de",
+   "expect": "ok",
+   "out_lang": "de",
+   "text": "Zutaten: Weizenmehl, Zucker, Palmfett, Kakaopulver 4%, Glukosesirup, Salz, Backtriebmittel: Natriumcarbonate, Emulgator: Lecithine (Soja). Kann Spuren von Haselnüssen enthalten.\nNährwerte pro 100 g",
+   "starts": "Weizenmehl, Zucker",
+   "ends": "Emulgator: Lecithine (Soja)"
+  },
+  {
+   "id": "food_multilingual_fr_product",
+   "kind": "food",
+   "lang": "fr",
+   "expect": "ok",
+   "out_lang": "fr",
+   "text": "Zutaten: Weizenmehl, Zucker, Salz. Ingrédients : farine de blé, sucre, sel. Ingredients: wheat flour, sugar, salt.",
+   "starts": "farine de blé",
+   "ends": "sucre, sel"
+  },
+  {
+   "id": "food_multilingual_de_product",
+   "kind": "food",
+   "lang": "de",
+   "expect": "ok",
+   "out_lang": "en",
+   "text": "Zutaten: Weizenmehl, Zucker, Salz. Ingrédients : farine de blé, sucre, sel. Ingredients: wheat flour, sugar, salt.",
+   "starts": "wheat flour",
+   "ends": "sugar, salt"
+  },
+  {
+   "id": "food_garbage",
+   "kind": "food",
+   "lang": "en",
+   "expect": "reject",
+   "text": "INGREDIENTS: SUGAR, W3H%AT FL0UR, QXZPLM, RTTKV, OOIUY, ZZRRT, KKLM"
+  },
+  {
+   "id": "food_front_nutella",
+   "kind": "food",
+   "lang": "fr",
+   "expect": "reject",
+   "text": "nutella\nFERRERO\n150\n339XJ\n81kcal\n100g\n2278 kJ/546\n31617"
+  }
+ ],
+ "vocab": {
+  "food": "sucre huile palme noisettes cacao maigre lait ecreme poudre lactoserum emulsifiants lecithines soja vanilline farine ble sel enriched flour wheat niacin reduced iron thiamine mononitrate riboflavin folic acid sugar soybean oil high fructose corn syrup leavening baking soda salt dextrose cornstarch artificial flavor weizenmehl zucker palmfett kakaopulver glukosesirup salz backtriebmittel natriumcarbonate emulgator lecithine دقيق القمح سكر زيت نباتي نخيل حليب بودره ملح مستحلب ليسيثين الصويا منكهات طبيعيه مطابقه",
+  "beauty": "eucerit stearates alpha isomethyl ionone triglyceride caprylic"
+ },
+ "nutrition": [
+  {
+   "id": "eu_two_columns",
+   "expect": "ok",
+   "basis": "100",
+   "values": {
+    "energy_kj": 2252,
+    "energy_kcal": 539,
+    "fat": 30.9,
+    "saturated_fat": 10.6,
+    "carbohydrates": 57.5,
+    "sugars": 56.3,
+    "fiber": 3.1,
+    "proteins": 6.3,
+    "salt": 0.107
+   },
+   "text": "Nutrition information\nTypical values per 100g per portion (30g)\nEnergy 2252kJ / 539kcal 676kJ / 162kcal\nFat 30.9g 9.3g\nof which saturates 10.6g 3.2g\nCarbohydrate 57.5g 17.3g\nof which sugars 56.3g 16.9g\nFibre 3.1g 0.9g\nProtein 6.3g 1.9g\nSalt 0.107g 0.032g"
+  },
+  {
+   "id": "us_nutrition_facts",
+   "expect": "ok",
+   "basis": "serving",
+   "values": {
+    "energy_kcal": 418.2,
+    "fat": 14.545,
+    "saturated_fat": 1.818,
+    "carbohydrates": 67.273,
+    "fiber": 7.273,
+    "sugars": 21.818,
+    "proteins": 5.455,
+    "salt": 0.727
+   },
+   "text": "Nutrition Facts\n8 servings per container\nServing size 2/3 cup (55g)\nAmount per serving\nCalories 230\n% Daily Value*\nTotal Fat 8g 10%\nSaturated Fat 1g 5%\nTrans Fat 0g\nCholesterol 0mg 0%\nSodium 160mg 7%\nTotal Carbohydrate 37g 13%\nDietary Fiber 4g 14%\nTotal Sugars 12g\nIncludes 10g Added Sugars 20%\nProtein 3g"
+  },
+  {
+   "id": "fr_pour_100g",
+   "expect": "ok",
+   "basis": "100",
+   "values": {
+    "energy_kj": 1960,
+    "energy_kcal": 467,
+    "fat": 17,
+    "saturated_fat": 8.2,
+    "carbohydrates": 70,
+    "sugars": 25,
+    "fiber": 2.5,
+    "proteins": 6.5,
+    "salt": 0.6
+   },
+   "text": "Valeurs nutritionnelles pour 100 g\nEnergie 1960 kJ\n467 kcal\nMatières grasses 17 g\ndont acides gras saturés 8,2 g\nGlucides 70 g\ndont sucres 25 g\nFibres alimentaires 2,5 g\nProtéines 6,5 g\nSel 0,6 g"
+  },
+  {
+   "id": "ar_100g",
+   "expect": "ok",
+   "basis": "100",
+   "values": {
+    "energy_kj": 1850,
+    "energy_kcal": 442,
+    "fat": 18,
+    "saturated_fat": 9,
+    "carbohydrates": 63,
+    "sugars": 30,
+    "proteins": 6,
+    "salt": 0.5
+   },
+   "text": "القيمة الغذائية لكل 100 جم\nالطاقة 1850 كيلوجول\n442 كيلو كالوري\nدهون 18 جم\nدهون مشبعة 9 جم\nكربوهيدرات 63 جم\nسكريات 30 جم\nبروتين 6 جم\nملح 0.5 جم"
+  },
+  {
+   "id": "de_pro_100g",
+   "expect": "ok",
+   "basis": "100",
+   "values": {
+    "energy_kj": 1500,
+    "energy_kcal": 357,
+    "fat": 3.5,
+    "saturated_fat": 0.5,
+    "carbohydrates": 70,
+    "sugars": 4,
+    "fiber": 3,
+    "proteins": 11,
+    "salt": 1.2
+   },
+   "text": "Nährwerte pro 100 g\nBrennwert 1500 kJ / 357 kcal\nFett 3,5 g\ndavon gesättigte Fettsäuren 0,5 g\nKohlenhydrate 70 g\ndavon Zucker 4 g\nBallaststoffe 3 g\nEiweiß 11 g\nSalz 1,2 g"
+  },
+  {
+   "id": "implausible_energy",
+   "expect": "reject",
+   "reason": "implausible",
+   "text": "Nutrition per 100g\nEnergy 2000kJ / 478kcal\nFat 1g\nof which saturates 0.5g\nCarbohydrate 10g\nof which sugars 5g\nProtein 2g\nSalt 0.1g"
+  },
+  {
+   "id": "serving_without_size",
+   "expect": "reject",
+   "reason": "per_serving_without_size",
+   "text": "Nutrition Facts\nAmount per serving\nCalories 120\nTotal Fat 5g\nSaturated Fat 1g\nSodium 100mg\nTotal Carbohydrate 15g\nTotal Sugars 8g\nProtein 2g"
+  },
+  {
+   "id": "incomplete_table",
+   "expect": "reject",
+   "reason": "implausible",
+   "text": "Valeurs nutritionnelles pour 100 g\nEnergie 1960 kJ\nMatières grasses 17 g\nGlucides 70 g\nProtéines 6,5 g"
+  }
+ ]
+}
