@@ -263,13 +263,51 @@ def safe_url(u: str) -> bool:
     return s.scheme == "https" and "." in host and not host.endswith((".local", ".internal")) and not re.match(r"^[\d.]+$", host)
 
 
+def update_names(wf: str, limit: int, lookup=None) -> int:
+    """webfound/names.json: name/brand that Open Food Facts / Open Beauty Facts already know for each
+    wanted barcode (often the product exists there without an ingredient list). The search step uses
+    them to search by brand + product name, which works far better than searching bare digits."""
+    lookup = lookup or open_db
+    path = os.path.join(wf, "names.json")
+    try:
+        names = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        names = {}
+    wanted = []
+    wp = os.path.join(wf, "wanted.txt")
+    if os.path.exists(wp):
+        wanted = [ln.strip() for ln in open(wp) if BARCODE_RE.match(ln.strip())]
+    cutoff = time.time() - 7 * 86400
+    done = 0
+    for b in wanted:
+        e = names.get(b)
+        if e and datetime.fromisoformat(e["checked_at"].replace("Z", "+00:00")).timestamp() > cutoff:
+            continue
+        if done >= limit:
+            break
+        db = lookup(b)
+        best = db["off"] if db["off"]["found"] else db["obf"]
+        names[b] = {"name": best["name"], "brand": best["brands"], "in_off": db["off"]["found"],
+                    "in_obf": db["obf"]["found"],
+                    "has_ingredients": db["off"]["has_ingredients"] or db["obf"]["has_ingredients"],
+                    "checked_at": now()}
+        done += 1
+    names = {k: names[k] for k in sorted(names)}
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(names, fh, ensure_ascii=False, indent=1)
+    return done
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", default=".")
     ap.add_argument("--max", type=int, default=20)
+    ap.add_argument("--names", type=int, default=0, help="also refresh names.json for up to N wanted barcodes")
     ap.add_argument("--offline-html", default=None)
     a = ap.parse_args()
     wf = os.path.join(a.repo, "webfound")
+    if a.names:
+        print("names refreshed", update_names(wf, a.names))
     snip_dir = os.path.join(wf, "snippets")
     os.makedirs(snip_dir, exist_ok=True)
     cpath = os.path.join(wf, "candidates.jsonl")

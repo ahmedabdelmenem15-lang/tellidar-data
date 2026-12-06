@@ -61,5 +61,25 @@ class FetchTest(unittest.TestCase):
             shutil.rmtree(d)
 
 
+class NamesTest(unittest.TestCase):
+    def test_names(self):
+        d = tempfile.mkdtemp()
+        try:
+            wf = os.path.join(d, "webfound")
+            os.makedirs(wf)
+            open(os.path.join(wf, "wanted.txt"), "w").write("0015000047757\nabc\n00052595\n")
+            fake = lambda b: {"off": {"found": b == "0015000047757", "name": "Yogurt blends snack" if b == "0015000047757" else "",
+                                      "brands": "Gerber" if b == "0015000047757" else "", "has_ingredients": False},
+                              "obf": {"found": False, "name": "", "brands": "", "has_ingredients": False}}
+            self.assertEqual(2, w.update_names(wf, 10, lookup=fake))
+            n = json.load(open(os.path.join(wf, "names.json")))
+            self.assertEqual(["00052595", "0015000047757"], list(n))
+            self.assertEqual("Gerber", n["0015000047757"]["brand"])
+            self.assertFalse(n["00052595"]["in_off"])
+            self.assertEqual(0, w.update_names(wf, 10, lookup=fake))   # fresh entries are not re-checked
+        finally:
+            shutil.rmtree(d)
+
+
 if __name__ == "__main__":
     unittest.main()

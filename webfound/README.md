@@ -23,6 +23,8 @@ Files
 - `wanted.txt` — barcodes to look up (one per line).
 - `candidates.jsonl` — `{"barcode","urls":[...],"searched_at"}` from the search step.
 - `snippets/<barcode>.json` — fact snippets from the fetch step (input for the next Claude run).
+- `names.json` — name/brand Open Food Facts / Open Beauty Facts already have for each wanted
+  barcode (ODbL), so the search step can search by brand + product name.
 
 Shown on tellidar.com as "Found on the web, not checked by a person", always with the source link,
 never sent to Open Food Facts automatically.

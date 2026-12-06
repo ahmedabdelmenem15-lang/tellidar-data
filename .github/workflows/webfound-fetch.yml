@@ -6,7 +6,7 @@ name: webfound-fetch
 on:
   push:
     branches: [main]
-    paths: ["webfound/candidates.jsonl"]
+    paths: ["webfound/candidates.jsonl", "webfound/wanted.txt"]
   schedule:
     - cron: "38 * * * *"
   workflow_dispatch:
@@ -32,14 +32,14 @@ jobs:
       - name: Tests
         run: python -m unittest tests/test_webfound_fetch.py
       - name: Fetch
-        run: python build/webfound_fetch.py --repo . --max 25
+        run: python build/webfound_fetch.py --repo . --max 25 --names 40
       - name: Commit if changed
         run: |
           set -euo pipefail
-          git add -A webfound/snippets
+          git add -A webfound/snippets webfound/names.json
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git config user.name "tellidar-bot"
           git config user.email "tellidar-bot@users.noreply.github.com"
-          git commit -m "webfound: snippets for $(git diff --cached --name-only | wc -l) barcodes ($(date -u +%FT%TZ))"
+          git commit -m "webfound: snippets/names ($(git diff --cached --name-only | wc -l) files) ($(date -u +%FT%TZ))"
           for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase origin main; done
           exit 1
