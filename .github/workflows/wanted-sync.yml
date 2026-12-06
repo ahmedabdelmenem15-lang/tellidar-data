@@ -1,0 +1,47 @@
+# Copies the public list of barcodes Tellidar could not answer (barcodes only, numeric order)
+# into webfound/wanted.txt, so the web finder can read it from this repo.
+# Commits only when the list changed.
+name: wanted-sync
+
+on:
+  schedule:
+    - cron: "52 * * * *"   # hourly, a few minutes before the web finder (:03)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wanted-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Fetch list
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp)
+          code=$(curl -sS -o "$tmp" -w '%{http_code}' --max-time 60 https://tellidar.com/data/ocr-wanted.txt || echo 000)
+          if [ "$code" != "200" ]; then echo "HTTP $code, keeping the old list"; exit 0; fi
+          # keep only lines that are 8-14 digit barcodes
+          grep -E '^[0-9]{8,14}$' "$tmp" | head -n 5000 > webfound/wanted.txt.new || true
+          mv webfound/wanted.txt.new webfound/wanted.txt
+          wc -l webfound/wanted.txt
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- webfound/wanted.txt && git ls-files --error-unmatch webfound/wanted.txt >/dev/null 2>&1; then
+            echo "unchanged"; exit 0
+          fi
+          git config user.name "tellidar-bot"
+          git config user.email "tellidar-bot@users.noreply.github.com"
+          git add webfound/wanted.txt
+          git commit -m "wanted: $(wc -l < webfound/wanted.txt) barcodes ($(date -u +%FT%TZ))"
+          for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase origin main; done
+          exit 1
