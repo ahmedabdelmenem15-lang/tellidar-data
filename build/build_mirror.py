@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import csv
 import datetime as dt
 import gzip
 import hashlib
@@ -27,10 +28,12 @@ import os
 import sqlite3
 import sys
 import time
+import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ocr"))
 import mirror_common as mc  # noqa: E402
+import usda  # noqa: E402
 from ocr_candidates import CandidateCollector  # noqa: E402
 
 DB_NAME = "tellidar-mirror.sqlite"
@@ -38,12 +41,13 @@ MAX_PART_GZ = int(1.9 * 1024 ** 3)       # hard limit per release asset (GitHub:
 MAX_CHUNK_RAW = int(1.8 * 1024 ** 3)     # raw slice; gzip of a slice is never much larger than the slice
 
 
-def parse_kv(items: list[str] | None, cast=str) -> dict:
+def parse_kv(items: list[str] | None, cast=str, extra: tuple[str, ...] = ()) -> dict:
     out = {}
+    allowed = list(mc.SOURCES) + list(extra)
     for it in items or []:
         k, sep, v = it.partition("=")
-        if not sep or k not in mc.SOURCES:
-            raise SystemExit(f"bad value {it!r}: expected <source>=<value>, source in {list(mc.SOURCES)}")
+        if not sep or k not in allowed:
+            raise SystemExit(f"bad value {it!r}: expected <source>=<value>, source in {allowed}")
         out[k] = cast(v)
     return out
 
@@ -103,6 +107,11 @@ def load_source(con: sqlite3.Connection, source: str, spec: str, fetched_at: int
     return stats
 
 
+# USDA rows shrink whenever Open Food Facts adds products USDA also has (OFF wins), and change with each
+# twice-yearly USDA release: a looser drop limit than for the OFF family exports.
+SOURCE_MAX_DROP = {usda.SOURCE: 0.30}
+
+
 def guard(counts: dict[str, int], total: int, previous: dict | None, max_drop: float, floors: dict[str, int]) -> list[str]:
     """Problems that must block publishing (empty list = OK)."""
     problems = []
@@ -113,10 +122,13 @@ def guard(counts: dict[str, int], total: int, previous: dict | None, max_drop: f
         prev_counts = {s: int(v.get("rows", 0)) for s, v in previous.get("sources", {}).items()}
         for s, prev in prev_counts.items():
             now = counts.get(s, 0)
-            if prev > 0 and now < prev * (1 - max_drop):
+            limit = max(max_drop, SOURCE_MAX_DROP.get(s, 0.0))
+            if prev > 0 and now < prev * (1 - limit):
                 problems.append(f"{s}: {now} rows is {100 * (1 - now / prev):.1f}% below the previous build ({prev})")
-        prev_total = int(previous.get("total_rows", 0))
-        if prev_total and total < prev_total * (1 - max_drop):
+        # The total leaves out the sources with their own looser limit (USDA), checked above.
+        prev_total = int(previous.get("total_rows", 0)) - sum(prev_counts.get(s, 0) for s in SOURCE_MAX_DROP)
+        total = total - sum(counts.get(s, 0) for s in SOURCE_MAX_DROP)
+        if prev_total > 0 and total < prev_total * (1 - max_drop):
             problems.append(f"total: {total} rows is {100 * (1 - total / prev_total):.1f}% below the previous build ({prev_total})")
     return problems
 
@@ -168,7 +180,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--previous-manifest")
     ap.add_argument("--max-drop", type=float, default=0.05, help="max allowed drop vs previous build (default 0.05 = 5%%)")
     ap.add_argument("--allow-drop", action="store_true", help="publish even if the guard fails (manual override)")
-    ap.add_argument("--min-rows", action="append", help="<source>=<n> absolute floor")
+    ap.add_argument("--min-rows", action="append", help="<source>=<n> absolute floor (source may be usda)")
+    ap.add_argument("--usda", help="USDA FoodData Central Branded Foods CSV zip (or a folder of its CSV files): "
+                                   "adds source 'usda' for barcodes no OFF family database has")
+    ap.add_argument("--usda-release-url", help="official URL of that zip (recorded in the manifest)")
     ap.add_argument("--chunk-size", type=int, default=1024 ** 3, help="raw bytes per part (default 1 GiB, max 1.8 GiB)")
     ap.add_argument("--keep-empty", action="store_true", help="keep records with no name, ingredients, nutrition or image")
     ap.add_argument("--batch", type=int, default=5000)
@@ -186,7 +201,7 @@ def main(argv: list[str] | None = None) -> int:
     if not 4096 <= args.chunk_size <= MAX_CHUNK_RAW:
         raise SystemExit("--chunk-size must be between 4096 and 1.8 GiB")
     specs = parse_kv(args.source) or {s: v["jsonl"] for s, v in mc.SOURCES.items()}
-    floors = parse_kv(args.min_rows, int)
+    floors = parse_kv(args.min_rows, int, extra=(usda.SOURCE,))
     previous = None
     if args.previous_manifest and os.path.exists(args.previous_manifest):
         with open(args.previous_manifest, encoding="utf-8") as f:
@@ -219,7 +234,11 @@ def main(argv: list[str] | None = None) -> int:
             if source in specs:
                 sources_meta[source] = load_source(con, source, specs[source], now, args.keep_empty, args.batch, args.payload,
                                                    collector)
-    except (OSError, EOFError, ValueError) as e:
+        if args.usda:
+            # After the OFF family (OFF wins), before the full-text index is built.
+            sources_meta[usda.SOURCE] = usda.load(con, args.usda, now, args.out_dir, args.payload, args.batch,
+                                                  release_url=args.usda_release_url)
+    except (OSError, EOFError, ValueError, zipfile.BadZipFile, csv.Error) as e:
         mc.log(f"INPUT ERROR: {e}")
         con.close()
         return 2
@@ -243,7 +262,8 @@ def main(argv: list[str] | None = None) -> int:
         "build_id": build_id, "built_at": str(now), "schema_version": str(mc.MIRROR_SCHEMA_VERSION),
         "normalizer_version": str(mc.NORMALIZER_VERSION), "total_rows": str(total), "applied_seq": "0",
         "watermarks": mc.json_dumps({s: m["max_last_modified"] for s, m in sources_meta.items()}),
-        "licence": "ODbL-1.0 (database), DbCL-1.0 (contents); see ATTRIBUTION.md",
+        "licence": "ODbL-1.0 (database), DbCL-1.0 (contents); see ATTRIBUTION.md"
+                   + ("; rows with source 'usda': USDA FoodData Central, public domain (CC0-1.0)" if args.usda else ""),
         "payload_encoding": args.payload,
     }
     con.executemany("INSERT OR REPLACE INTO mirror_meta (k, v) VALUES (?, ?)", meta_rows.items())
@@ -296,6 +316,7 @@ def main(argv: list[str] | None = None) -> int:
             "contents": "DbCL-1.0 https://opendatacommons.org/licenses/dbcl/1-0/",
             "attribution": "Contains data from Open Food Facts, Open Beauty Facts, Open Pet Food Facts and "
                            "Open Products Facts, available under the Open Database License (ODbL).",
+            **({"usda": usda.ATTRIBUTION} if args.usda else {}),
         },
         "sources": sources_meta,
         "total_rows": total,

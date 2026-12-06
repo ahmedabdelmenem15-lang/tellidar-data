@@ -275,8 +275,11 @@ final class MirrorImporter
         }
         foreach ($inst['sources'] ?? [] as $s => $v) {
             $now = (int) ($m['sources'][$s]['rows'] ?? 0);
-            if ((int) $v['rows'] > 0 && $now < $ratio * (int) $v['rows']) {
-                $problems[] = "$s $now < {$ratio} x {$v['rows']}";
+            // USDA rows (barcodes no OFF database has) shrink as OFF grows and change with each
+            // twice-yearly USDA release: same 30 % limit as the build's guard for that source.
+            $r = $s === 'usda' ? min($ratio, 0.70) : $ratio;
+            if ((int) $v['rows'] > 0 && $now < $r * (int) $v['rows']) {
+                $problems[] = "$s $now < {$r} x {$v['rows']}";
             }
         }
         if ($problems) {

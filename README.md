@@ -26,7 +26,8 @@ daily   build/delta.py                                     storage/off_mirror.sq
 | `server/import.php` + `server/README.md` | Hostinger cron importer and its exact setup |
 | `integration/MirrorSource.php`, `integration/app-integration.patch`, `INTEGRATION.md` | The small app change (for the app engineer) |
 | `tests/` | End-to-end tests on synthetic exports (`python3 tests/test_mirror.py`) and a scale benchmark |
-| `ATTRIBUTION.md` | ODbL notice, shipped in every release (also covers the auto-OCR files) |
+| `build/usda.py` | Optional source `usda`: USDA FoodData Central Branded Foods (CC0), only for barcodes the OFF family lacks; `resolve` / `download` commands for the workflow |
+| `ATTRIBUTION.md` | ODbL notice, shipped in every release (also covers the auto-OCR files and the USDA rows) |
 | `ocr/` + `.github/workflows/auto-ocr.yml` + `server/import-ocr.php` | Auto-OCR: ingredient lists / nutrition tables read from open pack photos for products that lack them (labelled "not checked by a person"), release `auto-ocr`. See `docs/AUTO_OCR.md` in the main project |
 
 ## Licence obligations (read before publishing)
@@ -90,10 +91,29 @@ This is a summary for planning, not legal advice.
 6. **Daily delta file sizes**, and whether mongoexport wraps numbers (the code unwraps `$numberLong`, `$date`, `$oid` and the other extended-JSON wrappers).
 7. **Hostinger:** the PHP CLI path in cron and the real per-process time limit (see `server/README.md`).
 
+## USDA FoodData Central rows (source `usda`, added 2026-12-06)
+
+Verified on 2026-12-06:
+- **File.** https://fdc.nal.usda.gov/download-datasets links the Branded Foods CSV as `https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_branded_food_csv_<YYYY-MM-DD>.zip` (latest: 2026-10-29, "432M zipped / 3G unzipped"; earlier: 2026-04-30, 2025-12-18, 2025-04-24). `build/usda.py resolve` reads that page and takes the newest date; if the page cannot be read it reuses the previous build's URL.
+- **Per 100 g/ml.** Data dictionary (https://fdc.nal.usda.gov/portal-data/external/dataDictionary): `food_nutrient.amount` is the "Amount of the nutrient per 100g of food. Specified in unit defined in the nutrient". Branded Foods documentation (https://fdc.nal.usda.gov/GBFPD_Documentation): "USDA standardizes the reported values by calculating nutrient values per 100 grams from those values provided per serving"; "Data are converted to a 100-unit basis, either gram (g) or milliliter (ml)". So no basis conversion is done here; only sodium mg → g (salt = sodium × 2.5) and carbohydrate minus dietary fibre, because the US "Total Carbohydrate" includes fibre (https://www.accessdata.fda.gov/scripts/InteractiveNutritionFactsLabel/total-carbohydrate.cfm) while the app follows the EU/OFF convention (fibre separate; otherwise its macro-sum and energy checks count fibre twice).
+- **Versions.** Data dictionary: in `branded_food.gtin_upc`, "Duplicate codes signify an update to the GTIN/UPC product"; "use the publication_date found in the food table to distinguish when each update was published". The build keeps the latest `publication_date` per normalised GTIN.
+- **Licence.** CC0 1.0, citation requested (https://fdc.nal.usda.gov/api-guide). See `ATTRIBUTION.md`.
+- **Size.** USDA says "About 450,000 food and beverage products" (https://fdc.nal.usda.gov/docs/USDA_GBFPD_1-Pager_v6_August2026.pdf). How many of them OFF lacks is **not verified**: `docs/COVERAGE_RESEARCH.md` estimates 100k–160k. At about 0.8 KB per row that is roughly 80–130 MB more in the SQLite file (about 60–100 MB in the gzipped parts). The manifest's `sources.usda` reports the real counts (`gtins`, `in_off_family`, `kept`, `bad_gtin`, `nutrient_conflicts`, ...).
+
+How it fits:
+- Weekly full build: the OFF family is loaded first, then `--usda <zip>` adds only barcodes (and UPC-A/EAN-13 twins) that are not there yet, then the FTS index is built over everything.
+- Refresh: the workflow caches the zip by file name, so it is downloaded only when USDA publishes a new one (about every six months); each weekly build re-reads it.
+- Daily deltas carry only OFF family rows. USDA rows have `off_last_modified = NULL`, so a delta row for the same barcode replaces them (same upsert rule in `delta.py` and `server/import.php`).
+- Guards: `--min-rows usda=20000` and a 30 % drop limit for `usda` (USDA rows shrink as OFF grows); the importer uses the same 30 % for `usda`.
+- Memory stays flat: the CSVs are streamed from the zip (`unzip -p` is used if the zip uses Deflate64); version choice and the nutrient join go through a temporary SQLite file.
+
+Not verified (check on the first real run): the exact column set of the current CSV (the code reads columns by name and tolerates missing ones), whether the zip uses Deflate64, real run time (expected a few minutes), and the real row count.
+
 ## Running the tests
 
 ```
 python3 tests/test_mirror.py          # 14 end-to-end tests, about 3 s, needs python3 + php
 python3 tests/test_ocr.py             # 16 auto-OCR tests (extraction, gates, runner, importer), about 5 s; node optional
+python3 tests/test_usda.py            # 12 USDA source tests on tests/usda_samples/ (CSV fixture), about 1 s
 python3 tests/bench_scale.py 200000   # optional scale benchmark
 ```

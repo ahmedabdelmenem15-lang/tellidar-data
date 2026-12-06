@@ -38,4 +38,16 @@ return [
     'ocr_db_path' => '/home/USER/domains/tellidar.com/tellidar-app/storage/auto_ocr.sqlite',
     // Refuse a new auto-OCR build with fewer than 50 % of the installed rows (truncated or broken run).
     'ocr_min_ratio' => 0.5,
+
+    // ---- import-webfound.php (products found on the open web, cron every 30 min) ----
+    // records.jsonl written by the scheduled web-search task (fetched with If-None-Match, so unchanged = no download).
+    'webfound_url' => 'https://raw.githubusercontent.com/OWNER/tellidar-data/main/webfound/records.jsonl',
+    // Where the app's WebFoundSource reads it (config 'webfound.path' => 'auto' = storage/webfound.sqlite).
+    'webfound_db_path' => '/home/USER/domains/tellidar.com/tellidar-app/storage/webfound.sqlite',
+    'webfound_work_dir' => '/home/USER/domains/tellidar.com/tellidar-app/storage/webfound-work',
+    // The installed app: its validators (ingredient gates, additive detector, nutrition checks) are used as-is.
+    'app_root' => '/home/USER/domains/tellidar.com/tellidar-app',
+    'kb_dir' => '/home/USER/domains/tellidar.com/tellidar-app/data',
+    // Refuse a file that gives fewer than 50 % of the installed products (broken or truncated file).
+    'webfound_min_ratio' => 0.5,
 ];

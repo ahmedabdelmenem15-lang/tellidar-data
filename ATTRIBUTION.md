@@ -32,6 +32,18 @@ This is a "Derivative Database" under ODbL. Tellidar made these changes:
 
 The build code is the `build/` folder of this repository. That code is not covered by ODbL. Re-running it on the public exports reproduces the database.
 
+## USDA FoodData Central rows (source `usda`)
+
+Rows whose `source` column is `usda` come from **USDA FoodData Central, Branded Foods** (the Global Branded Food Products Database), U.S. Department of Agriculture, Agricultural Research Service: https://fdc.nal.usda.gov
+
+> Contains data from USDA FoodData Central (Branded Foods), U.S. Department of Agriculture, Agricultural Research Service, fdc.nal.usda.gov, public domain (CC0 1.0).
+
+- **Licence of these records:** "USDA FoodData Central data are in the public domain and they are not copyrighted. They are published under CC0 1.0 Universal (CC0 1.0)." USDA asks, without requiring it, that users list FoodData Central as the source (https://fdc.nal.usda.gov/api-guide). Public-domain records may be included in an ODbL database; the merged database as a whole is published under the ODbL like the rest of this release.
+- **What was taken:** the newest version of each GTIN (latest `publication_date`), from the twice-yearly Branded Foods CSV download (https://fdc.nal.usda.gov/download-datasets): description, brand name/owner, ingredient statement, serving size, package weight, market country, the dates, the FDC id, and these nutrients per 100 g (or per 100 ml), as USDA publishes them: energy (kcal, kJ), fat, saturated fat, carbohydrate, total sugars, fibre, protein, sodium (salt = sodium × 2.5). The values are what brand owners report on the label, converted by USDA to a 100 g/ml basis.
+- **Only barcodes no Open Food Facts family database has.** When the same barcode (or its UPC-A/EAN-13 twin) is in one of the four databases, that record is kept and the USDA one is not added. A later daily patch for such a barcode replaces the USDA row.
+- **Changes made:** barcodes normalised (leading zeros removed, padded to 13 digits; invalid check digits dropped); all-capital names and brands written in normal case; a few category words (drinks, water, cheese, oils, baby food, alcohol) mapped to Open Food Facts category tags because they decide how the nutrition score is computed; carbohydrate stored without dietary fibre when both are given (US "Total Carbohydrate" includes fibre; Open Food Facts and the EU count fibre separately); nutrients with two different amounts for one product, or impossible amounts (above 100 g per 100 g), dropped; records with only a name dropped. No images exist in this data.
+- The code is `build/usda.py` (not covered by the ODbL).
+
 ## If you reuse this database
 
 Under ODbL you must:

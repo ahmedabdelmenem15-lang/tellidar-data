@@ -92,7 +92,9 @@ def main(argv: list[str] | None = None) -> int:
             raise SystemExit(f"unknown source {k}")
         bases[k] = v
     if not bases:
-        bases = {s: mc.SOURCES[s]["delta_base"] for s in manifest.get("sources", {})}
+        # Only the OFF family publishes deltas. USDA rows (source "usda") change only with the weekly full
+        # build; an OFF delta row for the same barcode replaces a USDA row (it has no last-modified time).
+        bases = {s: mc.SOURCES[s]["delta_base"] for s in manifest.get("sources", {}) if s in mc.SOURCES}
 
     marks, has_patches = current_watermarks(index)
     os.makedirs(args.out_dir, exist_ok=True)

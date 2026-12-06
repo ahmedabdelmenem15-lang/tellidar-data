@@ -3,7 +3,8 @@
 # Lives in a PUBLIC repository (free, unlimited Actions minutes on standard runners), e.g.
 # github.com/OWNER/tellidar-data, whose root is the contents of this mirror/ folder.
 #
-#   weekly (Sunday)  full:  4 JSONL exports -> tellidar-mirror.sqlite -> gzipped parts
+#   weekly (Sunday)  full:  4 JSONL exports (+ USDA FoodData Central Branded Foods CSV, only barcodes
+#                           the OFF family lacks) -> tellidar-mirror.sqlite -> gzipped parts
 #                           -> new release "mirror-<build_id>" (made "latest" only when complete)
 #   daily            delta: official delta files -> patch-<build>-<seq>.jsonl.gz
 #                           -> appended to the latest release, index.json replaced
@@ -72,6 +73,21 @@ jobs:
           gh release download --repo "$GITHUB_REPOSITORY" --pattern manifest.json --dir prev \
             || echo "no previous release: first build (absolute floors still apply)"
 
+      # USDA FoodData Central Branded Foods (public domain, CC0): about 430 MB zipped. USDA publishes a
+      # new file about twice a year, so the zip is cached by file name and downloaded only then.
+      - name: USDA Branded Foods release
+        id: usda
+        run: python build/usda.py resolve --previous-manifest prev/manifest.json >> "$GITHUB_OUTPUT"
+
+      - name: USDA zip cache
+        uses: actions/cache@v4
+        with:
+          path: usda-cache
+          key: usda-${{ steps.usda.outputs.file }}
+
+      - name: Download USDA Branded Foods (only when not cached)
+        run: python build/usda.py download --url "${{ steps.usda.outputs.url }}" --dest usda-cache
+
       - name: Build
         run: |
           BUILD_ID=$(date -u +%Y%m%d-%H%M)
@@ -83,6 +99,8 @@ jobs:
             --build-id "$BUILD_ID" \
             --previous-manifest prev/manifest.json \
             --min-rows off=2500000 --min-rows obf=40000 --min-rows opf=20000 --min-rows opff=8000 \
+            --usda "usda-cache/${{ steps.usda.outputs.file }}" --usda-release-url "${{ steps.usda.outputs.url }}" \
+            --min-rows usda=20000 \
             --asset-base-url "https://github.com/$GITHUB_REPOSITORY/releases/download/mirror-$BUILD_ID/" \
             $EXTRA
           ls -la out out/parts
@@ -106,9 +124,13 @@ jobs:
           print(f"Tellidar product mirror, build {m['build_id']} ({m['built_at']}).\n")
           print("Contains data from Open Food Facts, Open Beauty Facts, Open Pet Food Facts and Open Products Facts,")
           print("available under the Open Database License (ODbL). See ATTRIBUTION.md.\n")
+          if "usda" in m["sources"]:
+              print("Rows with source `usda` (barcodes none of those databases has) contain data from USDA FoodData Central")
+              print("(Branded Foods), U.S. Department of Agriculture, Agricultural Research Service, fdc.nal.usda.gov,")
+              print("public domain (CC0 1.0).\n")
           print("| source | rows | export last modified |\n|---|---|---|")
           for s, v in m["sources"].items():
-              print(f"| {v['name']} | {v['rows']:,} | {v.get('export_last_modified')} |")
+              print(f"| {v['name']} | {v['rows']:,} | {v.get('export_last_modified') or v.get('release_date')} |")
           print(f"\nTotal rows: {m['total_rows']:,}. Join the parts in order (each is a separate gzip file) to rebuild tellidar-mirror.sqlite.")
           EOF
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --draft --title "Mirror $BUILD_ID" --notes-file notes.md
