@@ -1,0 +1,234 @@
+{
+ "0001000001133": {
+  "name": "",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:16:27Z"
+ },
+ "00052595": {
+  "name": "",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:16:30Z"
+ },
+ "00080754": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:16:33Z"
+ },
+ "0013562300846": {
+  "name": "Shells & Real Aged Cheddar",
+  "brand": "Annie's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-06T22:16:36Z"
+ },
+ "0015000047757": {
+  "name": "Yogurt blends snack",
+  "brand": "Gerber",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:16:38Z"
+ },
+ "0015839008707": {
+  "name": "Yellow Chips Corn Tortilla Chips",
+  "brand": "Garden of Eatin'",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:16:41Z"
+ },
+ "0016000435322": {
+  "name": "Cinnamon Toast Crunch",
+  "brand": "General Mills",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-06T22:16:44Z"
+ },
+ "0016229914578": {
+  "name": "Coconut Water",
+  "brand": "Foco",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-06T22:16:47Z"
+ },
+ "0020685084423": {
+  "name": "Croustilles cuites en marmite - Sel de mer",
+  "brand": "Cape Cod",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-06T22:16:50Z"
+ },
+ "0022440022428": {
+  "name": "",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:16:53Z"
+ },
+ "0039278040708": {
+  "name": "Ginger Chews",
+  "brand": "Original",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-06T22:16:56Z"
+ },
+ "0041220286386": {
+  "name": "Smoked Turkey Breast",
+  "brand": "Honeysuckle White",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:16:59Z"
+ },
+ "0070221014063": {
+  "name": "Toblerone Truffles",
+  "brand": "Toblerone",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:02Z"
+ },
+ "0200243013427": {
+  "name": "Turkey Breast Tenderloins",
+  "brand": "Honeysuckle White",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:05Z"
+ },
+ "0208120011511": {
+  "name": "Turkey Cutlets",
+  "brand": "Honeysuckle White",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:08Z"
+ },
+ "024515208836": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:15Z"
+ },
+ "0260247010785": {
+  "name": "Turkey Breast Cutlets",
+  "brand": "Honeysuckle White",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:18Z"
+ },
+ "041953004462": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:21Z"
+ },
+ "050000734481": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:24Z"
+ },
+ "0642205535255": {
+  "name": "Ground turkey",
+  "brand": "Honeysuckle white",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-06T22:17:27Z"
+ },
+ "073390015817": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:30Z"
+ },
+ "076950209763": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:33Z"
+ },
+ "0810253011988": {
+  "name": "assortiment biscuit",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:35Z"
+ },
+ "0850047450432": {
+  "name": "Oat Milk, Hazelnut Cream, And Rice Crisps Cups Chocolate Confection",
+  "brand": "7th Heaven",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:38Z"
+ },
+ "0853146007316": {
+  "name": "Beet Juice",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:41Z"
+ },
+ "0859581006532": {
+  "name": "dove nourishing body care",
+  "brand": "Dove",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:44Z"
+ },
+ "6223004834028": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:47Z"
+ },
+ "667553848178": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:49Z"
+ },
+ "6973474682222": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-06T22:17:52Z"
+ }
+}
