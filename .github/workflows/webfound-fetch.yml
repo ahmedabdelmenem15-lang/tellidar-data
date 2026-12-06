@@ -1,0 +1,45 @@
+# Fetch step of the web finder: opens the candidate pages the hourly Claude task found by search
+# (webfound/candidates.jsonl) and stores only short fact snippets in webfound/snippets/<barcode>.json.
+# See build/webfound_fetch.py.
+name: webfound-fetch
+
+on:
+  push:
+    branches: [main]
+    paths: ["webfound/candidates.jsonl"]
+  schedule:
+    - cron: "38 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: webfound-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest tests/test_webfound_fetch.py
+      - name: Fetch
+        run: python build/webfound_fetch.py --repo . --max 25
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          git add -A webfound/snippets
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git config user.name "tellidar-bot"
+          git config user.email "tellidar-bot@users.noreply.github.com"
+          git commit -m "webfound: snippets for $(git diff --cached --name-only | wc -l) barcodes ($(date -u +%FT%TZ))"
+          for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase origin main; done
+          exit 1

@@ -1,0 +1,65 @@
+"""Tests for build/webfound_fetch.py (offline: no network)."""
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "build"))
+import webfound_fetch as w  # noqa: E402
+
+
+class FetchTest(unittest.TestCase):
+    def test_twins(self):
+        self.assertEqual(["016000435322", "0016000435322", "00016000435322"], w.twins("0016000435322"))
+        self.assertEqual(["00052595"], w.twins("00052595"))
+
+    def test_safe_url(self):
+        self.assertTrue(w.safe_url("https://www.example.com/p/1"))
+        for u in ("http://example.com/", "https://10.0.0.1/a", "https://localhost/x", "ftp://a.b/c", "https://a.local/x"):
+            self.assertFalse(w.safe_url(u), u)
+
+    def test_extract_only_facts(self):
+        raw = open(os.path.join(HERE, "webfound_fetch_samples", "https_www_example_com_p_1.html")).read()
+        s = w.summarize("https://www.example.com/p/1", raw, "0016000435322")
+        self.assertTrue(s["mentions_barcode"])
+        self.assertEqual("Crunchy Oat Bars", s["jsonld_product"]["name"])
+        self.assertEqual("ExampleBrand", s["jsonld_product"]["brand"])
+        self.assertEqual(1, len(s["ingredients_snippets"]))
+        self.assertTrue(s["ingredients_snippets"][0].startswith("Whole Grain Oats, Sugar"))
+        self.assertEqual(["Calories 190", "Total Fat 7g", "Sodium 180mg", "Protein 3g"], s["nutrition_lines"])
+        blob = json.dumps(s)
+        self.assertNotIn("Great taste", blob)          # marketing text is not kept
+        self.assertNotIn("var a", blob)
+
+    def test_other_barcode_not_matched(self):
+        raw = open(os.path.join(HERE, "webfound_fetch_samples", "https_www_example_com_p_1.html")).read()
+        self.assertFalse(w.summarize("https://www.example.com/p/1", raw, "0016000435339")["mentions_barcode"])
+
+    def test_marketing_ingredients_line_ignored(self):
+        self.assertEqual([], w.ingredient_snippets("Made with simple ingredients you love\nBuy now"))
+
+    def test_cli_offline(self):
+        d = tempfile.mkdtemp()
+        try:
+            os.makedirs(os.path.join(d, "webfound"))
+            with open(os.path.join(d, "webfound", "candidates.jsonl"), "w") as fh:
+                fh.write(json.dumps({"barcode": "0016000435322", "urls": ["https://www.example.com/p/1", "http://x.example.com/"],
+                                     "searched_at": "2026-12-06T21:00:00Z"}) + "\n")
+                fh.write("not json\n")
+                fh.write(json.dumps({"barcode": "12ab", "urls": []}) + "\n")
+            subprocess.run([sys.executable, os.path.join(HERE, "..", "build", "webfound_fetch.py"), "--repo", d,
+                            "--offline-html", os.path.join(HERE, "webfound_fetch_samples")], check=True, capture_output=True)
+            files = os.listdir(os.path.join(d, "webfound", "snippets"))
+            self.assertEqual(["0016000435322.json"], files)
+            j = json.load(open(os.path.join(d, "webfound", "snippets", files[0])))
+            self.assertEqual(1, len(j["pages"]))        # the http:// URL is dropped
+        finally:
+            shutil.rmtree(d)
+
+
+if __name__ == "__main__":
+    unittest.main()
