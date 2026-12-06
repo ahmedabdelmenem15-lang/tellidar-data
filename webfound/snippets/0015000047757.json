@@ -1,0 +1,44 @@
+{
+ "barcode": "0015000047757",
+ "searched_at": "2026-12-06T21:04:25Z",
+ "fetched_at": "2026-12-06T21:04:38Z",
+ "pages": [
+  {
+   "url": "https://world.openfoodfacts.org/product/0015000047757/yogurt-blends-snack-gerber",
+   "title": "Yogurt blends snack – Gerber – 14 oz",
+   "status": 200,
+   "mentions_barcode": true,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    ", allergens, nutritional information, photos etc. If the information does not match the information on the packaging, you can complete or correct it. Thank you!"
+   ],
+   "nutrition_lines": [
+    "Fat in moderate quantity (10.7%)",
+    "Saturated fat in high quantity (5.3%)",
+    "Sugars in low quantity (4%)",
+    "Salt in high quantity (2.2%)",
+    "986 kJ",
+    "(235 kcal)",
+    "362.425 kj (86 kcal) (+172%)",
+    "986 kJ",
+    "(235 kcal)",
+    "986 kJ",
+    "(235 kcal)"
+   ]
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Yogurt blends snack",
+   "brands": "Gerber",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
