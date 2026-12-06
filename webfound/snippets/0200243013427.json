@@ -1,0 +1,33 @@
+{
+ "barcode": "0200243013427",
+ "searched_at": "2026-12-06T23:04:35Z",
+ "fetched_at": "2026-12-06T23:05:35Z",
+ "pages": [
+  {
+   "url": "https://honeysucklewhite.com/products/original-turkey-breast-tenderloins",
+   "status": 404
+  },
+  {
+   "url": "https://www.honeysucklewhite.com/products/fresh-turkey-breast-tenderloins/",
+   "status": 404
+  },
+  {
+   "url": "https://heb.com/product-detail/honeysuckle-white-turkey-breast-tenderloins/372415",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Turkey Breast Tenderloins",
+   "brands": "Honeysuckle White",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

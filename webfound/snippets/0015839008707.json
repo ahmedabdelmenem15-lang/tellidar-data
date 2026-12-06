@@ -1,0 +1,38 @@
+{
+ "barcode": "0015839008707",
+ "searched_at": "2026-12-06T23:04:35Z",
+ "fetched_at": "2026-12-06T23:05:18Z",
+ "pages": [
+  {
+   "url": "https://www.kroger.com/p/garden-of-eatin-yellow-tortilla-chips/0001583900870",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.frysfood.com/p/garden-of-eatin-yellow-tortilla-chips/0001583900870",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.shaws.com/shop/product-details.970117154.html",
+   "title": "",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Yellow Chips Corn Tortilla Chips",
+   "brands": "Garden of Eatin'",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
