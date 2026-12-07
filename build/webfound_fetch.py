@@ -39,7 +39,12 @@ SNIP_ING = 1800
 SNIP_NUT_LINES = 40
 BARCODE_RE = re.compile(r"^\d{8,14}$")
 
-ING_HEAD = re.compile(r"(?i)\b(ingredients?|ingrédients|zutaten|ingredientes|ingredienti|inci)\b|المكونات|مكونات")
+ING_HEAD = re.compile(r"(?i)\b(?:full\s+|complete\s+)?(?:ingredients?|ingrédients|zutaten|ingredientes|ingredienti|inci)"
+                      r"(?:\s+(?:overview|list|explained|declaration))?\b|المكونات|مكونات")
+# a line that starts the next section ends the ingredient list
+STOP_HEAD = re.compile(r"(?i)^(allergen|contains\b|may contain|nutrition|directions|how to use|usage|warnings?|caution|"
+                       r"storage|store\b|highlights|description|reviews?|skim through|ingredients explained|details|"
+                       r"manufactured|distributed|made in|product of|net wt|size|price|add to cart|you may also|upc|gtin|sku|barcode)")
 NUT_WORD = re.compile(
     r"(?i)\b(calories|energy|kcal|kj|total fat|fat|saturated|trans|cholesterol|sodium|salt|carbohydrate|"
     r"carbs|fiber|fibre|sugars?|added sugars|protein)\b"
@@ -152,20 +157,44 @@ def product_ld(ld: list) -> dict | None:
 
 
 def ingredient_snippets(text: str) -> list[str]:
-    """The text right after an 'Ingredients' heading/label: same line after a colon, or following lines."""
+    """The ingredient list after an 'Ingredients' heading/label.
+
+    Two page styles: the list on the same line (or one paragraph) after the label, or one ingredient
+    per line (cosmetics sites list INCI items as separate elements). Lines are collected until the
+    next section heading; one-per-line items are joined with commas."""
     lines = text.split("\n")
     out: list[str] = []
     for i, ln in enumerate(lines):
         m = ING_HEAD.search(ln)
         if not m:
             continue
-        rest = ln[m.end():].lstrip(" :：-–")
-        chunk = rest
+        rest = ln[m.end():].lstrip(" :：-–").strip()
+        parts = [rest] if rest else []
         j = i + 1
-        while len(chunk) < 60 and j < len(lines) and j <= i + 3:
-            chunk = (chunk + " " + lines[j]).strip()
+        while j < len(lines) and j <= i + 80 and sum(len(x) for x in parts) < SNIP_ING:
+            nxt = lines[j]
+            if STOP_HEAD.match(nxt) or ING_HEAD.match(nxt):
+                break
+            # a long prose line after a list that already looks complete ends it
+            commas = sum(x.count(",") for x in parts)
+            if parts and len(nxt) > 160 and commas >= 3:
+                break
+            # a list that ended with a full stop is complete
+            if commas >= 3 and parts[-1].rstrip().endswith("."):
+                break
+            # nutrition-table rows ("Calories 190", "Total Fat 7g") are not ingredients
+            if len(nxt) <= 40 and NUT_WORD.search(nxt) and NUMBER.search(nxt):
+                break
+            parts.append(nxt)
             j += 1
-        chunk = chunk[:SNIP_ING]
+        if not parts:
+            continue
+        short = [x for x in parts if len(x) <= 60 and "," not in x.rstrip(",")]
+        if len(parts) >= 4 and len(short) >= 0.7 * len(parts):
+            chunk = ", ".join(x.strip().rstrip(",") for x in parts if x.strip(" ,"))
+        else:
+            chunk = " ".join(parts)
+        chunk = re.sub(r"\s+", " ", chunk).strip()[:SNIP_ING]
         # an ingredient list has several comma-separated items
         if chunk.count(",") + chunk.count("،") >= 3 and chunk not in out:
             out.append(chunk)

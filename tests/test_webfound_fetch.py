@@ -28,8 +28,8 @@ class FetchTest(unittest.TestCase):
         self.assertTrue(s["mentions_barcode"])
         self.assertEqual("Crunchy Oat Bars", s["jsonld_product"]["name"])
         self.assertEqual("ExampleBrand", s["jsonld_product"]["brand"])
-        self.assertEqual(1, len(s["ingredients_snippets"]))
-        self.assertTrue(s["ingredients_snippets"][0].startswith("Whole Grain Oats, Sugar"))
+        self.assertEqual(["Whole Grain Oats, Sugar, Canola Oil, Rice Flour, Honey, Salt, Brown Sugar Syrup, Baking Soda, "
+                          "Soy Lecithin, Natural Flavor."], s["ingredients_snippets"])
         self.assertEqual(["Calories 190", "Total Fat 7g", "Sodium 180mg", "Protein 3g"], s["nutrition_lines"])
         blob = json.dumps(s)
         self.assertNotIn("Great taste", blob)          # marketing text is not kept
@@ -38,6 +38,15 @@ class FetchTest(unittest.TestCase):
     def test_other_barcode_not_matched(self):
         raw = open(os.path.join(HERE, "webfound_fetch_samples", "https_www_example_com_p_1.html")).read()
         self.assertFalse(w.summarize("https://www.example.com/p/1", raw, "0016000435339")["mentions_barcode"])
+
+    def test_one_ingredient_per_line(self):
+        raw = open(os.path.join(HERE, "webfound_fetch_samples", "https_incidecoder_com_products_x.html")).read()
+        s = w.summarize("https://incidecoder.com/products/x", raw, "0859581006532")
+        self.assertEqual(["Aqua, Stearic Acid, Sorbitol, Myristic Acid, Glycerin, Lauric Acid, Parfum"], s["ingredients_snippets"])
+
+    def test_list_stops_at_next_section(self):
+        self.assertEqual(["Water, Sugar, Salt, Yeast."], w.ingredient_snippets("Ingredients: Water, Sugar, Salt, Yeast.\nAllergens: none\nNutrition"))
+        self.assertEqual(["Water, Sugar, Salt, Yeast"], w.ingredient_snippets("INGREDIENTS\nWater, Sugar, Salt, Yeast\nContains: wheat"))
 
     def test_marketing_ingredients_line_ignored(self):
         self.assertEqual([], w.ingredient_snippets("Made with simple ingredients you love\nBuy now"))
