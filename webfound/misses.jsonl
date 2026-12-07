@@ -27,3 +27,11 @@
 {"barcode": "6223004834028", "checked_at": "2026-12-07T00:04:01Z", "reason": "no search result"}
 {"barcode": "667553848178", "checked_at": "2026-12-07T00:04:01Z", "reason": "no search result"}
 {"barcode": "6973474682222", "checked_at": "2026-12-07T00:04:01Z", "reason": "no search result"}
+{"barcode": "0015000047757", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list"}
+{"barcode": "0015839008707", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list"}
+{"barcode": "0070221014063", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list"}
+{"barcode": "0200243013427", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list"}
+{"barcode": "0208120011511", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list"}
+{"barcode": "0260247010785", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list"}
+{"barcode": "0850047450432", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list (page with a list shows a different GTIN 850047450234)"}
+{"barcode": "0859581006532", "checked_at": "2026-12-07T01:04:07Z", "reason": "no page with this product and an ingredient list (only a name-only match on an INCI aggregator; variety not confirmed)"}
