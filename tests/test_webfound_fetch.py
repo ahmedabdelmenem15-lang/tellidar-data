@@ -48,6 +48,12 @@ class FetchTest(unittest.TestCase):
         self.assertEqual(["Water, Sugar, Salt, Yeast."], w.ingredient_snippets("Ingredients: Water, Sugar, Salt, Yeast.\nAllergens: none\nNutrition"))
         self.assertEqual(["Water, Sugar, Salt, Yeast"], w.ingredient_snippets("INGREDIENTS\nWater, Sugar, Salt, Yeast\nContains: wheat"))
 
+    def test_navigation_and_boilerplate_ignored(self):
+        for txt in ("Ingredients\nBreakfast\nHoney & Syrup\nButter\nCheese\nCoffee\nView all\nDeals",
+                    "Ingredients\nDecode INCI\nLogin\nRegister\nProducts",
+                    "Ingredients: , allergen, or other product information displayed on our website, as it is provided by manufacturers."):
+            self.assertEqual([], w.ingredient_snippets(txt), txt)
+
     def test_marketing_ingredients_line_ignored(self):
         self.assertEqual([], w.ingredient_snippets("Made with simple ingredients you love\nBuy now"))
 

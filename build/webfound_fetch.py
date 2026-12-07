@@ -41,6 +41,10 @@ BARCODE_RE = re.compile(r"^\d{8,14}$")
 
 ING_HEAD = re.compile(r"(?i)\b(?:full\s+|complete\s+)?(?:ingredients?|ingrédients|zutaten|ingredientes|ingredienti|inci)"
                       r"(?:\s+(?:overview|list|explained|declaration))?\b|المكونات|مكونات")
+# words that mark site navigation / boilerplate, not an ingredient list
+NAV_WORDS = re.compile(r"(?i)\b(login|log in|register|sign in|cart|checkout|menu|submenu|view all|shop|deals|clearance|"
+                       r"products|categories|account|wishlist|subscribe|newsletter|zoom|add the|could you|missing|"
+                       r"website|displayed|formulas|uploaded by|decode|we.re now|same site|click|learn more)\b")
 # a line that starts the next section ends the ingredient list
 STOP_HEAD = re.compile(r"(?i)^(allergen|contains\b|may contain|nutrition|directions|how to use|usage|warnings?|caution|"
                        r"storage|store\b|highlights|description|reviews?|skim through|ingredients explained|details|"
@@ -194,10 +198,20 @@ def ingredient_snippets(text: str) -> list[str]:
             chunk = ", ".join(x.strip().rstrip(",") for x in parts if x.strip(" ,"))
         else:
             chunk = " ".join(parts)
-        chunk = re.sub(r"\s+", " ", chunk).strip()[:SNIP_ING]
-        # an ingredient list has several comma-separated items
-        if chunk.count(",") + chunk.count("،") >= 3 and chunk not in out:
-            out.append(chunk)
+        chunk = re.sub(r"\s+", " ", chunk).strip(" ,")[:SNIP_ING]
+        # an ingredient list has several comma-separated items, of ingredient-like length,
+        # and no navigation / boilerplate words
+        items = [x.strip() for x in re.split(r"[,،]", chunk) if x.strip()]
+        if len(items) < 4 or chunk in out:
+            continue
+        if len(NAV_WORDS.findall(chunk)) >= 1:
+            continue
+        if any(ord(ch) > 0x2600 and not ("\u0600" <= ch <= "\u06ff") for ch in chunk):   # emoji / symbols
+            continue
+        avg = sum(len(x) for x in items) / len(items)
+        if not (2 <= avg <= 45):
+            continue
+        out.append(chunk)
         if len(out) >= 3:
             break
     return out
