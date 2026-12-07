@@ -1,0 +1,34 @@
+{
+ "barcode": "0859581006532",
+ "searched_at": "2026-12-06T23:04:35Z",
+ "fetched_at": "2026-12-07T00:21:11Z",
+ "pages": [
+  {
+   "url": "https://incidecoder.com/products/dove-nourishing-body-care",
+   "title": "Dove Nourishing Body Care Beauty Cream ingredients (Explained)",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "Aqua, Stearic Acid, Sorbitol, Paraffinum Liquidum, Glyceryl Stearate, Caprylic/​Capric Triglyceride, Dimethicone, Theobroma Cacao Seed Butter, Petrolatum, [more]Aluminum Starch Octenylsuccinate, Cetyl Alcohol, Potassium Hydroxide, Phenoxyethanol, Magnesium Aluminum Silicate, Parfum, Carbomer, Methylparaben, Propylparaben, Disodium EDTA, Potassium Carbonate, Tocopherol, BHT, Alpha-Isomethyl Ionone, Butylphenyl Methylpropional, Citronellol, Coumarin, Hexyl Cinnamal, Limonene, Linalool, [less], Read more on how to read an ingredient list >>, Compare, Report Error, Embed",
+    ">>, Compare, Report Error, Embed",
+    "Antioxidant:, Tocopherol, Show all ingredients by function, Other Ingredients, Antioxidant:, BHT, Buffering:, Potassium Hydroxide, Potassium Carbonate, Chelating:, Disodium EDTA, Emollient:, Stearic Acid, Paraffinum Liquidum, Glyceryl Stearate, Caprylic/​Capric Triglyceride, Dimethicone, Theobroma Cacao Seed Butter, Petrolatum, Cetyl Alcohol, Emulsifying:, Glyceryl Stearate, Moisturizer/humectant:, Sorbitol, Perfuming:, Parfum, Propylparaben, Alpha-Isomethyl Ionone, Butylphenyl Methylpropional, Citronellol, Coumarin, Hexyl Cinnamal, Limonene, Linalool, Preservative:, Phenoxyethanol, Methylparaben, Propylparaben, BHT, Solvent:, Aqua, Paraffinum Liquidum, Limonene, Viscosity controlling:, Stearic Acid, Aluminum Starch Octenylsuccinate, Cetyl Alcohol, Magnesium Aluminum Silicate, Carbomer"
+   ],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": true,
+   "name": "dove nourishing body care",
+   "brands": "Dove",
+   "has_ingredients": false
+  }
+ }
+}
