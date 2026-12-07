@@ -1,0 +1,29 @@
+{
+ "barcode": "0208120011511",
+ "searched_at": "2026-12-06T23:04:35Z",
+ "fetched_at": "2026-12-07T00:17:48Z",
+ "pages": [
+  {
+   "url": "https://honeysucklewhite.com/products/fresh-turkey-breast-cutlets",
+   "status": 404
+  },
+  {
+   "url": "https://www.heb.com/product-detail/honeysuckle-white-turkey-breast-cutlets/372414",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Turkey Cutlets",
+   "brands": "Honeysuckle White",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

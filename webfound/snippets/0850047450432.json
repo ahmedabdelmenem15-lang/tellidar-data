@@ -1,0 +1,67 @@
+{
+ "barcode": "0850047450432",
+ "searched_at": "2026-12-06T23:04:35Z",
+ "fetched_at": "2026-12-07T00:18:04Z",
+ "pages": [
+  {
+   "url": "https://www.nassaucandy.com/7th-heaven-oat-milk-hazelnut-cream-and-rice-crisps-cups-1-5-oz.html",
+   "title": "7th Heaven Oat Milk Hazelnut Cream Rice Crisps Cups | Nassau Candy",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "Breakfast, Honey & Syrup, Butter, Charcuterie & Salumi, Cheese, Coffee, Tea & Cocoa, Crackers & Bread Products, Dips & Spreads, Ethnic, Fish Products, Gourmet Confections & Cookies, Oils & Vinegars, Pasta, Prepared Food, Preserves, Spreads & Accompaniments, Rice & Grains, Salad Toppers, Sauces, Salsas, Condiments, Dressings & Marinades, Shipper Displays, Snack Bars, Snacks & Healthy Snacks, Soup & Soup Mixes, Spices, Vegetables, Olives & Pickles, Yogurt & Cream, Nuts, Fruit & Mixes, Dried Fruits & Veggies, Glacé, Granola, Nuts & Seeds, Trail & Snack Mixes, Beverages, Cocktail Mixes, Cocoa, Coffee, Dairy Substitute, Energy Drinks, Juice & Water, Specialty Soda, Tea, Wellness Tonics, Protein Shakes, Refrigerated, Accompaniments, Butter, Charcuterie & Salumi, Cheese, Dips, Spreads, Dressing & Sauces, Fresh Pasta, Olive Bar, Seafood, Yogurt & Cream, Household Care, Air Fresheners, Candles & Incense, Cleansers, Detergent & Soap, Essential Oils, Household & Natural Living, Laundry Detergent & Products, Personal Care, Bath, Body & Facial Skin Care, Essential Oils, Hair Care, Health Care, Household & Natural Living, Oral Care, Shaving, Soaps & Deodorant, Grab & Go, Nostalgia, Gluten Free, Organic, What's New, Regional, Florida, New York, San Francisco, Island Natural, PA Dutch Candies, Hospitality & Foodservice, Account",
+    ", allergen, or other product information displayed on our website, as it is provided by manufacturers. Product formulas may be updated or change over time. Customers should review the product's label or contact the manufacturer directly if you have product questions. For any specific healthcare questions or concerns regarding the products displayed, we recommend consulting a licensed healthcare professional."
+   ],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.candydirect.com/products/oat-milk-hazelnut-rice-crisps-6ct",
+   "title": "7th Heaven Oat Milk Hazelnut Cream and Rice Crisps Candy Cups - 6 Count – CandyDirect.com",
+   "status": 200,
+   "mentions_barcode": true,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": [
+    "37% less sugar than leading cup brands"
+   ]
+  },
+  {
+   "url": "https://www.broadwaycandy.com/products/hea304",
+   "title": "7th Heaven Hazelnut & Rice Crisps Cups 42g\n– Broadway Candy",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "7th Heaven Hazelnut Cream and Rice Crisps Cream Cups Oat Milk Chocolate 42g",
+    "brand": "7th Heaven",
+    "ids": [
+     "850047450234",
+     "HEA304-1"
+    ]
+   },
+   "ingredients_snippets": [
+    "Sweetener, Dietary, Gluten Free, Sugar Free, Vegan, Dairy Free, High Protein, Bulk Candy, DEALS, ⏳Short-Dated Clearance, ⚡Warehouse Clearance, 💸 Buy One Get One FREE, Christmas, All Christmas, Stocking Fillers, Search, Close, Subtotal, £0.00, Check out, Shipping, taxes, and discount codes calculated at checkout., Your cart is currently empty., Home, Shop All, Brands, Candy & Chocolate, Expand submenu, Candy & Chocolate, View all, Candy & Sweets, Chewing Gum, Chocolate, Gift Hampers & Jars, Jelly Beans, Lollipops, Marshmallows, Nougat, Taffy, Crisps & Snacks, Expand submenu, Crisps & Snacks, View all, Office Snacks, Bars, Cereal & Granola, Cookies, Crackers, Crisps, Fruit Snacks, Ice Pops, Nuts, Pretzels, Popcorn, Vegan Jerky, Vegetable Chips, Drinks, Expand submenu, Drinks, View all, Coffee, Drink Mixes, Hot Chocolate & Cacao Powder, Fruit Juices, Iced Coffee & Iced Tea, Protein Drinks & Shakes, Soda, Tea, Grocery, Expand submenu, Grocery, View all, Baking Goods, Honey, Oil & Vinegar, Pasta & Noodles, Sauces & Dressings, Spices & Rubs, Stock & Gravy, Sushi Ingredients, Sweetener",
+    "Sweetener, Dietary, Expand submenu, Dietary, View all, Gluten Free, Sugar Free, Vegan, Dairy Free, High Protein, Bulk Candy, DEALS, Expand submenu, DEALS, View all, ⏳Short-Dated Clearance, ⚡Warehouse Clearance, 💸 Buy One Get One FREE, Christmas, Expand submenu, Christmas, View all, All Christmas, Stocking Fillers, Top searched, Now on sale, Sale, Drizzilicious Mini Rice Cake Bites Variety | 113g Bags | Pack of 5 by Broadway Candy, +8 more options, 82 reviews, Drizzilicious, Sale price£2799, £27.99, Regular price, £2995, £29.95, Save 7%",
+    ", these 100% vegan chocolate cups are completely dairy free, lactose free, and non GMO. The rich hazelnut cream paired with crunchy rice crisps creates a perfectly balanced texture and flavour, ideal for anyone looking for premium vegan sweets or oat milk chocolate snacks."
+   ],
+   "nutrition_lines": [
+    "Voortman Sugar Free Fudge Brownie Chocolate Chip Cookies 227g",
+    "Voortman Sugar Free Iced Almonette Cookies 227g"
+   ]
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Oat Milk, Hazelnut Cream, And Rice Crisps Cups Chocolate Confection",
+   "brands": "7th Heaven",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
