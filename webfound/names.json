@@ -79,6 +79,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-06T22:16:53Z"
  },
+ "0034742072445": {
+  "name": "Organic Daybreak Blend",
+  "brand": "Wawona",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-07T21:36:12Z"
+ },
  "0039278040708": {
   "name": "Ginger Chews",
   "brand": "Original",
