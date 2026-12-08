@@ -223,6 +223,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-06T22:17:44Z"
  },
+ "5999883716724": {
+  "name": "Omega-3 1200 mg halolaj + E-vitamin",
+  "brand": "Superbrands Jutavit",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-08T21:28:00Z"
+ },
  "6222014301353": {
   "name": "Plain Yogurt",
   "brand": "Juhayna",
@@ -246,6 +254,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-08T03:38:45Z"
+ },
+ "6223001878018": {
+  "name": "المراعي كامل الدسم",
+  "brand": "المراعي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-08T21:28:03Z"
  },
  "6223004834028": {
   "name": "",
