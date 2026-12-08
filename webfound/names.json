@@ -223,6 +223,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-06T22:17:44Z"
  },
+ "6222014301353": {
+  "name": "Plain Yogurt",
+  "brand": "Juhayna",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-08T14:44:50Z"
+ },
+ "6223001871903": {
+  "name": "Full fat yogurt",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-08T14:44:53Z"
+ },
  "6223001875239": {
   "name": "",
   "brand": "",
