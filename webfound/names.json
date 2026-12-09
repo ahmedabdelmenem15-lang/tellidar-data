@@ -286,5 +286,53 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-06T22:17:52Z"
+ },
+ "9300633304386": {
+  "name": "Essentials Tuna in Oil",
+  "brand": "Woolworths",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-09T11:19:22Z"
+ },
+ "9332172020595": {
+  "name": "Pot Set Greek Yoghurt ('25)",
+  "brand": "Barambah Organics",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-09T11:19:25Z"
+ },
+ "9339687027149": {
+  "name": "Lean beef mince",
+  "brand": "Macro wholefoods market",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-09T11:19:28Z"
+ },
+ "9339687269914": {
+  "name": "Chicken Breast Fillets",
+  "brand": "Woolworths",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-09T11:19:30Z"
+ },
+ "9339687390526": {
+  "name": "Tuna chunks in oil",
+  "brand": "Woolworths Essentials",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-09T11:19:33Z"
+ },
+ "9343787099050": {
+  "name": "Vanilla Bean Organic Yogurt",
+  "brand": "Fiveamorganic",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-09T11:19:36Z"
  }
 }
