@@ -1,0 +1,25 @@
+{
+ "barcode": "9339687027149",
+ "searched_at": "2026-12-11T18:04:30Z",
+ "fetched_at": "2026-12-11T18:05:53Z",
+ "pages": [
+  {
+   "url": "https://www.woolworths.com.au/shop/productdetails/672975/macro-organic-lean-beef-mince",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Lean beef mince",
+   "brands": "Macro wholefoods market",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

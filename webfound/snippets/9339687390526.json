@@ -1,0 +1,33 @@
+{
+ "barcode": "9339687390526",
+ "searched_at": "2026-12-11T18:04:30Z",
+ "fetched_at": "2026-12-11T18:05:56Z",
+ "pages": [
+  {
+   "url": "https://www.woolworths.co.nz/shop/product-details/94681/woolworths-essentials-tuna-chunks-in-oil",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.woolworths.com.au/shop/productdetails/30438/woolworths-tuna-in-oil",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.woolworths.co.nz/shop/product-details/30438",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Tuna chunks in oil",
+   "brands": "Woolworths Essentials",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

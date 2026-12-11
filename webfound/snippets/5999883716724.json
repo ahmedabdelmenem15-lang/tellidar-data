@@ -1,0 +1,25 @@
+{
+ "barcode": "5999883716724",
+ "searched_at": "2026-12-11T18:04:30Z",
+ "fetched_at": "2026-12-11T18:04:57Z",
+ "pages": [
+  {
+   "url": "https://www.kifli.hu/en-HU/76891-jutavit-mega-omega-3-fish-oil-capsules-100x",
+   "status": 403
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Omega-3 1200 mg halolaj + E-vitamin",
+   "brands": "Superbrands Jutavit",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

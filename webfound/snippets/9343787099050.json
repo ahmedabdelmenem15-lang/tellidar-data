@@ -1,0 +1,33 @@
+{
+ "barcode": "9343787099050",
+ "searched_at": "2026-12-11T18:04:30Z",
+ "fetched_at": "2026-12-11T18:05:59Z",
+ "pages": [
+  {
+   "url": "https://www.woolworths.com.au/shop/productdetails/919572/five-am-organic-yoghurt-vanilla-bean",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.woolworths.com.au/shop/productdetails/920572/five-am-organic-yoghurt-vanilla-bean",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.woolworths.com.au/shop/productdetails/705169/five-am-organic-vanilla-bean-yoghurt",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Vanilla Bean Organic Yogurt",
+   "brands": "Fiveamorganic",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

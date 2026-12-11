@@ -1,0 +1,45 @@
+{
+ "barcode": "9332172020595",
+ "searched_at": "2026-12-11T18:04:30Z",
+ "fetched_at": "2026-12-11T18:05:50Z",
+ "pages": [
+  {
+   "url": "https://www.grocerize.com.au/product/7955370541139/barambah-organics-greek-style-pot-set-yoghurt-1kg",
+   "status": 404
+  },
+  {
+   "url": "https://frozberries.com.au/products/barambah-organics-plain-greek-style-yoghurt-1-kg/",
+   "title": "Barambah Organics Greek Yoghurt 1kg | Frozberries",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Barambah Organics Plain Greek Style Yoghurt 1 Kg",
+    "brand": "Barambah Organics",
+    "ids": [
+     "BARGRKY1KG"
+    ]
+   },
+   "ingredients_snippets": [
+    "nutrition, images, and country of origin are supplied by manufacturers and may change without notice. We update information regularly, but delays may occur."
+   ],
+   "nutrition_lines": [
+    "Milk fat: 6.0g per 100g, organic milk and cream",
+    "Sugar: 7.3g per 100g, no added sugar"
+   ]
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Pot Set Greek Yoghurt ('25)",
+   "brands": "Barambah Organics",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
