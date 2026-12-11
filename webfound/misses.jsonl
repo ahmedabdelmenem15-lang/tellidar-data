@@ -42,3 +42,10 @@
 {"barcode": "6223001871903", "checked_at": "2026-12-11T18:04:30Z", "reason": "no search result"}
 {"barcode": "6223001875239", "checked_at": "2026-12-11T18:04:30Z", "reason": "no search result"}
 {"barcode": "8800272721489", "checked_at": "2026-12-11T18:04:30Z", "reason": "no search result"}
+{"barcode": "5999883716724", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer page refused fetch, 403)"}
+{"barcode": "6222014301353", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer pages disallowed by robots.txt)"}
+{"barcode": "9300633304386", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer pages disallowed by robots.txt)"}
+{"barcode": "9332172020595", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (only boilerplate snippet, no barcode match)"}
+{"barcode": "9339687027149", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer page disallowed by robots.txt)"}
+{"barcode": "9339687390526", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer pages disallowed by robots.txt)"}
+{"barcode": "9343787099050", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer pages disallowed by robots.txt)"}
