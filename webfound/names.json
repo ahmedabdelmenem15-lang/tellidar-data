@@ -223,6 +223,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-06T22:17:44Z"
  },
+ "3948764052910": {
+  "name": "Limca",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-12T11:42:46Z"
+ },
  "5999883716724": {
   "name": "Omega-3 1200 mg halolaj + E-vitamin",
   "brand": "Superbrands Jutavit",
@@ -294,6 +302,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-11T02:22:10Z"
+ },
+ "8901764012716": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-12T11:42:49Z"
+ },
+ "8908000738270": {
+  "name": "Meriba",
+  "brand": "Meriba",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-12T11:42:51Z"
  },
  "9300633304386": {
   "name": "Essentials Tuna in Oil",
