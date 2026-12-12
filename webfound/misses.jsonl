@@ -49,3 +49,6 @@
 {"barcode": "9339687027149", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer page disallowed by robots.txt)"}
 {"barcode": "9339687390526", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer pages disallowed by robots.txt)"}
 {"barcode": "9343787099050", "checked_at": "2026-12-11T20:10:11Z", "reason": "no page with this product and an ingredient list (retailer pages disallowed by robots.txt)"}
+{"barcode": "3948764052910", "checked_at": "2026-12-12T14:13:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "8908000738270", "checked_at": "2026-12-12T14:13:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "8901764012716", "checked_at": "2026-12-12T14:13:00Z", "reason": "no search result"}
