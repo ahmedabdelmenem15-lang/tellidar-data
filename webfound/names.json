@@ -231,6 +231,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-12T11:42:46Z"
  },
+ "4056489728856": {
+  "name": "",
+  "brand": "Lidl",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-12T23:32:56Z"
+ },
  "5999883716724": {
   "name": "Omega-3 1200 mg halolaj + E-vitamin",
   "brand": "Superbrands Jutavit",
