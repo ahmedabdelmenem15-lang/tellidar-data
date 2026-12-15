@@ -223,6 +223,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:45Z"
  },
+ "14425903": {
+  "name": "جبنة",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-15T22:50:41Z"
+ },
+ "2130396004547": {
+  "name": "",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-15T22:50:44Z"
+ },
  "3067163651286": {
   "name": "Foie gras de canard entier du sud ouest",
   "brand": "Terres Paysannes",
@@ -230,6 +246,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T02:17:34Z"
+ },
+ "3251350163007": {
+  "name": "جبنة أبو الولد",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-15T22:50:47Z"
  },
  "3948764052910": {
   "name": "Limca",
@@ -253,7 +277,15 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-08T21:28:00Z"
+  "checked_at": "2026-12-15T22:50:51Z"
+ },
+ "6210201379124": {
+  "name": "جبنة بالكريمة هزار 100غم",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-15T22:50:54Z"
  },
  "6222014301353": {
   "name": "Plain Yogurt",
@@ -262,6 +294,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T15:15:32Z"
+ },
+ "6223000208946": {
+  "name": "جبنة مربعات بالقشطة",
+  "brand": "panda",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-15T22:50:57Z"
  },
  "6223001871903": {
   "name": "Full fat yogurt",
@@ -285,7 +325,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-08T21:28:03Z"
+  "checked_at": "2026-12-15T22:51:00Z"
  },
  "6223004834028": {
   "name": "",
@@ -294,6 +334,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:49Z"
+ },
+ "6267287302041": {
+  "name": "كاله جبنه بالقشطه",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-15T22:51:04Z"
+ },
+ "6291108340349": {
+  "name": "جبنة باينر",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-15T22:51:07Z"
  },
  "667553848178": {
   "name": "",
@@ -382,5 +438,13 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-09T11:19:36Z"
+ },
+ "9415007018728": {
+  "name": "جبنة كريمة قابلة للدهن",
+  "brand": "Anchor",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-15T22:51:10Z"
  }
 }
