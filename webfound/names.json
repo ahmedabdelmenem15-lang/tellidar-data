@@ -295,6 +295,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T16:13:42Z"
  },
+ "5056357915240": {
+  "name": "Mars secret centre biscuits",
+  "brand": "Mars",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T18:10:17Z"
+ },
  "5711953022883": {
   "name": "جبنة فيتا بوك",
   "brand": "جبنا فيتا",
@@ -342,6 +350,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T04:19:27Z"
+ },
+ "6221333005966": {
+  "name": "شيبسي",
+  "brand": "Lay's, شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T18:10:20Z"
  },
  "6222014301353": {
   "name": "Plain Yogurt",
@@ -447,6 +463,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:51:07Z"
  },
+ "6521009007837": {
+  "name": "",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-16T18:10:23Z"
+ },
  "667553848178": {
   "name": "",
   "brand": "",
@@ -463,6 +487,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:55Z"
  },
+ "7290000071008": {
+  "name": "بسكوت اوسم حلقات 60gm",
+  "brand": "אסם",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T18:10:26Z"
+ },
  "7290106720626": {
   "name": "شيبس جبنه Cheetos 80gm",
   "brand": "Cheetos",
@@ -478,6 +510,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T16:13:51Z"
+ },
+ "8690504114161": {
+  "name": "بسكوت بسكريم صغير",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T18:10:29Z"
  },
  "8800272721489": {
   "name": "",
@@ -502,6 +542,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-12T11:42:51Z"
+ },
+ "9222445228233": {
+  "name": "شيبسي اكسلانس ملح",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T18:10:38Z"
  },
  "9300633304386": {
   "name": "Essentials Tuna in Oil",
