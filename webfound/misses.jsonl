@@ -64,3 +64,11 @@
 {"barcode": "6281102101176", "checked_at": "2026-12-16T02:10:30Z", "reason": "no search result"}
 {"barcode": "6287004290857", "checked_at": "2026-12-16T02:10:30Z", "reason": "no search result"}
 {"barcode": "6291108340349", "checked_at": "2026-12-16T02:10:30Z", "reason": "no search result"}
+{"barcode": "3251350163007", "checked_at": "2026-12-16T14:20:00Z", "reason": "no page with this product and an ingredient list (retailer page had no ingredients; others robots-disallowed/403)"}
+{"barcode": "5711953022883", "checked_at": "2026-12-16T14:20:00Z", "reason": "no page with this product and an ingredient list (brand pages are for other Puck barcodes 5711953022869/5711953031144)"}
+{"barcode": "9415007018728", "checked_at": "2026-12-16T14:20:00Z", "reason": "no page with this product and an ingredient list (only Anchor NZ page, no barcode; regional variant not confirmed)"}
+{"barcode": "20342104", "checked_at": "2026-12-16T14:20:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "7290106720626", "checked_at": "2026-12-16T14:20:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "6221031003943", "checked_at": "2026-12-16T14:20:00Z", "reason": "no search result"}
+{"barcode": "6221031003981", "checked_at": "2026-12-16T14:20:00Z", "reason": "no search result (only carrefouregypt.com pages, robots-disallowed; size not confirmed)"}
+{"barcode": "6223000755891", "checked_at": "2026-12-16T14:20:00Z", "reason": "no search result (only carrefouregypt.com pages for other Gebnety varieties, robots-disallowed)"}
