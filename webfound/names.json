@@ -239,6 +239,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:41Z"
  },
+ "20342104": {
+  "name": "",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-16T04:19:24Z"
+ },
  "2130396004547": {
   "name": "",
   "brand": "",
@@ -303,6 +311,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:50:54Z"
  },
+ "6221031003981": {
+  "name": "شيبسي جبنة متبلة",
+  "brand": "شبيب",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T04:19:27Z"
+ },
  "6222014301353": {
   "name": "Plain Yogurt",
   "brand": "Juhayna",
@@ -318,6 +334,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:57Z"
+ },
+ "6223000755891": {
+  "name": "جبنة جبنتي",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T04:19:30Z"
  },
  "6223000756218": {
   "name": "جبنة فيتا",
@@ -406,6 +430,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:55Z"
+ },
+ "7290106720626": {
+  "name": "شيبس جبنه Cheetos 80gm",
+  "brand": "Cheetos",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-16T04:19:33Z"
  },
  "8800272721489": {
   "name": "",
