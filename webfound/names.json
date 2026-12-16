@@ -159,6 +159,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:24Z"
  },
+ "0612330651328": {
+  "name": "شامبو",
+  "brand": "",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:09:58Z"
+ },
  "0642205535255": {
   "name": "Ground turkey",
   "brand": "Honeysuckle white",
@@ -255,6 +263,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:50:44Z"
  },
+ "2740958537675": {
+  "name": "شامبو",
+  "brand": "",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:01Z"
+ },
  "3067163651286": {
   "name": "Foie gras de canard entier du sud ouest",
   "brand": "Terres Paysannes",
@@ -286,6 +302,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-12T23:32:56Z"
+ },
+ "4084500795297": {
+  "name": "بانتين شامبو",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:04Z"
+ },
+ "4605516026313": {
+  "name": "АЛЕНКА ВАФЕЛЬНЫЙ ТОРТ",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-16T20:10:07Z"
  },
  "5056357908136": {
   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
@@ -327,6 +359,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-16T16:13:45Z"
  },
+ "6132502982080": {
+  "name": "كريم مرطب لليدين she",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:10Z"
+ },
  "6210201379124": {
   "name": "جبنة بالكريمة هزار 100غم",
   "brand": "",
@@ -334,6 +374,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:50:54Z"
+ },
+ "6221031002120": {
+  "name": "شيبسي جبنه",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:12Z"
+ },
+ "6221031002137": {
+  "name": "شيبسي كباب عالفحم",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:15Z"
  },
  "6221031003943": {
   "name": "Chips",
@@ -343,6 +399,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-16T14:27:20Z"
  },
+ "6221031003950": {
+  "name": "شيبسي كباب حله 15ج",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:19Z"
+ },
  "6221031003981": {
   "name": "شيبسي جبنة متبلة",
   "brand": "شبيب",
@@ -350,6 +414,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T04:19:27Z"
+ },
+ "6221031492211": {
+  "name": "شيبسى",
+  "brand": "شيبسى",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-16T20:10:21Z"
  },
  "6221333005966": {
   "name": "شيبسي",
@@ -366,6 +438,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T15:15:32Z"
+ },
+ "6222035227533": {
+  "name": "شيبسي سيتوس جبنه حلوه",
+  "brand": "balance",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:24Z"
+ },
+ "6222035238348": {
+  "name": "شيبسي اكسلانس شيلي رانش",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:27Z"
  },
  "6223000208946": {
   "name": "جبنة مربعات بالقشطة",
@@ -479,6 +567,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:52Z"
  },
+ "6929992820615": {
+  "name": "شامبو ‏",
+  "brand": "Venus",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:30Z"
+ },
  "6973474682222": {
   "name": "",
   "brand": "",
@@ -518,6 +614,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T18:10:29Z"
+ },
+ "8710447223352": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T20:10:33Z"
  },
  "8800272721489": {
   "name": "",
