@@ -1,0 +1,66 @@
+{
+ "barcode": "5711953022883",
+ "searched_at": "2026-12-16T02:10:30Z",
+ "fetched_at": "2026-12-16T02:10:51Z",
+ "pages": [
+  {
+   "url": "https://puckarabia.com/en/products/premium-feta-cheese",
+   "title": "Premium Feta Cheese",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Premium feta cheese",
+    "brand": "Puck",
+    "ids": [
+     "5711953022869",
+     "5711953022869"
+    ]
+   },
+   "ingredients_snippets": [
+    "Pasteurized cow's milk, salt, acidity regulator (E575), microbial rennet How to store Keep refrigerated at 2-5°C."
+   ],
+   "nutrition_lines": [
+    "Pasteurized cow's milk, salt, acidity regulator (E575), microbial rennet",
+    "Calories 225"
+   ]
+  },
+  {
+   "url": "https://www.puckarabia.com/en/products/premium-cubed-feta-cheese",
+   "title": "Cubed Feta Cheese",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Cubed feta cheese",
+    "brand": "Puck",
+    "ids": [
+     "5711953031144",
+     "5711953031144"
+    ]
+   },
+   "ingredients_snippets": [
+    "Cheese (Pasteurized cow's milk, salt, lactic acid culture, rennet (microbial), calcium chloride). Brine (Water, salt, calcium chloride and lactic acid)."
+   ],
+   "nutrition_lines": [
+    "Calories 260"
+   ]
+  },
+  {
+   "url": "https://choithrams.com/en/catalogue/puck-cubed-feta-cheese-drainer-200g_8264/",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "جبنة فيتا بوك",
+   "brands": "جبنا فيتا",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

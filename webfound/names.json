@@ -375,6 +375,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T01:45:45Z"
  },
+ "6287004290857": {
+  "name": "أنكور جبنة كريم",
+  "brand": "أنكور",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-16T02:10:43Z"
+ },
  "6291108340349": {
   "name": "جبنة باينر",
   "brand": "",

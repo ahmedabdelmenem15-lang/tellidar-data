@@ -1,0 +1,44 @@
+{
+ "barcode": "3251350163007",
+ "searched_at": "2026-12-16T02:10:30Z",
+ "fetched_at": "2026-12-16T02:11:28Z",
+ "pages": [
+  {
+   "url": "https://gcc.luluhypermarket.com/regal-picon-cheese-triangles-8-portions-120-g/p/100565/",
+   "title": "Regal Picon Cheese Triangles 8 Portions 120 g Online at Best Price | Lulu UAE",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Regal Picon Cheese Triangles 8 Portions 120 g",
+    "brand": "Regal Picon",
+    "ids": [
+     "100565"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.carrefouruae.com/mafuae/en/spread-processed-cheese/regalpicon-triangle-8p-120gr/p/11780",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.spinneys.com/en-sa/catalogue/regal-picon-cheese-32-portions-480g_78485",
+   "status": 403
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "جبنة أبو الولد",
+   "brands": "",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
