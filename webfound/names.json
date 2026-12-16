@@ -287,6 +287,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-12T23:32:56Z"
  },
+ "5056357908136": {
+  "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
+  "brand": "Galaxy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T16:13:42Z"
+ },
  "5711953022883": {
   "name": "جبنة فيتا بوك",
   "brand": "جبنا فيتا",
@@ -302,6 +310,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:51Z"
+ },
+ "6132112300038": {
+  "name": "بسكوت",
+  "brand": "chakinb",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-16T16:13:45Z"
  },
  "6210201379124": {
   "name": "جبنة بالكريمة هزار 100غم",
@@ -415,6 +431,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-16T02:10:43Z"
  },
+ "6287007081186": {
+  "name": "شامبو يد",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T16:13:48Z"
+ },
  "6291108340349": {
   "name": "جبنة باينر",
   "brand": "",
@@ -446,6 +470,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-16T04:19:33Z"
+ },
+ "8410376064483": {
+  "name": "Finas Gullón Avena y Choco",
+  "brand": "Gullón",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T16:13:51Z"
  },
  "8800272721489": {
   "name": "",
