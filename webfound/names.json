@@ -407,6 +407,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:19Z"
  },
+ "6221031003974": {
+  "name": "شيبسي طماطم سوبر 15ج",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T22:14:19Z"
+ },
  "6221031003981": {
   "name": "شيبسي جبنة متبلة",
   "brand": "شبيب",
@@ -519,6 +527,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:51:04Z"
  },
+ "6281004253737": {
+  "name": "بسكويت غندور",
+  "brand": "غندور",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T22:14:22Z"
+ },
  "6281102101176": {
   "name": "جبنة سالم 8 قطع",
   "brand": "سالم",
@@ -583,6 +599,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:55Z"
  },
+ "7290000070919": {
+  "name": "بسكوت بيجلا اوسم اشكال 300gm",
+  "brand": "אסם",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T22:14:25Z"
+ },
  "7290000071008": {
   "name": "بسكوت اوسم حلقات 60gm",
   "brand": "אסם",
@@ -606,6 +630,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T16:13:51Z"
+ },
+ "8681323001794": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T22:14:28Z"
  },
  "8690504114161": {
   "name": "بسكوت بسكريم صغير",
