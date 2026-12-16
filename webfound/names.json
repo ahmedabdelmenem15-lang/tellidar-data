@@ -279,6 +279,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-12T23:32:56Z"
  },
+ "5711953022883": {
+  "name": "جبنة فيتا بوك",
+  "brand": "جبنا فيتا",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T01:45:40Z"
+ },
  "5999883716724": {
   "name": "Omega-3 1200 mg halolaj + E-vitamin",
   "brand": "Superbrands Jutavit",
@@ -310,6 +318,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:57Z"
+ },
+ "6223000756218": {
+  "name": "جبنة فيتا",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T01:45:43Z"
  },
  "6223001871903": {
   "name": "Full fat yogurt",
@@ -350,6 +366,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:51:04Z"
+ },
+ "6281102101176": {
+  "name": "جبنة سالم 8 قطع",
+  "brand": "سالم",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-16T01:45:45Z"
  },
  "6291108340349": {
   "name": "جبنة باينر",
