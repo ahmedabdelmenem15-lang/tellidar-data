@@ -1,0 +1,33 @@
+{
+ "barcode": "5056357908136",
+ "searched_at": "2026-12-16T20:10:28Z",
+ "fetched_at": "2026-12-16T21:16:54Z",
+ "pages": [
+  {
+   "url": "https://groceries.morrisons.com/products/galaxy-orange-digestive-biscuits/112668347",
+   "status": 404
+  },
+  {
+   "url": "https://groceries.morrisons.com/webshop/product/Galaxy-Orange-Digestive-Biscuits/606216011",
+   "status": 404
+  },
+  {
+   "url": "https://mcgrocer.com/products/galaxy-orange-chocolate-digestives",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
+   "brands": "Galaxy",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

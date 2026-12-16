@@ -1,0 +1,48 @@
+{
+ "barcode": "5056357915240",
+ "searched_at": "2026-12-16T20:10:28Z",
+ "fetched_at": "2026-12-16T21:16:45Z",
+ "pages": [
+  {
+   "url": "https://www.poundland.co.uk/mars-secret-centres-biscuits-132g",
+   "title": "Poundland | Amazing value every day",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.auchan.fr/mars-secret-centre-biscuits/pr-C1736688",
+   "title": "MARS Secret centre biscuits 132g pas cher - Auchan.fr",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "Chocolat au lait (40%) (sucre, beurre de cacao, LAIT écrémé en poudre, pâte de cacao, lactose et protéine de lactosérum (LAIT), graisse végétale (palme), lactosérum en poudre (LAIT), matière grasse LAITIERE, émulsifiants (lécithines de SOJA, E476), extrait de vanille), biscuit (36%) (farine de blé fortifiée (farine de BLÉ, carbonate de calcium, niacine, fer, thiamine), huiles végétales (palme, colza), sucre, cacao maigre en poudre, sirop de glucose, poudres à lever (bicarbonate d'ammonium, bicarbonate de sodium), sel de table), garniture à l'arôme de caramel (23%)(sucre, huiles végétales (palmiste, palme), cacao en poudre, arômes, émulsifiant (lécithines de colza)). Peut aussi contenir des traces de fruits à coque."
+   ],
+   "nutrition_lines": [
+    "2237 kJ",
+    "535 kcal"
+   ]
+  },
+  {
+   "url": "https://www.tesco.com/shop/en-GB/products/323508154",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Mars secret centre biscuits",
+   "brands": "Mars",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
