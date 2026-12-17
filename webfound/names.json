@@ -327,6 +327,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-16T20:10:07Z"
  },
+ "5011451103948": {
+  "name": "Replenish Rich Moisturiser",
+  "brand": "Simply",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-17T02:10:49Z"
+ },
  "5056357908136": {
   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
   "brand": "Galaxy",
@@ -455,6 +463,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T01:35:55Z"
  },
+ "6221031492143": {
+  "name": "شيبسي بطاطس",
+  "brand": "شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T02:10:52Z"
+ },
  "6221031492211": {
   "name": "شيبسى",
   "brand": "شيبسى",
@@ -462,6 +478,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-16T20:10:21Z"
+ },
+ "6221031493645": {
+  "name": "شيبسي ",
+  "brand": "شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T02:10:55Z"
  },
  "6221333002811": {
   "name": "شيبسي شطه وليمون 20ج",
@@ -471,6 +495,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:15Z"
  },
+ "6221333002835": {
+  "name": "Forno French Cheese",
+  "brand": "شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T02:10:58Z"
+ },
+ "6221333002934": {
+  "name": "Forno Tomatoes & Oregano",
+  "brand": "شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T02:11:08Z"
+ },
  "6221333005966": {
   "name": "شيبسي",
   "brand": "Lay's, شيبسي",
@@ -478,6 +518,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T18:10:20Z"
+ },
+ "6222001103526": {
+  "name": "بسكوت مصر داتو بالعجوه",
+  "brand": "Bisco Misr",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T02:11:12Z"
  },
  "6222014301353": {
   "name": "Plain Yogurt",
@@ -502,6 +550,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:27Z"
+ },
+ "6222035247944": {
+  "name": "بيج شيبسي",
+  "brand": "Big Chips",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T02:11:16Z"
  },
  "6222035262879": {
   "name": "Himalayan Salt & Vinegar",
@@ -718,6 +774,14 @@
   "in_obf": true,
   "has_ingredients": false,
   "checked_at": "2026-12-16T22:14:28Z"
+ },
+ "8683923556117": {
+  "name": "CHICO MIKO Mini BISCUITS",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T02:11:20Z"
  },
  "8690504114161": {
   "name": "بسكوت بسكريم صغير",

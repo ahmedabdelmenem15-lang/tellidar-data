@@ -1,0 +1,30 @@
+{
+ "barcode": "6221031490682",
+ "searched_at": "2026-12-17T02:10:28Z",
+ "fetched_at": "2026-12-17T02:11:23Z",
+ "pages": [
+  {
+   "url": "https://halalo.co.uk/halal-butcheries/kids-drinks/biscuits-crackers-and-cakes/chipsy-salted-potato-chips/",
+   "title": "Chipsy Salted Potato Chips - Crispy Snack | halalo.co.uk",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "شيبسي ملح",
+   "brands": "Chipsy",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
