@@ -359,6 +359,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T01:45:40Z"
  },
+ "59080039": {
+  "name": "Hydrating Light Moisturiser",
+  "brand": "Simple",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-17T04:20:45Z"
+ },
  "5999883716724": {
   "name": "Omega-3 1200 mg halolaj + E-vitamin",
   "brand": "Superbrands Jutavit",
@@ -382,6 +390,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:10Z"
+ },
+ "6194001710205": {
+  "name": "Biscottes",
+  "brand": "IROISE",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-17T04:20:48Z"
  },
  "6210201379124": {
   "name": "جبنة بالكريمة هزار 100غم",
@@ -495,6 +511,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:15Z"
  },
+ "6221333002828": {
+  "name": "Forno Fusion Sweet Chili & Tangy Cheese",
+  "brand": "شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T04:20:51Z"
+ },
  "6221333002835": {
   "name": "Forno French Cheese",
   "brand": "شيبسي",
@@ -518,6 +542,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T18:10:20Z"
+ },
+ "6221333006376": {
+  "name": "chipsy Chips Barbecue Flavor",
+  "brand": "Chipsy شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T04:20:54Z"
  },
  "6222001103526": {
   "name": "بسكوت مصر داتو بالعجوه",
@@ -719,6 +751,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:55Z"
  },
+ "7290000060088": {
+  "name": "بسكوت بيجلا اوسم عيدان  300gm",
+  "brand": "אסם",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T04:20:57Z"
+ },
  "7290000070919": {
   "name": "بسكوت بيجلا اوسم اشكال 300gm",
   "brand": "אסם",
@@ -774,6 +814,14 @@
   "in_obf": true,
   "has_ingredients": false,
   "checked_at": "2026-12-16T22:14:28Z"
+ },
+ "8681323002647": {
+  "name": "شامبو رويال",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T04:21:00Z"
  },
  "8683923556117": {
   "name": "CHICO MIKO Mini BISCUITS",
