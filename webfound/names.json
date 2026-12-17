@@ -447,6 +447,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:12Z"
  },
+ "6221031490699": {
+  "name": "Lays",
+  "brand": "chipsy شيبسي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T01:35:55Z"
+ },
  "6221031492211": {
   "name": "شيبسى",
   "brand": "شيبسى",
@@ -494,6 +502,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:27Z"
+ },
+ "6222035262879": {
+  "name": "Himalayan Salt & Vinegar",
+  "brand": "Big Chips",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T01:35:57Z"
  },
  "6223000208946": {
   "name": "جبنة مربعات بالقشطة",
@@ -550,6 +566,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-13T23:31:49Z"
+ },
+ "6224009337651": {
+  "name": "برافو شيبسي",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T01:36:01Z"
  },
  "6267287302041": {
   "name": "كاله جبنه بالقشطه",
