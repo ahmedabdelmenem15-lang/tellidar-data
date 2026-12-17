@@ -1,0 +1,48 @@
+{
+ "barcode": "6222035247944",
+ "searched_at": "2026-12-17T14:10:05Z",
+ "fetched_at": "2026-12-17T14:10:33Z",
+ "pages": [
+  {
+   "url": "https://www.carrefouregypt.com/mafegy/en/chips/big-chips-classic-58g/p/629898",
+   "title": "",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.carrefouregypt.com/mafegy/en/chips/big-chips-classic-80g/p/629898",
+   "title": "",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.carrefouregypt.com/mafegy/en/chips/big-chips-spiced-cheese-58g/p/629897",
+   "title": "",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "بيج شيبسي",
+   "brands": "Big Chips",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
