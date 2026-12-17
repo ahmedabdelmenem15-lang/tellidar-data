@@ -1,0 +1,29 @@
+{
+ "barcode": "7290000081663",
+ "searched_at": "2026-12-17T08:10:36Z",
+ "fetched_at": "2026-12-17T08:11:03Z",
+ "pages": [
+  {
+   "url": "https://www.tesco.com/groceries/en-GB/products/256376197",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.waitrose.com/ecom/products/osem-sesame-coated-pretzel-rings/773637-110013-110014",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "بسكوت بيجلا اوسم حلقات سمسم",
+   "brands": "אסם",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
