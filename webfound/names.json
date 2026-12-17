@@ -279,6 +279,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T02:17:34Z"
  },
+ "3178530417241": {
+  "name": "سانت ميشيل بسكوت بالشكولاته الدارك",
+  "brand": "St Michel",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T00:06:05Z"
+ },
  "3251350163007": {
   "name": "جبنة أبو الولد",
   "brand": "",
@@ -423,6 +431,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T04:19:27Z"
  },
+ "6221031490668": {
+  "name": "شيبسي جبنه متبله",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T00:06:09Z"
+ },
+ "6221031490682": {
+  "name": "شيبسي ملح",
+  "brand": "Chipsy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T00:06:12Z"
+ },
  "6221031492211": {
   "name": "شيبسى",
   "brand": "شيبسى",
@@ -430,6 +454,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-16T20:10:21Z"
+ },
+ "6221333002811": {
+  "name": "شيبسي شطه وليمون 20ج",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T00:06:15Z"
  },
  "6221333005966": {
   "name": "شيبسي",
@@ -535,6 +567,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T22:14:22Z"
  },
+ "6281018130154": {
+  "name": "زبادي ندى",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T00:06:18Z"
+ },
  "6281102101176": {
   "name": "جبنة سالم 8 قطع",
   "brand": "سالم",
@@ -615,6 +655,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T18:10:26Z"
  },
+ "7290000081663": {
+  "name": "بسكوت بيجلا اوسم حلقات سمسم",
+  "brand": "אסם",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T00:06:22Z"
+ },
  "7290106720626": {
   "name": "شيبس جبنه Cheetos 80gm",
   "brand": "Cheetos",
@@ -622,6 +670,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-16T04:19:33Z"
+ },
+ "7290112961327": {
+  "name": "بسكوت اوسم بالسمسم وحبه البركة 300gm",
+  "brand": "אסם",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-17T00:06:25Z"
  },
  "8410376064483": {
   "name": "Finas Gullón Avena y Choco",
