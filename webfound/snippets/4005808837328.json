@@ -1,0 +1,61 @@
+{
+ "barcode": "4005808837328",
+ "searched_at": "2026-12-20T08:20:00Z",
+ "fetched_at": "2026-12-20T08:11:11Z",
+ "pages": [
+  {
+   "url": "https://www.nivea.com.ng/products/pearl-and-beauty-anti-perspirant-40058088373280272.html",
+   "title": "200ml Pearl & Beauty Anti-Perspirant – Quick Dry – NIVEA",
+   "status": 200,
+   "mentions_barcode": true,
+   "jsonld_product": {
+    "name": "PEARL & BEAUTY ANTI-PERSPIRANT Deodorant Spray",
+    "brand": "nivea",
+    "ids": [
+     "4005808837328",
+     "40058088373280272"
+    ]
+   },
+   "ingredients_snippets": [
+    "Included Butane, Isobutane, Propane, Cyclomethicone, Aluminum Chlorohydrate, Isopropyl Palmitate, Parfum, Hydrolyzed Pearl, Talc, Persea Gratissima Oil, Octyldodecanol, Disteardimonium Hectorite, Dimethicone, Propylene Carbonate, Dimethiconol, Geraniol, Benzyl Alcohol More information"
+   ],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://nivea.com.ng/products/pearl-and-beauty-anti-perspirant-deodorant-spray-40058088373280272.html",
+   "title": "200ml Pearl & Beauty Anti-Perspirant – Quick Dry – NIVEA",
+   "status": 200,
+   "mentions_barcode": true,
+   "jsonld_product": {
+    "name": "PEARL & BEAUTY ANTI-PERSPIRANT Deodorant Spray",
+    "brand": "nivea",
+    "ids": [
+     "4005808837328",
+     "40058088373280272"
+    ]
+   },
+   "ingredients_snippets": [
+    "Included Butane, Isobutane, Propane, Cyclomethicone, Aluminum Chlorohydrate, Isopropyl Palmitate, Parfum, Hydrolyzed Pearl, Talc, Persea Gratissima Oil, Octyldodecanol, Disteardimonium Hectorite, Dimethicone, Propylene Carbonate, Dimethiconol, Geraniol, Benzyl Alcohol More information"
+   ],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.carrefouruae.com/mafuae/en/woman-deodorant-spray/nivea-pearl-beauty-spray-200ml/p/689209",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": true,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

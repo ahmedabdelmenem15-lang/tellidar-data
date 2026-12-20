@@ -303,6 +303,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:16:55Z"
  },
+ "3760239140294": {
+  "name": "Panttone au limoncello",
+  "brand": "Saporit",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-20T08:10:49Z"
+ },
  "3948764052910": {
   "name": "Limca",
   "brand": "",
