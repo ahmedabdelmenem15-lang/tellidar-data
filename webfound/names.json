@@ -295,6 +295,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:47Z"
  },
+ "3600523307173": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-20T04:16:55Z"
+ },
  "3948764052910": {
   "name": "Limca",
   "brand": "",
@@ -302,6 +310,30 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-19T12:03:42Z"
+ },
+ "4005808158645": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-20T04:16:58Z"
+ },
+ "4005808837328": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": true,
+  "has_ingredients": false,
+  "checked_at": "2026-12-20T04:17:01Z"
+ },
+ "4005900009425": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-20T04:17:03Z"
  },
  "4056489728856": {
   "name": "",
@@ -854,6 +886,14 @@
   "in_obf": true,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:33Z"
+ },
+ "8710447348444": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-20T04:17:06Z"
  },
  "8800272721489": {
   "name": "",
