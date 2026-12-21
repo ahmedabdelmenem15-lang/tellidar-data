@@ -17,6 +17,11 @@ on:
   schedule:
     - cron: "23 2 * * 0"    # full build, Sundays 02:23 UTC
     - cron: "41 5 * * *"    # delta patch, every day 05:41 UTC
+  # A change to this one file starts a full build right away (used after a change to the row format:
+  # edit the date inside it and push).
+  push:
+    branches: [main]
+    paths: [".github/full-build.txt"]
   workflow_dispatch:
     inputs:
       mode:
@@ -45,6 +50,7 @@ jobs:
   full:
     if: >-
       (github.event_name == 'schedule' && github.event.schedule == '23 2 * * 0') ||
+      github.event_name == 'push' ||
       (github.event_name == 'workflow_dispatch' && inputs.mode == 'full')
     runs-on: ubuntu-latest
     timeout-minutes: 340

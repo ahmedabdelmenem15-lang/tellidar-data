@@ -111,11 +111,25 @@ MAX_LEN = {"ingredients_text": 8000, "_default": 1000}
 
 # Nutrients the app reads (Product::nutriment()/nutrimentServing()/declaredFvl(), Scoring/*).
 # Anything else is dropped to keep the file small; add a key here when the app starts using it
-# (the next weekly full build then carries it).
+# (the next weekly full build then carries it). The second group is display only (the nutrition
+# table on the product page): it never enters a score.
 NUTRIENTS = {
     "energy-kj", "energy-kcal", "energy", "fat", "saturated-fat", "carbohydrates", "sugars", "fiber",
     "proteins", "salt", "sodium", "polyols", "alcohol", "fruits-vegetables-legumes", "fruits-vegetables-nuts",
+    "trans-fat", "cholesterol", "added-sugars", "potassium", "calcium", "iron", "vitamin-d", "vitamin-c", "caffeine",
 }
+
+# Popularity (2026-12-22): Open Food Facts counts how many different people scan a product in a year
+# (`unique_scans_n`) and tags the yearly rank tiers, worldwide and per country: "top-1000-us-scans-2026".
+# The payload keeps the count and the best recent tier of the countries below, as
+#   "unique_scans_n": 46, "pop": {"w": 10000, "us": 50000, "gb": 1000}      ("w" = worldwide)
+# The app uses it to decide which products come first (sitemaps, search, alternatives), never in a score.
+POP_COUNTRIES = frozenset((
+    "us", "gb", "ca", "au", "ie", "nz", "in", "za", "ph", "my", "sg",
+    "eg", "sa", "ae", "ma", "dz", "tn", "jo", "lb", "kw", "qa", "bh", "om", "iq", "ly",
+    "fr", "de", "es", "it",
+))
+_POP_RE = re.compile(r"^top-(\d{1,6})-(?:([a-z]{2})-)?scans-(\d{4})$")
 _NUTR_KEY_RE = re.compile(r"^(?P<nid>[a-z0-9-]+?)(?P<prep>_prepared)?_(?P<per>100g|serving)$")
 MAX_TAGS = 250
 
@@ -275,6 +289,36 @@ def safe_image(url: str | None) -> str | None:
     if not SAFE_IMAGE_HOST_RE.search(m.group(2).lower()):
         return None
     return "https://" + url[len(m.group(1)) + 3:]
+
+
+# --------------------------------------------------------------------------- popularity
+
+def popularity(doc: dict, year: int) -> dict[str, Any]:
+    """{"unique_scans_n": n, "pop": {"w": tier, "us": tier}}; keys only when known.
+
+    Tier = the smallest N of the "top-N[-cc]-scans-YYYY" tags of this year and the last one (older
+    years say nothing about what people buy now).
+    """
+    out: dict[str, Any] = {}
+    n = _num(unwrap(doc.get("unique_scans_n")))
+    if n is not None and n >= 1:
+        out["unique_scans_n"] = int(n)
+    best: dict[str, int] = {}
+    tags = unwrap(doc.get("popularity_tags"))
+    if isinstance(tags, list):
+        for t in tags:
+            m = _POP_RE.match(t) if isinstance(t, str) else None
+            if not m or not year - 1 <= int(m.group(3)) <= year:
+                continue
+            cc = m.group(2) or "w"
+            if cc != "w" and cc not in POP_COUNTRIES:
+                continue
+            tier = int(m.group(1))
+            if tier > 0 and tier < best.get(cc, 1 << 31):
+                best[cc] = tier
+    if best:
+        out["pop"] = dict(sorted(best.items()))
+    return out
 
 
 # --------------------------------------------------------------------------- nutrition
@@ -451,6 +495,7 @@ def normalize_product(doc: Any, source: str, fetched_at: int, keep_empty: bool =
     lm = int(lm) if isinstance(lm, (int, float)) and not isinstance(lm, bool) and lm > 0 else None
     if lm:
         raw["last_modified_t"] = lm
+    raw.update(popularity(doc, time.gmtime(fetched_at).tm_year))
 
     nutr = slim_nutriments(unwrap({"nutriments": doc.get("nutriments"), "nutrition": doc.get("nutrition"),
                                    "serving_quantity": doc.get("serving_quantity")}))

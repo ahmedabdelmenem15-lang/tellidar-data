@@ -251,6 +251,23 @@ class MirrorPipelineTest(unittest.TestCase):
         self.assertEqual(con.execute("SELECT v FROM mirror_meta WHERE k='build_id'").fetchone()[0],
                          json.load(open(os.path.join(self.out, "manifest.json")))["build_id"])
 
+    def test_02b_popularity_and_display_nutrients(self):
+        doc = {"code": "3017624010701", "product_name": "Nutella", "unique_scans_n": {"$numberInt": "46"},
+               "popularity_tags": ["top-50-us-scans-2019", "top-50000-us-scans-2025", "top-100000-us-scans-2026",
+                                   "top-1000-gb-scans-2026", "top-5000-gb-scans-2026", "top-10000-scans-2026",
+                                   "top-75-percent-scans-2026", "at-least-5-gb-scans-2026", "top-country-gb-scans-2026",
+                                   "top-100-si-scans-2026", 7, None],
+               "nutriments": {"cholesterol_100g": 0.01, "vitamin-d_100g": 0.0000025, "biotin_100g": 1, "fat_100g": 30.9}}
+        t2026 = 1797900000  # 2026-12-22
+        row, why = mc.normalize_product(doc, "off", t2026)
+        self.assertEqual(why, "ok")
+        p = json.loads(row["payload"])
+        self.assertEqual(p["unique_scans_n"], 46)
+        self.assertEqual(p["pop"], {"gb": 1000, "us": 50000, "w": 10000})  # best tier of the last two years only
+        self.assertEqual(p["nutriments"], {"cholesterol_100g": 0.01, "vitamin-d_100g": 0.0000025, "fat_100g": 30.9})
+        for bad in ({}, {"unique_scans_n": 0, "popularity_tags": "x"}, {"unique_scans_n": "nan", "popularity_tags": ["top-10-scans-2024"]}):
+            self.assertEqual(mc.popularity(bad, 2026), {})
+
     def test_03_parity_with_app_product_class(self):
         if not os.path.isdir(APP_SRC):
             self.skipTest("app/src not present")
