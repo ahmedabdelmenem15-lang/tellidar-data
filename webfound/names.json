@@ -5,7 +5,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:30:31Z"
+  "checked_at": "2026-12-21T00:13:49Z"
  },
  "00052595": {
   "name": "",
@@ -13,7 +13,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:30:34Z"
+  "checked_at": "2026-12-21T00:13:52Z"
  },
  "00080754": {
   "name": "",
@@ -21,7 +21,7 @@
   "in_off": false,
   "in_obf": true,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:30:37Z"
+  "checked_at": "2026-12-21T00:13:56Z"
  },
  "0013562300846": {
   "name": "Shells & Real Aged Cheddar",
@@ -29,7 +29,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-13T23:30:40Z"
+  "checked_at": "2026-12-21T00:13:59Z"
  },
  "0015000047757": {
   "name": "Yogurt blends snack",
@@ -37,7 +37,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:30:43Z"
+  "checked_at": "2026-12-21T00:14:01Z"
  },
  "0015839008707": {
   "name": "Yellow Chips Corn Tortilla Chips",
@@ -45,7 +45,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:30:46Z"
+  "checked_at": "2026-12-21T00:14:04Z"
  },
  "0016000435322": {
   "name": "Cinnamon Toast Crunch",
@@ -53,7 +53,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-13T23:30:49Z"
+  "checked_at": "2026-12-21T00:14:07Z"
  },
  "0016229914578": {
   "name": "Coconut Water",
@@ -61,7 +61,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-13T23:30:51Z"
+  "checked_at": "2026-12-21T00:14:10Z"
  },
  "0020685084423": {
   "name": "Croustilles cuites en marmite - Sel de mer",
@@ -69,7 +69,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-13T23:30:54Z"
+  "checked_at": "2026-12-21T00:14:13Z"
  },
  "0022440022428": {
   "name": "",
@@ -77,7 +77,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:30:57Z"
+  "checked_at": "2026-12-21T00:14:16Z"
  },
  "0034742072445": {
   "name": "Organic Daybreak Blend",
@@ -93,7 +93,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-13T23:31:00Z"
+  "checked_at": "2026-12-21T00:14:19Z"
  },
  "0041220286386": {
   "name": "Smoked Turkey Breast",
@@ -101,7 +101,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:03Z"
+  "checked_at": "2026-12-21T00:14:22Z"
  },
  "0070221014063": {
   "name": "Toblerone Truffles",
@@ -109,7 +109,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:06Z"
+  "checked_at": "2026-12-21T00:14:24Z"
  },
  "0200243013427": {
   "name": "Turkey Breast Tenderloins",
@@ -117,7 +117,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:09Z"
+  "checked_at": "2026-12-21T00:14:27Z"
  },
  "0208120011511": {
   "name": "Turkey Cutlets",
@@ -125,7 +125,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:12Z"
+  "checked_at": "2026-12-21T00:14:30Z"
  },
  "024515208836": {
   "name": "",
@@ -133,7 +133,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:15Z"
+  "checked_at": "2026-12-21T00:14:33Z"
  },
  "0260247010785": {
   "name": "Turkey Breast Cutlets",
@@ -141,7 +141,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:18Z"
+  "checked_at": "2026-12-21T00:14:36Z"
  },
  "041953004462": {
   "name": "",
@@ -149,7 +149,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:21Z"
+  "checked_at": "2026-12-21T00:14:39Z"
  },
  "050000734481": {
   "name": "",
@@ -157,7 +157,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:24Z"
+  "checked_at": "2026-12-21T00:14:42Z"
  },
  "0612330651328": {
   "name": "شامبو",
@@ -173,7 +173,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-13T23:31:27Z"
+  "checked_at": "2026-12-21T00:14:45Z"
  },
  "0681131409285": {
   "name": "1,000 mg Vitamin C",
@@ -189,7 +189,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:31Z"
+  "checked_at": "2026-12-21T00:14:47Z"
  },
  "076950209763": {
   "name": "",
@@ -197,7 +197,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:34Z"
+  "checked_at": "2026-12-21T00:14:50Z"
  },
  "0810253011988": {
   "name": "assortiment biscuit",
@@ -205,7 +205,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:36Z"
+  "checked_at": "2026-12-21T00:14:53Z"
  },
  "0850047450432": {
   "name": "Oat Milk, Hazelnut Cream, And Rice Crisps Cups Chocolate Confection",
@@ -213,7 +213,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:40Z"
+  "checked_at": "2026-12-21T00:14:56Z"
  },
  "0853146007316": {
   "name": "Beet Juice",
@@ -221,7 +221,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:43Z"
+  "checked_at": "2026-12-21T00:14:58Z"
  },
  "0859581006532": {
   "name": "dove nourishing body care",
@@ -229,7 +229,7 @@
   "in_off": false,
   "in_obf": true,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:45Z"
+  "checked_at": "2026-12-21T00:15:01Z"
  },
  "1355956837910": {
   "name": "",
@@ -701,7 +701,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:49Z"
+  "checked_at": "2026-12-21T00:15:04Z"
  },
  "6224009337651": {
   "name": "برافو شيبسي",
@@ -781,7 +781,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:52Z"
+  "checked_at": "2026-12-21T00:15:07Z"
  },
  "6929992820615": {
   "name": "شامبو ‏",
@@ -797,7 +797,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-13T23:31:55Z"
+  "checked_at": "2026-12-21T00:15:09Z"
  },
  "7290000060088": {
   "name": "بسكوت بيجلا اوسم عيدان  300gm",
