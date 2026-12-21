@@ -128,3 +128,18 @@
 {"barcode": "4005808158645", "checked_at": "2026-12-20T08:20:00Z", "reason": "no search result"}
 {"barcode": "4005900009425", "checked_at": "2026-12-20T08:20:00Z", "reason": "no search result"}
 {"barcode": "8710447348444", "checked_at": "2026-12-20T08:20:00Z", "reason": "no search result"}
+{"barcode": "0013562300846", "checked_at": "2026-12-21T02:25:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "0016000435322", "checked_at": "2026-12-21T02:25:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "0016229914578", "checked_at": "2026-12-21T02:25:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "0020685084423", "checked_at": "2026-12-21T02:25:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "0039278040708", "checked_at": "2026-12-21T02:25:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "0642205535255", "checked_at": "2026-12-21T02:25:00Z", "reason": "already in OFF/OBF"}
+{"barcode": "0015000047757", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result (no page for this exact flavor/GTIN)"}
+{"barcode": "0041220286386", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result (no page for this exact product)"}
+{"barcode": "0070221014063", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result (only other-size/other-GTIN pages; Walmart page gone)"}
+{"barcode": "0853146007316", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result"}
+{"barcode": "0810253011988", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result"}
+{"barcode": "0001000001133", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result"}
+{"barcode": "00052595", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result"}
+{"barcode": "00080754", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result"}
+{"barcode": "0022440022428", "checked_at": "2026-12-21T02:25:00Z", "reason": "no search result"}
