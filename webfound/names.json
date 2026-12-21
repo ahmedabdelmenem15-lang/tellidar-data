@@ -287,6 +287,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:05Z"
  },
+ "3242272863151": {
+  "name": "Sodebo sandwich simple&bon club 135g thon oeuf",
+  "brand": "Sodebo, simple & bon club",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-21T07:59:45Z"
+ },
  "3251350163007": {
   "name": "جبنة أبو الولد",
   "brand": "",
