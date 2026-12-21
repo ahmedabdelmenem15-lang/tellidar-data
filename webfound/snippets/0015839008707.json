@@ -1,18 +1,57 @@
 {
  "barcode": "0015839008707",
- "searched_at": "2026-12-06T23:04:35Z",
- "fetched_at": "2026-12-07T00:20:27Z",
+ "searched_at": "2026-12-21T02:25:00Z",
+ "fetched_at": "2026-12-21T02:11:22Z",
  "pages": [
   {
-   "url": "https://www.kroger.com/p/garden-of-eatin-yellow-tortilla-chips/0001583900870",
-   "status": "robots_disallowed"
+   "url": "https://www.wholefoodsmarket.com/grocery/product/yellow-corn-b000qso6ce",
+   "title": "Garden of Eatin' Corn Tortilla Chips, Yellow Chips, 1 lb bag | Grocery Pickup & Delivery | Whole Foods Market",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Garden of Eatin' Corn Tortilla Chips, Yellow Chips, 1 lb bag",
+    "brand": "Garden of Eatin'",
+    "ids": []
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": [
+    "Total Fat 7g",
+    "Saturated Fat 0.5g",
+    "Trans Fat 0g",
+    "Sodium 95mg",
+    "Total Carbohydrate 17g",
+    "Dietary Fiber 2g",
+    "Sugars 0g",
+    "Added Sugars 0g",
+    "Protein 2g"
+   ]
   },
   {
-   "url": "https://www.frysfood.com/p/garden-of-eatin-yellow-tortilla-chips/0001583900870",
-   "status": "robots_disallowed"
+   "url": "https://www.wholefoodsmarket.com/grocery/product/yellow-corn-b0fbz7tkg8",
+   "title": "Garden of Eatin' Corn Tortilla Chips, Yellow Chips, 1 lb bag (Pack of 2) | Grocery Pickup & Delivery | Whole Foods Market",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Garden of Eatin' Corn Tortilla Chips, Yellow Chips, 1 lb bag (Pack of 2)",
+    "brand": "Garden of Eatin'",
+    "ids": []
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": [
+    "Total Fat 7g",
+    "Saturated Fat 0.5g",
+    "Trans Fat 0g",
+    "Cholesterol 0mg",
+    "Sodium 95mg",
+    "Total Carbohydrate 17g",
+    "Dietary Fiber 2g",
+    "Sugars 0g",
+    "Added Sugars 0g",
+    "Protein 2g"
+   ]
   },
   {
-   "url": "https://www.shaws.com/shop/product-details.970117154.html",
+   "url": "https://www.publix.com/pd/garden-of-eatin-organic-yellow-corn-tortilla-chips/RIO-PCI-627095",
    "title": "",
    "status": 200,
    "mentions_barcode": false,

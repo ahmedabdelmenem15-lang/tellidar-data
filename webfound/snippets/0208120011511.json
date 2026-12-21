@@ -1,15 +1,15 @@
 {
  "barcode": "0208120011511",
- "searched_at": "2026-12-06T23:04:35Z",
- "fetched_at": "2026-12-07T00:20:49Z",
+ "searched_at": "2026-12-21T02:25:00Z",
+ "fetched_at": "2026-12-21T02:11:38Z",
  "pages": [
   {
    "url": "https://honeysucklewhite.com/products/fresh-turkey-breast-cutlets",
    "status": 404
   },
   {
-   "url": "https://www.heb.com/product-detail/honeysuckle-white-turkey-breast-cutlets/372414",
-   "status": "robots_disallowed"
+   "url": "https://honeysucklewhite.com/products/thin-sliced-turkey-breast-cutlets",
+   "status": 404
   }
  ],
  "open_db": {

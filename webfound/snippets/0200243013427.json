@@ -1,7 +1,7 @@
 {
  "barcode": "0200243013427",
- "searched_at": "2026-12-06T23:04:35Z",
- "fetched_at": "2026-12-07T00:20:43Z",
+ "searched_at": "2026-12-21T02:25:00Z",
+ "fetched_at": "2026-12-21T02:11:30Z",
  "pages": [
   {
    "url": "https://honeysucklewhite.com/products/original-turkey-breast-tenderloins",
@@ -10,10 +10,6 @@
   {
    "url": "https://www.honeysucklewhite.com/products/fresh-turkey-breast-tenderloins/",
    "status": 404
-  },
-  {
-   "url": "https://heb.com/product-detail/honeysuckle-white-turkey-breast-tenderloins/372415",
-   "status": "robots_disallowed"
   }
  ],
  "open_db": {
