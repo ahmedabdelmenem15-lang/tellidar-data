@@ -25,6 +25,10 @@ jobs:
       - run: |
           mkdir -p out
           D=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 50 --json tagName --jq '[.[].tagName | select(startswith("usda-raw-"))] | sort | last')
-          python build/fdc_new.py --since "${D#usda-raw-}" --out out/fdc-new.jsonl.gz
+          # .github/fdc-new.txt: "start=<page>" goes on after a run that met the rate limit.
+          START=$(grep -oE 'start=[0-9]+' .github/fdc-new.txt | cut -d= -f2 || true)
+          HAVE=""
+          if [ -n "$START" ]; then gh release download "$D" --repo "$GITHUB_REPOSITORY" --pattern fdc-new.jsonl.gz --dir have && HAVE="--have have/fdc-new.jsonl.gz"; fi
+          python build/fdc_new.py --since "${D#usda-raw-}" --out out/fdc-new.jsonl.gz --start "${START:-1}" $HAVE
           ls -la out
           gh release upload "$D" --repo "$GITHUB_REPOSITORY" out/fdc-new.jsonl.gz --clobber

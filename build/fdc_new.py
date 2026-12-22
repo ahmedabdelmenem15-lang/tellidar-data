@@ -39,19 +39,32 @@ def main() -> int:
     ap.add_argument("--since", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--pages", type=int, default=28)
+    ap.add_argument("--start", type=int, default=1, help="first page (to go on where an earlier run met the rate limit)")
+    ap.add_argument("--have", help="file of the earlier run: its records are kept")
     a = ap.parse_args()
     key = os.environ.get("FDC_API_KEY") or "DEMO_KEY"
     n = 0
     seen: dict[str, int] = {}
+    ids: set[int] = set()
+    old = []
+    if a.have and os.path.exists(a.have):
+        with gzip.open(a.have, "rt", encoding="utf-8") as f:
+            old = [json.loads(line) for line in f]
     with gzip.open(a.out, "wt", encoding="utf-8") as f:
-        for i in range(1, a.pages + 1):
+        for y in old:
+            ids.add(y["fdcId"])
+            f.write(json.dumps(y, ensure_ascii=False) + "\n")
+            n += 1
+            seen[y["publishedDate"][:10]] = seen.get(y["publishedDate"][:10], 0) + 1
+        for i in range(a.start, a.start + a.pages):
             try:
                 d = page(i, key)
             except urllib.error.HTTPError as e:
                 print("stopped at page", i, e.code, e.read()[:300], file=sys.stderr)
                 break
+            print("page", i, len(d.get("foods") or []))
             foods = d.get("foods") or []
-            if i == 1:
+            if i == a.start:
                 print("total hits", d.get("totalHits"), "fields", sorted(foods[0]) if foods else None)
             done = not foods
             for x in foods:
@@ -59,6 +72,9 @@ def main() -> int:
                 if p and p <= a.since:
                     done = True
                     continue
+                if x.get("fdcId") in ids:
+                    continue
+                ids.add(x.get("fdcId"))
                 y = {k: x[k] for k in KEEP if x.get(k) not in (None, "", [])}
                 y["n"] = {str(z["nutrientId"]): z.get("value") for z in x.get("foodNutrients") or [] if z.get("nutrientId") in NUTRIENTS}
                 f.write(json.dumps(y, ensure_ascii=False) + "\n")
