@@ -111,6 +111,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:22Z"
  },
+ "0043454000042": {
+  "name": "Veggie Meatballs",
+  "brand": "LightLife",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T13:39:08Z"
+ },
  "0070221014063": {
   "name": "Toblerone Truffles",
   "brand": "Toblerone",
