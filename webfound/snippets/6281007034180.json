@@ -1,0 +1,68 @@
+{
+ "barcode": "6281007034180",
+ "searched_at": "2026-12-22T08:10:20Z",
+ "fetched_at": "2026-12-22T08:11:17Z",
+ "pages": [
+  {
+   "url": "https://www.adamonline.com/ar/product/800377-%D9%86%D9%8A%D9%88%D8%B1%D9%84%D8%A7%D9%83-%D8%B1%D9%82%D9%85-3-%D8%AD%D9%84%D9%8A%D8%A8-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-900%D8%AC%D9%85",
+   "title": "نيورلاك رقم 3 حليب أطفال | 900جم | صيدلية ادم اونلاين",
+   "status": 200,
+   "mentions_barcode": true,
+   "jsonld_product": {
+    "name": "نيورلاك رقم 3 حليب أطفال | 900جم",
+    "brand": "الحليب",
+    "ids": [
+     "800377"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://medicalbalsam.com.sa/products/%D9%86%D9%8A%D9%88%D8%B1%D8%A7%D9%84%D8%A7%D9%83-%D8%A8%D9%84%D8%B5-%D8%AD%D9%84%D9%8A%D8%A8-3-%D8%AF%D8%A7%D8%B9%D9%85-%D9%84%D9%84%D9%86%D9%85%D9%88-900-%D8%AC%D9%85",
+   "title": "نيورالاك بلص حليب (3) داعم للنمو 900 جم",
+   "status": 200,
+   "mentions_barcode": true,
+   "jsonld_product": {
+    "name": "نيورالاك بلس حليب (3) داعم للنمو 900 جم",
+    "brand": "البلسم الطبي",
+    "ids": [
+     "6281007034180"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.nahdionline.com/en-sa/nuralac-plus-milk-3-growing-up-900gm/pdp/100915988",
+   "title": "Nuralac Plus Milk (3) Growing Up 900 gm | Nahdi",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Nuralac Plus Milk (3) Growing Up 900 gm",
+    "brand": "Nuralac",
+    "ids": [
+     "100915988"
+    ]
+   },
+   "ingredients_snippets": [
+    "Vegetable oils (palm olein, coconut, soy, high oleic sunflower), partially hydrolyzed whey protein (cow’s milk), corn syrup solids, emulsifier (soy lecithin), potassium chloride, calcium phosphate, calcium carbonate, magnesium phosphate, protein stabilizer (potassium citrate)"
+   ],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

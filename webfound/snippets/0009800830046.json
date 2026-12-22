@@ -1,0 +1,59 @@
+{
+ "barcode": "0009800830046",
+ "searched_at": "2026-12-22T08:10:20Z",
+ "fetched_at": "2026-12-22T08:11:02Z",
+ "pages": [
+  {
+   "url": "https://www.nutella.com/us/en/nutellar-biscuits-ingredients-nutritional-value-nutellar-us",
+   "title": "Nutella® Home | Official Website | Nutella® US",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "our social responsibility, and sustainable packaging. Explore all of our actions for a better future., Discover more, Your browser does not support the video tag., Your browser does not support the video tag."
+   ],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.nutella.com/us/en/products/nutella-biscuits",
+   "title": "Nutella Biscuits | Nutella®",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Nutella Biscuits | Nutella®",
+    "brand": "Nutella®",
+    "ids": []
+   },
+   "ingredients_snippets": [
+    "Hazelnuts Spread with Cocoa (Sugar, Palm Oil, Hazelnuts, Skim Milk, Cocoa, Lecithin as Emulsifier, Vanillin an Artificial Flavor), Wheat Flour, Vegetable Fats (Palm, Palm Kernel), Cane Sugar, Lactose, Wheat Bran, Milk Powder, Honey, Disodium Diphosphate, Sodium Bicarbonate and Ammonium Bicarbonate as Leavening Agents, Malted Barley Flour, Cocoa, Salt, Extract of Malted Barley and Corn, Wheat Starch, Lecithin as Emulsifier, Vanillin: an Artificial Flavor. Contains Wheat, Tree Nuts (Hazelnuts), Milk, Soy."
+   ],
+   "nutrition_lines": [
+    "Includes 9g Added Sugars",
+    "Includes 9g Added Sugars"
+   ]
+  },
+  {
+   "url": "https://cooklist.com/product/nutella-biscuits-8941298",
+   "title": "",
+   "status": 200,
+   "mentions_barcode": true,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
