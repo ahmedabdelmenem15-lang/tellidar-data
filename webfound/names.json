@@ -367,6 +367,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-19T12:03:42Z"
  },
+ "4002971037203": {
+  "name": "Almighurt",
+  "brand": "Ehrmann",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T23:09:52Z"
+ },
  "4005808158645": {
   "name": "",
   "brand": "",
@@ -430,6 +438,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T22:15:44Z"
+ },
+ "4061462309175": {
+  "name": "ALDI Strawberries",
+  "brand": "Aldi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T23:09:55Z"
  },
  "4067796001143": {
   "name": "Sauerkrautsaft",
