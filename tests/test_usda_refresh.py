@@ -190,6 +190,11 @@ class RefreshTest(unittest.TestCase):
         filled = self.norm(1, {**self.docs[1], "last_modified_t": T, "ingredients_text": "Sugar, water"})
         self.assertFalse(usda.refresh_patch_row(filled, self.entries[gtin(1)]))
 
+    def test_markup_in_a_label_text(self):
+        self.assertEqual("SOY LECITHIN, ARTIFICIAL COLOR, YELLOW 5. *PHENYLKETONURICS", usda.clean_text("SOY LECITHIN,&nbsp;ARTIFICIAL COLOR,&nbsp;YELLOW 5.<br><b>&nbsp;*PHENYLKETONURICS</b>"))
+        self.assertEqual("SUGAR, <2% SALT & SPICE", usda.clean_text("SUGAR, <2% SALT &amp; SPICE"))
+        self.assertIsNone(usda.clean_text(" "))
+
     def test_key(self):
         self.assertEqual(usda.key_hash("INGREDIENTS: SUGAR, SALT."), usda.key_hash("Sugar (salt)"))
         self.assertEqual("", usda.key_hash(""))

@@ -47,6 +47,7 @@ import csv
 import datetime as dt
 import gzip
 import hashlib
+import html
 import io
 import itertools
 import json
@@ -381,6 +382,18 @@ _COMPARE = ("energy-kcal_100g", "fat_100g", "saturated-fat_100g", "carbohydrates
 _CORE = ("energy-kcal_100g", "fat_100g", "carbohydrates_100g", "proteins_100g")
 
 
+_TAG_RE = re.compile(r"</?[a-z][^<>]{0,80}>", re.I)
+
+
+def clean_text(t: Any) -> str | None:
+    """A label text without the web markup a few makers send ("ARTIFICIAL COLOR,&nbsp;YELLOW 5.<br><b>"). "<2% of" stays."""
+    s = mc._str(t)
+    if s and ("<" in s or "&" in s):
+        s = html.unescape(_TAG_RE.sub("", re.sub(r"<\s*/?\s*(?:br|p|li|div)\b[^<>]*>", " ", s, flags=re.I)))
+        s = re.sub(r"[\s\u00a0]+", " ", s).strip()
+    return s or None
+
+
 def text_key(t: Any) -> str:
     """Letters and digits of an ingredient list, lower case, without the word "Ingredients:": the same list
     written in capitals or with other punctuation has the same key."""
@@ -388,7 +401,7 @@ def text_key(t: Any) -> str:
 
 
 def key_hash(t: Any) -> str:
-    k = text_key(t)
+    k = text_key(clean_text(t))
     return hashlib.md5(k.encode()).hexdigest()[:16] if len(k) >= 3 else ""
 
 
@@ -538,10 +551,10 @@ def _nutrient_ids(inp: UsdaInput) -> dict[int, tuple[str, str, float]]:
 
 def build_payload(b: dict, nutr: dict[str, float]) -> tuple[dict, dict]:
     """(payload, extra) for one chosen USDA version. payload uses the API v2 field names the app reads."""
-    desc = display_case(b.get("description")) or display_case(b.get("short_description"))
+    desc = display_case(clean_text(b.get("description"))) or display_case(clean_text(b.get("short_description")))
     brand = display_case(b.get("brand_name")) or display_case(b.get("brand_owner"))
     owner = display_case(b.get("brand_owner"))
-    ingredients = mc._str(b.get("ingredients"))
+    ingredients = clean_text(b.get("ingredients"))
     raw: dict[str, Any] = {"code": b["gtin"], "product_type": "food", "lang": "en"}
     if desc:
         raw["product_name"] = desc[:1000]
