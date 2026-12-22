@@ -327,6 +327,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:27Z"
  },
+ "3564884027715": {
+  "name": "Café moulu saveur Noisette",
+  "brand": "LE TEMPS DES CERISES",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T22:15:35Z"
+ },
  "3600523307173": {
   "name": "",
   "brand": "",
@@ -383,6 +391,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:17:03Z"
  },
+ "4047247722476": {
+  "name": "Caffè Gustoso",
+  "brand": "Barissimo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T22:15:38Z"
+ },
  "4056489728856": {
   "name": "",
   "brand": "Lidl",
@@ -398,6 +414,30 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:34Z"
+ },
+ "4056489798415": {
+  "name": "Instant Coffee Classic",
+  "brand": "Bellarom",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T22:15:41Z"
+ },
+ "4056489996897": {
+  "name": "Edamame in der Schale",
+  "brand": "Freshona",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T22:15:44Z"
+ },
+ "4067796001143": {
+  "name": "Sauerkrautsaft",
+  "brand": "dm",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T22:15:47Z"
  },
  "4084500795297": {
   "name": "بانتين شامبو",
@@ -502,6 +542,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:51Z"
+ },
+ "6005000415087": {
+  "name": "Frozen Hake Medallions",
+  "brand": "Woolworths",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T22:15:50Z"
  },
  "6111251752779": {
   "name": "Abtal",
