@@ -407,6 +407,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:04Z"
  },
+ "4260505990602": {
+  "name": "Mortadelle",
+  "brand": "Tavuk Salam",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T19:28:50Z"
+ },
+ "4260715291353": {
+  "name": "HOLY Energy",
+  "brand": "Holy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T19:28:53Z"
+ },
  "4337185684760": {
   "name": "Mandeln gemahlen",
   "brand": "K-Classic, Kaufland classic, Lidl",
@@ -951,6 +967,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:25Z"
  },
+ "7802955011345": {
+  "name": "Yoghurt con Probiótico Sabor Frutos del Bosque Pote",
+  "brand": "Activia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T19:28:56Z"
+ },
  "8410376064483": {
   "name": "Finas Gullón Avena y Choco",
   "brand": "Gullón",
@@ -1007,6 +1031,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:17:06Z"
  },
+ "8712800011989": {
+  "name": "High Protein Greek Style Yoghurt 5% Fat",
+  "brand": "Campina",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T19:28:59Z"
+ },
  "8800272721489": {
   "name": "",
   "brand": "",
@@ -1014,6 +1046,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-18T03:20:30Z"
+ },
+ "8850393919968": {
+  "name": "Betagen low fat formula",
+  "brand": "Betagen, บีทาเก้น",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T19:29:02Z"
  },
  "8851959132074": {
   "name": "Coca Cola Zero",
