@@ -319,6 +319,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:47Z"
  },
+ "3330261045203": {
+  "name": "Saveur vanille",
+  "brand": "Danone",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:27Z"
+ },
  "3600523307173": {
   "name": "",
   "brand": "",
@@ -326,6 +334,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:16:55Z"
+ },
+ "3760029943562": {
+  "name": "Crème de caramel au sel de Guérande",
+  "brand": "Dame Cerise",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:30Z"
  },
  "3760239140294": {
   "name": "Panttone au limoncello",
@@ -375,6 +391,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-19T23:57:43Z"
  },
+ "4056489786412": {
+  "name": "Freeway coke cola",
+  "brand": "Lidl",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:34Z"
+ },
  "4084500795297": {
   "name": "بانتين شامبو",
   "brand": "",
@@ -383,6 +407,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:04Z"
  },
+ "4337185684760": {
+  "name": "Mandeln gemahlen",
+  "brand": "K-Classic, Kaufland classic, Lidl",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:37Z"
+ },
  "4605516026313": {
   "name": "АЛЕНКА ВАФЕЛЬНЫЙ ТОРТ",
   "brand": "",
@@ -390,6 +422,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-16T20:10:07Z"
+ },
+ "5000112682182": {
+  "name": "Coke lemon zero",
+  "brand": "Coca-Cola",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:40Z"
  },
  "5011451103948": {
   "name": "Replenish Rich Moisturiser",
@@ -447,6 +487,30 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:51Z"
  },
+ "6111251752779": {
+  "name": "Abtal",
+  "brand": "Valencia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:43Z"
+ },
+ "6130760006715": {
+  "name": "Bnina chocolat",
+  "brand": "Soumam",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:46Z"
+ },
+ "6130816010031": {
+  "name": "Thon a la tomate",
+  "brand": "Ricamar",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:50Z"
+ },
  "6132112300038": {
   "name": "بسكوت",
   "brand": "chakinb",
@@ -462,6 +526,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:10Z"
+ },
+ "6135345000010": {
+  "name": "مايونيز لزيور",
+  "brand": "Lesieur",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:53Z"
  },
  "6194001710205": {
   "name": "Biscottes",
@@ -942,6 +1014,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-18T03:20:30Z"
+ },
+ "8851959132074": {
+  "name": "Coca Cola Zero",
+  "brand": "Coca-Cola, โค้ก",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:56Z"
+ },
+ "8859636811298": {
+  "name": "High Protien Almond Milk",
+  "brand": "137 Degrees",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-22T16:26:59Z"
  },
  "8901764012716": {
   "name": "",
