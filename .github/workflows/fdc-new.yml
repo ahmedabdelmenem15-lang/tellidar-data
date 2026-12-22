@@ -3,6 +3,8 @@
 name: fdc-new
 
 on:
+  schedule:
+    - cron: "37 3 24 * *"   # USDA publishes the new records of a month around the 18th-22nd
   push:
     branches: [main]
     paths: [".github/fdc-new.txt"]
@@ -28,7 +30,8 @@ jobs:
           # .github/fdc-new.txt: "start=<page>" goes on after a run that met the rate limit.
           START=$(grep -oE 'start=[0-9]+' .github/fdc-new.txt | cut -d= -f2 || true)
           HAVE=""
-          if [ -n "$START" ]; then gh release download "$D" --repo "$GITHUB_REPOSITORY" --pattern fdc-new.jsonl.gz --dir have && HAVE="--have have/fdc-new.jsonl.gz"; fi
+          gh release download "$D" --repo "$GITHUB_REPOSITORY" --pattern fdc-new.jsonl.gz --dir have && HAVE="--have have/fdc-new.jsonl.gz"
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then START=1; fi
           python build/fdc_new.py --since "${D#usda-raw-}" --out out/fdc-new.jsonl.gz --start "${START:-1}" $HAVE
           ls -la out
           gh release upload "$D" --repo "$GITHUB_REPOSITORY" out/fdc-new.jsonl.gz --clobber

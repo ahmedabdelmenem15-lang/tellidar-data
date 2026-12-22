@@ -8,6 +8,7 @@ Run:  python3 tests/test_usda_refresh.py
 from __future__ import annotations
 
 import csv
+import gzip
 import json
 import os
 import shutil
@@ -91,7 +92,13 @@ class RefreshTest(unittest.TestCase):
         con.executescript(mc.SCHEMA_SQL)
         for n, d in cls.docs.items():
             con.execute(mc.UPSERT_SQL, cls.row(n, d))
-        cls.stats = usda.load(con, cls.csv, T, cls.tmp)
+        # Published after the CSV files (build/fdc_new.py): the newest version of product 8.
+        new = os.path.join(cls.tmp, "fdc-new.jsonl.gz")
+        with gzip.open(new, "wt", encoding="utf-8") as f:
+            f.write(json.dumps({"fdcId": 90, "description": "RAINBOW CANDY", "gtinUpc": "0" + gtin(8), "publishedDate": "2026-12-17", "modifiedDate": "2026-11-30",
+                                "brandOwner": "Candyland Inc.", "brandName": "CANDYLAND", "ingredients": B, "marketCountry": "US", "foodCategory": "Candy", "dataSource": "GDSN",
+                                "n": {"1008": 380, "1003": 1, "1004": 1.0, "1005": 90, "2000": 60, "1258": 0, "1093": 130}}) + "\n")
+        cls.stats = usda.load(con, cls.csv, T, cls.tmp, new_records=new)
         con.commit()
         con.row_factory = sqlite3.Row
         cls.rows = {r["barcode"]: dict(r) for r in con.execute("SELECT * FROM off_products")}
@@ -161,10 +168,15 @@ class RefreshTest(unittest.TestCase):
         self.assertNotIn("usda", self.rows[gtin(6)]["p"])
         self.assertNotIn("usda", self.rows[gtin(7)]["p"])
         self.assertEqual(1, self.stats["off_other_name"])
-        p = self.rows[gtin(8)]["p"]
-        self.assertEqual(["quantity", "brands"], p["usda"]["gave"])
-        self.assertEqual(A, p["ingredients_text"])
         self.assertEqual(8, len(self.rows))
+
+    def test_record_published_after_the_download(self):
+        p = self.rows[gtin(8)]["p"]
+        self.assertEqual(B, p["ingredients_text"])
+        self.assertAlmostEqual(0.13, p["nutriments"]["sodium_100g"])
+        self.assertEqual("2026-11-30", p["usda"]["modified"])
+        self.assertEqual("United States", p["usda"]["market_country"])
+        self.assertEqual((1, "2026-12-17"), (self.stats["new_records"], self.stats["new_records_until"]))
 
     def test_daily_patch_repeats_it_until_the_text_is_edited(self):
         row = self.norm(2, {**self.docs[2], "last_modified_t": T, "categories_tags": ["en:candies"]})

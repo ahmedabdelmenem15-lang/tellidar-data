@@ -183,6 +183,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--min-rows", action="append", help="<source>=<n> absolute floor (source may be usda)")
     ap.add_argument("--usda", help="USDA FoodData Central Branded Foods CSV zip (or a folder of its CSV files): "
                                    "adds source 'usda' for barcodes no OFF family database has")
+    ap.add_argument("--usda-new", help="fdc-new.jsonl.gz of build/fdc_new.py: label records USDA published after that zip")
     ap.add_argument("--usda-release-url", help="official URL of that zip (recorded in the manifest)")
     ap.add_argument("--chunk-size", type=int, default=1024 ** 3, help="raw bytes per part (default 1 GiB, max 1.8 GiB)")
     ap.add_argument("--keep-empty", action="store_true", help="keep records with no name, ingredients, nutrition or image")
@@ -237,7 +238,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.usda:
             # After the OFF family (OFF wins), before the full-text index is built.
             sources_meta[usda.SOURCE] = usda.load(con, args.usda, now, args.out_dir, args.payload, args.batch,
-                                                  release_url=args.usda_release_url)
+                                                  release_url=args.usda_release_url, new_records=args.usda_new)
     except (OSError, EOFError, ValueError, zipfile.BadZipFile, csv.Error) as e:
         mc.log(f"INPUT ERROR: {e}")
         con.close()

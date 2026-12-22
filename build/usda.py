@@ -48,6 +48,7 @@ import datetime as dt
 import gzip
 import hashlib
 import io
+import itertools
 import json
 import os
 import re
@@ -676,8 +677,29 @@ def _refresh_row(con: sqlite3.Connection, job: dict, b: dict, nutr: dict, old_nu
     return entry
 
 
+def newest_records(path: str | None) -> list[dict]:
+    """Records of build/fdc_new.py (published after the CSV download) with the column names of the CSV files."""
+    if not path or not os.path.exists(path):
+        return []
+    out = []
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            x = json.loads(line)
+            out.append({
+                "fdc_id": str(x["fdcId"]), "description": x.get("description"), "publication_date": str(x.get("publishedDate") or "")[:10],
+                "gtin_upc": x.get("gtinUpc"), "brand_owner": x.get("brandOwner"), "brand_name": x.get("brandName"), "subbrand_name": x.get("subbrandName"),
+                "ingredients": x.get("ingredients"), "serving_size": x.get("servingSize"), "serving_size_unit": x.get("servingSizeUnit"),
+                "household_serving_fulltext": x.get("householdServingFullText"), "branded_food_category": x.get("foodCategory"), "data_source": x.get("dataSource"),
+                "package_weight": x.get("packageWeight"), "modified_date": str(x.get("modifiedDate") or "")[:10],
+                "available_date": str(x.get("availableDate") or x.get("publishedDate") or "")[:10], "discontinued_date": str(x.get("discontinuedDate") or "")[:10],
+                "market_country": "United States" if x.get("marketCountry") in ("US", "USA") else x.get("marketCountry"), "short_description": x.get("shortDescription"),
+                "nutrients": x.get("n") or {},
+            })
+    return out
+
+
 def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, payload_encoding: str = "zlib",
-         batch_size: int = 5000, release_url: str | None = None) -> dict:
+         batch_size: int = 5000, release_url: str | None = None, new_records: str | None = None) -> dict:
     """Add USDA rows to an open mirror database that already holds the OFF family rows.
 
     Rows of their own go only to barcodes (and their UPC-A/EAN-13 twins) absent from off_products. They have
@@ -700,6 +722,9 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
         m = FILE_RE.search(os.path.basename(spec))
         stats["release_date"] = m.group(1) if m else None
     os.makedirs(work_dir, exist_ok=True)
+    fresh = newest_records(new_records)
+    stats["new_records"] = len(fresh)
+    stats["new_records_until"] = max((r["publication_date"] for r in fresh), default=None)
     stage_path = os.path.join(work_dir, "usda-stage.sqlite")
     if os.path.exists(stage_path):
         os.remove(stage_path)
@@ -726,12 +751,13 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
         if len(buf) >= 50000:
             st.executemany("INSERT OR REPLACE INTO food VALUES (?, ?, ?)", buf)
             buf.clear()
+    buf += [(int(r["fdc_id"]), r["description"], r["publication_date"]) for r in fresh]
     st.executemany("INSERT OR REPLACE INTO food VALUES (?, ?, ?)", buf)
     st.commit()
 
     # 2. branded_food.csv, pass 1: versions per GTIN (no text kept).
     buf = []
-    for r in inp.rows("branded_food.csv"):
+    for r in itertools.chain(inp.rows("branded_food.csv"), fresh):
         stats["branded_rows"] += 1
         code = normalize_gtin(r.get("gtin_upc"))
         try:
@@ -764,7 +790,7 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
 
     # 3. branded_food.csv, pass 2: full fields of the chosen versions only.
     buf = []
-    for r in inp.rows("branded_food.csv"):
+    for r in itertools.chain(inp.rows("branded_food.csv"), fresh):
         try:
             fid = int(r.get("fdc_id") or "")
         except ValueError:
@@ -791,7 +817,8 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
     # 4. food_nutrient.csv: the app's nutrients for the chosen versions (amounts are per 100 g/ml).
     ids = _nutrient_ids(inp)
     buf = []
-    for r in inp.rows("food_nutrient.csv"):
+    amounts_new = ({"fdc_id": r["fdc_id"], "nutrient_id": k, "amount": v} for r in fresh for k, v in r["nutrients"].items())
+    for r in itertools.chain(inp.rows("food_nutrient.csv"), amounts_new):
         try:
             nid = int(r.get("nutrient_id") or "")
         except ValueError:

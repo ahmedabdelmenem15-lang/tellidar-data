@@ -66,7 +66,7 @@ def main() -> int:
             foods = d.get("foods") or []
             if i == a.start:
                 print("total hits", d.get("totalHits"), "fields", sorted(foods[0]) if foods else None)
-            done = not foods
+            done = not foods or all(x.get("fdcId") in ids for x in foods)
             for x in foods:
                 p = str(x.get("publishedDate") or "")[:10]
                 if p and p <= a.since:

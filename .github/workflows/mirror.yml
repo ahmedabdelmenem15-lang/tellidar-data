@@ -94,6 +94,14 @@ jobs:
       - name: Download USDA Branded Foods (only when not cached)
         run: python build/usda.py download --url "${{ steps.usda.outputs.url }}" --dest usda-cache
 
+      # Label records that USDA published since that file (workflow fdc-new.yml, once a month).
+      - name: Newest USDA label records
+        run: |
+          D=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 60 --json tagName --jq '[.[].tagName | select(startswith("usda-raw-"))] | sort | last // empty')
+          mkdir -p usda-new
+          if [ -n "$D" ]; then gh release download "$D" --repo "$GITHUB_REPOSITORY" --pattern fdc-new.jsonl.gz --dir usda-new || echo "no newer records yet"; fi
+          ls -la usda-new
+
       - name: Build
         run: |
           BUILD_ID=$(date -u +%Y%m%d-%H%M)
@@ -105,7 +113,7 @@ jobs:
             --build-id "$BUILD_ID" \
             --previous-manifest prev/manifest.json \
             --min-rows off=2500000 --min-rows obf=40000 --min-rows opf=20000 --min-rows opff=8000 \
-            --usda "usda-cache/${{ steps.usda.outputs.file }}" --usda-release-url "${{ steps.usda.outputs.url }}" \
+            --usda "usda-cache/${{ steps.usda.outputs.file }}" --usda-new usda-new/fdc-new.jsonl.gz --usda-release-url "${{ steps.usda.outputs.url }}" \
             --min-rows usda=20000 \
             --asset-base-url "https://github.com/$GITHUB_REPOSITORY/releases/download/mirror-$BUILD_ID/" \
             $EXTRA
