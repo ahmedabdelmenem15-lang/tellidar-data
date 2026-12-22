@@ -394,6 +394,16 @@ def clean_text(t: Any) -> str | None:
     return s or None
 
 
+_ES_RE = re.compile(r"\b(?:ingredientes|az[uú]?car|ma[ií]?z|harina|contiene|aceite|jarabe|agua|leche|trigo|almid[oó]?n|colorante|saborizante|vitamina|sal|menos de)\b", re.I)
+_EN_RE = re.compile(r"\b(?:sugar|water|flour|corn|contains|oil|syrup|milk|wheat|starch|salt|flavors?|less than)\b", re.I)
+
+
+def is_spanish(t: Any) -> bool:
+    """A label record in Spanish only (a few makers send one after the English one, and it reads as the newest)."""
+    s = str(t or "")
+    return len(_ES_RE.findall(s)) >= 4 and len(_EN_RE.findall(s)) == 0
+
+
 def text_key(t: Any) -> str:
     """Letters and digits of an ingredient list, lower case, without the word "Ingredients:": the same list
     written in capitals or with other punctuation has the same key."""
@@ -745,7 +755,7 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
     st.executescript("""
         PRAGMA journal_mode = OFF; PRAGMA synchronous = OFF; PRAGMA cache_size = -131072;
         CREATE TABLE food (fdc_id INTEGER PRIMARY KEY, description TEXT, pub TEXT);
-        CREATE TABLE ver (fdc_id INTEGER PRIMARY KEY, gtin TEXT NOT NULL, pub TEXT, modified TEXT, available TEXT, tk TEXT);
+        CREATE TABLE ver (fdc_id INTEGER PRIMARY KEY, gtin TEXT NOT NULL, pub TEXT, modified TEXT, available TEXT, tk TEXT, es INTEGER NOT NULL DEFAULT 0);
         CREATE TABLE chosen (fdc_id INTEGER PRIMARY KEY, gtin TEXT NOT NULL, row TEXT);
         CREATE TABLE nut (fdc_id INTEGER NOT NULL, key TEXT NOT NULL, nbr TEXT NOT NULL, value REAL NOT NULL);
     """)
@@ -781,19 +791,20 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
             stats["bad_gtin"] += 1
             continue
         buf.append((fid, code, None, (r.get("modified_date") or "")[:10], (r.get("available_date") or "")[:10],
-                    key_hash(r.get("ingredients"))))
+                    key_hash(r.get("ingredients")), int(is_spanish(r.get("ingredients")))))
         if len(buf) >= 50000:
-            st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?, ?)", buf)
+            st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?, ?, ?)", buf)
             buf.clear()
-    st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?, ?)", buf)
+    st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?, ?, ?)", buf)
     st.execute("UPDATE ver SET pub = (SELECT pub FROM food WHERE food.fdc_id = ver.fdc_id)")
     st.execute("CREATE INDEX ver_gtin ON ver (gtin, pub, modified, available, fdc_id)")
     st.commit()
 
-    # Newest version per GTIN: latest publication_date (data dictionary), then modified, available, fdc_id.
+    # Newest version per GTIN: latest publication_date (data dictionary), then modified, available, fdc_id. A record in Spanish only
+    # comes last: it is the translation of the label, and the app reads the text as English.
     newest: dict[int, str] = {}
     last = None
-    for fid, code in st.execute("SELECT fdc_id, gtin FROM ver ORDER BY gtin, pub DESC, modified DESC, available DESC, fdc_id DESC"):
+    for fid, code in st.execute("SELECT fdc_id, gtin FROM ver ORDER BY gtin, es, pub DESC, modified DESC, available DESC, fdc_id DESC"):
         if code == last:
             stats["superseded_versions"] += 1
             continue

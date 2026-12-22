@@ -98,6 +98,10 @@ class RefreshTest(unittest.TestCase):
             f.write(json.dumps({"fdcId": 90, "description": "RAINBOW CANDY", "gtinUpc": "0" + gtin(8), "publishedDate": "2026-12-17", "modifiedDate": "2026-11-30",
                                 "brandOwner": "Candyland Inc.", "brandName": "CANDYLAND", "ingredients": B, "marketCountry": "US", "foodCategory": "Candy", "dataSource": "GDSN",
                                 "n": {"1008": 380, "1003": 1, "1004": 1.0, "1005": 90, "2000": 60, "1258": 0, "1093": 130}}) + "\n")
+            # ... and its translation, which is no newer label.
+            f.write(json.dumps({"fdcId": 91, "description": "RAINBOW CANDY", "gtinUpc": "0" + gtin(8), "publishedDate": "2026-12-18", "modifiedDate": "2026-12-01",
+                                "brandOwner": "Candyland Inc.", "brandName": "CANDYLAND", "ingredients": "Ingredientes: Azcar, Jarabe de Maz. Contiene 2% o menos de: Sal, Colorante (jugo de verduras).",
+                                "marketCountry": "US", "foodCategory": "Candy", "dataSource": "GDSN", "n": {}}) + "\n")
         cls.stats = usda.load(con, cls.csv, T, cls.tmp, new_records=new)
         con.commit()
         con.row_factory = sqlite3.Row
@@ -176,7 +180,7 @@ class RefreshTest(unittest.TestCase):
         self.assertAlmostEqual(0.13, p["nutriments"]["sodium_100g"])
         self.assertEqual("2026-11-30", p["usda"]["modified"])
         self.assertEqual("United States", p["usda"]["market_country"])
-        self.assertEqual((1, "2026-12-17"), (self.stats["new_records"], self.stats["new_records_until"]))
+        self.assertEqual((2, "2026-12-18"), (self.stats["new_records"], self.stats["new_records_until"]))
 
     def test_daily_patch_repeats_it_until_the_text_is_edited(self):
         row = self.norm(2, {**self.docs[2], "last_modified_t": T, "categories_tags": ["en:candies"]})
@@ -194,6 +198,11 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual("SOY LECITHIN, ARTIFICIAL COLOR, YELLOW 5. *PHENYLKETONURICS", usda.clean_text("SOY LECITHIN,&nbsp;ARTIFICIAL COLOR,&nbsp;YELLOW 5.<br><b>&nbsp;*PHENYLKETONURICS</b>"))
         self.assertEqual("SUGAR, <2% SALT & SPICE", usda.clean_text("SUGAR, <2% SALT &amp; SPICE"))
         self.assertIsNone(usda.clean_text(" "))
+
+    def test_spanish_only(self):
+        self.assertTrue(usda.is_spanish("Ingredientes: Avena Integral, Azcar, Maz Integral. Contiene 2% o menos de: Sal"))
+        self.assertFalse(usda.is_spanish("WATER, SUGAR / AGUA, AZUCAR, SAL, LECHE, HARINA"))
+        self.assertFalse(usda.is_spanish("SMOKED MUSSELS, SALT"))
 
     def test_key(self):
         self.assertEqual(usda.key_hash("INGREDIENTS: SUGAR, SALT."), usda.key_hash("Sugar (salt)"))
