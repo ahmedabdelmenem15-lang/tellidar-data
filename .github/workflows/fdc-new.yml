@@ -1,0 +1,30 @@
+# Label records that USDA published since its last Branded Foods download, as fdc-new.jsonl.gz in the release usda-raw-<date>.
+# Public domain (CC0 1.0). Starts when the date in .github/fdc-new.txt is edited and pushed, or by hand.
+name: fdc-new
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/fdc-new.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  new:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          mkdir -p out
+          D=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 50 --json tagName --jq '[.[].tagName | select(startswith("usda-raw-"))] | sort | last')
+          python build/fdc_new.py --since "${D#usda-raw-}" --out out/fdc-new.jsonl.gz
+          ls -la out
+          gh release upload "$D" --repo "$GITHUB_REPOSITORY" out/fdc-new.jsonl.gz --clobber
