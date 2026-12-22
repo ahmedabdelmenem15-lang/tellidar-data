@@ -76,9 +76,21 @@ class UsdaUnitTest(unittest.TestCase):
         self.assertEqual(["en:fats", "en:vegetable-oils"], usda.category_tags("Vegetable & Cooking Oils", ""))
         self.assertEqual(["en:baby-foods"], usda.category_tags("Baby/Infant Foods/Beverages", ""))
         self.assertEqual([], usda.category_tags("Cereal", ""))
+        # The GDSN name of soda and juice once matched "alcoholic" (found 2026-12-22 on Sprite).
+        self.assertEqual(["en:beverages"], usda.category_tags("Non Alcoholic Beverages - Ready to Drink", "CARBONATED WATER, SUGAR"))
+        self.assertEqual(["en:beverages"], usda.category_tags("Non Alcoholic Beverages \u2013 Ready to Drink", "WATER"))
+        self.assertEqual(["en:alcoholic-beverages"], usda.category_tags("Alcoholic Beverages", ""))
         self.assertEqual("Cheerios Cereal", usda.display_case("CHEERIOS CEREAL"))
         self.assertEqual("Hellmann's Real", usda.display_case("HELLMANN'S REAL"))
         self.assertEqual("Aged Cheddar", usda.display_case("Aged Cheddar"))
+
+
+    def test_net_carbohydrate_never_below_the_sugars(self):
+        rows = [("carbohydrates", "205", 7.0), ("fiber", "291", 3.0), ("sugars", "269", 5.0)]
+        out = usda._nutrients(rows, {"nutrient_conflicts": 0, "nutrient_implausible": 0})
+        self.assertEqual(5, out["carbohydrates_100g"])
+        self.assertTrue(usda.plausible({"energy-kcal_100g": 333, "fat_100g": 13.3, "carbohydrates_100g": 60, "proteins_100g": 2}))
+        self.assertFalse(usda.plausible({"energy-kcal_100g": 33, "fat_100g": 13.3, "carbohydrates_100g": 60, "proteins_100g": 2}))
 
 
 class UsdaBuildTest(unittest.TestCase):

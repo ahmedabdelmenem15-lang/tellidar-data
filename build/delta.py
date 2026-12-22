@@ -39,6 +39,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mirror_common as mc  # noqa: E402
+import usda  # noqa: E402
 
 
 def list_delta_files(base: str) -> list[str]:
@@ -77,7 +78,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--first-overlap", type=int, default=86400,
                     help="seconds re-read before the full build's watermark for the first patch (export snapshot skew)")
     ap.add_argument("--keep-empty", action="store_true")
+    ap.add_argument("--refresh", help="usda-refresh.jsonl.gz of the full build: what USDA's newest maker records gave to products "
+                                      "of Open Food Facts; repeated on a changed product while its ingredient list is still the same")
     args = ap.parse_args(argv)
+    refresh = usda.read_refresh(args.refresh) if args.refresh and os.path.exists(args.refresh) else {}
+    if refresh:
+        mc.log(f"maker records to repeat: {len(refresh):,}")
 
     with open(args.index, encoding="utf-8") as f:
         index = json.load(f)
@@ -151,6 +157,8 @@ def main(argv: list[str] | None = None) -> int:
                         st["older"] += 1
                         continue
                     st["kept"] += 1
+                    if source == "off" and row["barcode"] in refresh and usda.refresh_patch_row(row, refresh[row["barcode"]]):
+                        st["maker_record"] = st.get("maker_record", 0) + 1
                     new_marks[source] = max(new_marks.get(source, 0), lm)
                     batch.append(tuple(row[c] for c in mc.ROW_COLUMNS))
                     if len(batch) >= 5000:

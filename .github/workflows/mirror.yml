@@ -142,7 +142,8 @@ jobs:
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --draft --title "Mirror $BUILD_ID" --notes-file notes.md
           gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" out/parts/*.gz out/manifest.json ATTRIBUTION.md
           # Input of the auto-OCR workflow (auto-ocr.yml): products missing ingredients/nutrition that have a photo.
-          for f in out/ocr-candidates.jsonl.gz out/ocr-vocab.json.gz; do
+          # usda-refresh.jsonl.gz: input of the daily patch (delta.py --refresh).
+          for f in out/ocr-candidates.jsonl.gz out/ocr-vocab.json.gz out/usda-refresh.jsonl.gz; do
             if [ -f "$f" ]; then gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" "$f"; fi
           done
           # index.json last: a release is only usable once its index is there.
@@ -177,13 +178,14 @@ jobs:
         run: |
           mkdir -p current
           gh release download --repo "$GITHUB_REPOSITORY" --pattern index.json --dir current
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern usda-refresh.jsonl.gz --dir current || echo "this build has no maker records to repeat"
           python -c "import json; i=json.load(open('current/index.json')); print(i['release_tag'], len(i['patches']), 'patches')"
 
       - name: Build patch
         id: patch
         run: |
           set +e
-          python build/delta.py --index current/index.json --out-dir out
+          python build/delta.py --index current/index.json --out-dir out --refresh current/usda-refresh.jsonl.gz
           rc=$?
           set -e
           if [ $rc -eq 4 ]; then

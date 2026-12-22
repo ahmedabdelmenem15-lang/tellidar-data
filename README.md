@@ -26,7 +26,8 @@ daily   build/delta.py                                     storage/off_mirror.sq
 | `server/import.php` + `server/README.md` | Hostinger cron importer and its exact setup |
 | `integration/MirrorSource.php`, `integration/app-integration.patch`, `INTEGRATION.md` | The small app change (for the app engineer) |
 | `tests/` | End-to-end tests on synthetic exports (`python3 tests/test_mirror.py`) and a scale benchmark |
-| `build/usda.py` | Optional source `usda`: USDA FoodData Central Branded Foods (CC0), only for barcodes the OFF family lacks; `resolve` / `download` commands for the workflow |
+| `build/usda.py` | Optional source `usda`: USDA FoodData Central Branded Foods (CC0). Barcodes the OFF family lacks get a row of their own. Rows of Open Food Facts are completed with the maker's newest record: a missing ingredient list or nutrition table, a list that is a copy of an older USDA record, a list older than the maker's change; the payload key `usda` says what came from there (`gave`), and `usda-refresh.jsonl.gz` lets the daily patch repeat it. `resolve` / `download` commands for the workflow |
+| `.github/workflows/usda-raw.yml` | Every version of the US labels (`branded_food.csv`, `food.csv`, a few nutrients) as release `usda-raw-<date>`, to study how labels change |
 | `ATTRIBUTION.md` | ODbL notice, shipped in every release (also covers the auto-OCR files and the USDA rows) |
 | `ocr/` + `.github/workflows/auto-ocr.yml` + `server/import-ocr.php` | Auto-OCR: ingredient lists / nutrition tables read from open pack photos for products that lack them (labelled "not checked by a person"), release `auto-ocr`. See `docs/AUTO_OCR.md` in the main project |
 

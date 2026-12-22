@@ -291,6 +291,32 @@ def safe_image(url: str | None) -> str | None:
     return "https://" + url[len(m.group(1)) + 3:]
 
 
+def ingredients_photo_time(doc: dict) -> int | None:
+    """Upload time of the newest photo chosen as "ingredients" (any language): how old the label is that people read.
+
+    Flat layout: images.ingredients_en.imgid -> images["<imgid>"].uploaded_t; 1002+ layout:
+    images.selected.ingredients.en.imgid -> images.uploaded["<imgid>"].uploaded_t.
+    """
+    images = doc.get("images")
+    if not isinstance(images, dict):
+        return None
+    ids = []
+    sel = images.get("selected")
+    if isinstance(sel, dict) and isinstance(sel.get("ingredients"), dict):
+        ids += [r.get("imgid") for r in sel["ingredients"].values() if isinstance(r, dict)]
+    ids += [r.get("imgid") for k, r in images.items() if str(k).startswith("ingredients_") and isinstance(r, dict)]
+    up = images.get("uploaded") if isinstance(images.get("uploaded"), dict) else images
+    best = 0
+    for i in ids:
+        i = unwrap(i)
+        i = str(int(i)) if isinstance(i, float) and i.is_integer() else str(i)
+        ref = up.get(i)
+        t = _num(unwrap(ref.get("uploaded_t"))) if isinstance(ref, dict) else None
+        if t and 1.3e9 < t < 4e9:
+            best = max(best, int(t))
+    return best or None
+
+
 # --------------------------------------------------------------------------- popularity
 
 def popularity(doc: dict, year: int) -> dict[str, Any]:
@@ -495,6 +521,9 @@ def normalize_product(doc: Any, source: str, fetched_at: int, keep_empty: bool =
     lm = int(lm) if isinstance(lm, (int, float)) and not isinstance(lm, bool) and lm > 0 else None
     if lm:
         raw["last_modified_t"] = lm
+    photo = ingredients_photo_time(doc)
+    if photo:
+        raw["ingredients_photo_t"] = photo
     raw.update(popularity(doc, time.gmtime(fetched_at).tm_year))
 
     nutr = slim_nutriments(unwrap({"nutriments": doc.get("nutriments"), "nutrition": doc.get("nutrition"),

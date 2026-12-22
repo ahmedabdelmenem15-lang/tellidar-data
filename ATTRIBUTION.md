@@ -44,6 +44,10 @@ Rows whose `source` column is `usda` come from **USDA FoodData Central, Branded 
 - **Changes made:** barcodes normalised (leading zeros removed, padded to 13 digits; invalid check digits dropped); all-capital names and brands written in normal case; a few category words (drinks, water, cheese, oils, baby food, alcohol) mapped to Open Food Facts category tags because they decide how the nutrition score is computed; carbohydrate stored without dietary fibre when both are given (US "Total Carbohydrate" includes fibre; Open Food Facts and the EU count fibre separately); nutrients with two different amounts for one product, or impossible amounts (above 100 g per 100 g), dropped; records with only a name dropped. No images exist in this data.
 - The code is `build/usda.py` (not covered by the ODbL).
 
+### Open Food Facts rows completed with a USDA record
+
+Since 22 December 2026 some rows with `source` = `off` also hold data of the same barcode from USDA FoodData Central (public domain, see above). Their payload has a `usda` object: the FDC id, the dates of the maker's record, why it was used (`kind`) and which parts came from it (`gave`). It is used when Open Food Facts had no ingredient list or no nutrition table (`fill`, `nutrition`), when the list there was a word for word copy of an older USDA record (`copy`), or when the maker's list changed after the label photo (`newer`). Everything else in the row is from Open Food Facts.
+
 ## If you reuse this database
 
 Under ODbL you must:

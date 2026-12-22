@@ -2,8 +2,12 @@
 """
 USDA FoodData Central, Branded Foods (public domain, CC0 1.0) -> rows of the Tellidar mirror.
 
-Optional source "usda" of build_mirror.py. Only barcodes that no Open Food Facts family database
-has get a row (OFF wins), so the app's lookup order is: OFF family -> USDA -> live OFF API.
+Optional source "usda" of build_mirror.py. Barcodes that no Open Food Facts family database has get a
+row of their own. A barcode that Open Food Facts has keeps its row, and the maker's record completes it
+(refresh(), 2026-12-22): a missing ingredient list or nutrition table is filled in, and an ingredient
+list that is only a copy of an older USDA record is replaced by the newest one. Open Food Facts took
+over the USDA records of 2017-2020 and many of these texts were never touched again.
+So the app's lookup order is: OFF family (completed) -> USDA -> live OFF API.
 
 Facts this relies on (checked 2026-12-06):
   * Download page https://fdc.nal.usda.gov/download-datasets lists the Branded Foods CSV as
@@ -41,6 +45,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import gzip
 import hashlib
 import io
 import json
@@ -102,7 +107,7 @@ _CAT_RULES: list[tuple[re.Pattern, list[str]]] = [
 _BEV_RE = re.compile(r"\b(soda|sodas|soft drinks?|juices?|nectars?|drinks?|beverages?|smoothies?|iced (and|&) bottle(d)? tea|"
                      r"bottled tea|milk substitutes?|plant based milk|water|waters|milk)\b", re.I)
 _NOT_BEV_RE = re.compile(r"\b(powder(ed)?|mix(es)?|bags?|ground|whole bean|additives?|enhancers?|concentrates?|"
-                         r"condensed|evaporated|cream|creamer|dry|instant|syrups?|soups?)\b", re.I)
+                         r"condensed|evaporated|cream|creamer|dry|instant|syrups?|soups?|not ready)\b", re.I)
 _PLAIN_WATER_RE = re.compile(r"^\s*(purified|natural|spring|mineral|artesian|natural spring|distilled|alkaline)?\s*water\.?\s*$", re.I)
 
 
@@ -194,9 +199,13 @@ def country_tag(country: str | None) -> str | None:
     return "en:" + slug if slug else None
 
 
+# "Non Alcoholic Beverages - Ready to Drink" is the GDSN name for soda and juice.
+_NOT_ALCOHOL_RE = re.compile(r"\bnon[\s-]*alcoholic\b|\balcohol[\s-]*free\b", re.I)
+
+
 def category_tags(cat: str | None, ingredients: str | None) -> list[str]:
     """USDA branded_food_category -> the few OFF category tags that change how the score is computed."""
-    c = mc._str(cat) or ""
+    c = _NOT_ALCOHOL_RE.sub(" ", mc._str(cat) or "").strip()
     if not c:
         return []
     for rx, tags in _CAT_RULES:
@@ -358,6 +367,140 @@ def sha256_file(path: str) -> str:
     return h.hexdigest()
 
 
+# --------------------------------------------------------------------------- refresh of Open Food Facts rows
+
+_KEY_RE = re.compile(r"[a-z0-9]+")
+_HEAD_RE = re.compile(r"^\s*ingredients?\s*[:.]?\s*", re.I)
+# Fields that were derived from the old ingredient text: wrong once the text changes. Allergen and trace
+# tags stay (the app reads allergens from the new text too, and a warning too many is the safe side).
+_DERIVED = ("additives_tags", "ingredients_tags", "ingredients_analysis_tags", "ingredients_n", "nova_group", "nutriscore_grade")
+_TEXTS = ("ingredients_text", "ingredients_text_en", "ingredients_text_ar", "ingredients_text_fr")
+REFRESH_NAME = "usda-refresh.jsonl.gz"
+_COMPARE = ("energy-kcal_100g", "fat_100g", "saturated-fat_100g", "carbohydrates_100g", "sugars_100g", "proteins_100g", "sodium_100g")
+_CORE = ("energy-kcal_100g", "fat_100g", "carbohydrates_100g", "proteins_100g")
+
+
+def text_key(t: Any) -> str:
+    """Letters and digits of an ingredient list, lower case, without the word "Ingredients:": the same list
+    written in capitals or with other punctuation has the same key."""
+    return "".join(_KEY_RE.findall(_HEAD_RE.sub("", str(t or "")).lower()))
+
+
+def key_hash(t: Any) -> str:
+    k = text_key(t)
+    return hashlib.md5(k.encode()).hexdigest()[:16] if len(k) >= 3 else ""
+
+
+def off_text(raw: dict) -> str:
+    """The English (or main) ingredient list of an Open Food Facts row."""
+    return str(raw.get("ingredients_text_en") or raw.get("ingredients_text") or "")
+
+
+def same_nutrition(off: dict, maker: dict, least: int = 4) -> bool:
+    """Do two nutrient tables hold the same values (at least `least` in common, none clearly different)?
+
+    The carbohydrates of a US label include the fibre; build_payload() takes it off, Open Food Facts mostly did not.
+    """
+    n = 0
+    fibre = mc._num(maker.get("fiber_100g")) or 0.0
+    for k in _COMPARE:
+        x, y = mc._num(off.get(k)), mc._num(maker.get(k))
+        if x is None or y is None:
+            continue
+        room = max(0.03 * max(abs(x), abs(y)), 2.0 if k == "energy-kcal_100g" else 0.06)
+        if abs(x - y) > room and not (k == "carbohydrates_100g" and abs(x - y - fibre) <= room):
+            return False
+        n += 1
+    return n >= least
+
+
+def plausible(n: dict) -> bool:
+    """Does the energy fit the fat, carbohydrate, fibre and protein (35 % or 35 kcal of room)? A record with "33 kcal" for a cake does not."""
+    v = {k: mc._num(n.get(k + "_100g")) or 0.0 for k in ("energy-kcal", "fat", "carbohydrates", "fiber", "proteins")}
+    calc = 9 * v["fat"] + 4 * v["carbohydrates"] + 3 * v["fiber"] + 4 * v["proteins"]
+    return abs(v["energy-kcal"] - calc) <= max(0.35 * max(v["energy-kcal"], calc), 35.0)
+
+
+def name_words(s: Any) -> set[str]:
+    return {w[:5] for w in re.findall(r"[a-z]{3,}", mc.normalize_text(str(s or "")).lower())}
+
+
+def apply_refresh(raw: dict, entry: dict) -> bool:
+    """Put the maker's record into an Open Food Facts product (payload dict, changed in place).
+
+    entry = {"k": key hash of the text it replaces ("" = there was none), "text": new list or None,
+    "nutr": {"<nutrient>_100g": value} or None, "had_nutr": was there a table, "extra": serving fields,
+    "more": brand, pack size or category where missing, "usda": where it is from}.
+    Used by the full build and by the daily patch: the patch applies an entry only while the text is still
+    the one it was made for, so an edit at Open Food Facts always wins.
+    """
+    if key_hash(off_text(raw)) != entry.get("k", ""):
+        return False
+    done = []
+    text = entry.get("text")
+    if text:
+        for f in _TEXTS:
+            raw.pop(f, None)
+        for f in _DERIVED:
+            raw.pop(f, None)
+        raw["ingredients_text_en"] = text
+        if (raw.get("lang") or "en") == "en":
+            raw["ingredients_text"] = text  # the list in the product's main language
+        done.append("ingredients")
+    nutr = entry.get("nutr")
+    if nutr and mc.has_nutrition(raw.get("nutriments") or {}) == bool(entry.get("had_nutr")):
+        have = raw.get("nutriments") or {}
+        # Vitamins, minerals, cholesterol...: the maker's table here has none. They stay when both tables speak of the same food.
+        same = same_nutrition(have, nutr, 2)
+        keep = {k: v for k, v in have.items() if k.startswith("fruits-") or (same and k.endswith("_100g") and not k.endswith("_prepared_100g"))}
+        raw["nutriments"] = {**keep, **nutr}
+        raw["nutrition_data_per"] = "100g"
+        for k, v in (entry.get("extra") or {}).items():
+            raw.setdefault(k, v)
+        raw.pop("nutriscore_grade", None)
+        done.append("nutrition")
+    for k, v in (entry.get("more") or {}).items():
+        if not raw.get(k):
+            raw[k] = v
+            done.append(k.replace("categories_tags", "category"))
+    if not done:
+        return False
+    raw[PAYLOAD_KEY] = {**entry["usda"], "gave": done}
+    return True
+
+
+def refresh_columns(raw: dict) -> dict:
+    """The columns of a mirror row that a completed payload changes."""
+    cats = raw.get("categories_tags") or []
+    return {
+        "has_ingredients": 1 if any(raw.get(f) for f in _TEXTS) else 0,
+        "has_nutrition": 1 if mc.has_nutrition(raw.get("nutriments") or {}) else 0,
+        "brands": mc._cut(raw.get("brands"), 255),
+        "main_category": cats[-1][:160] if cats else None,
+        "fts_brands": mc.index_text(raw.get("brands")),
+    }
+
+
+def read_refresh(path: str) -> dict[str, dict]:
+    """usda-refresh.jsonl.gz of a full build -> {barcode: entry} (the daily patch repeats the entries)."""
+    out: dict[str, dict] = {}
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            e = json.loads(line)
+            out[e["b"]] = e
+    return out
+
+
+def refresh_patch_row(row: dict, entry: dict) -> bool:
+    """The same for a row of the daily patch (payload = JSON text), changed in place."""
+    raw = json.loads(row["payload"])
+    if not apply_refresh(raw, entry):
+        return False
+    row["payload"] = mc.json_dumps(raw)
+    row.update(refresh_columns(raw))
+    return True
+
+
 # --------------------------------------------------------------------------- load
 
 def _nutrient_ids(inp: UsdaInput) -> dict[int, tuple[str, str, float]]:
@@ -445,13 +588,102 @@ def build_payload(b: dict, nutr: dict[str, float]) -> tuple[dict, dict]:
     return raw, {"brand_owner": owner}
 
 
+def _plan_refresh(con: sqlite3.Connection, st: sqlite3.Connection, stats: dict) -> dict[int, dict]:
+    """{fdc_id of the newest record: {"barcode", "kind", "old"}} for the Open Food Facts rows it completes.
+
+    kind: "fill"  = the product has no ingredient list at all,
+          "copy"  = its list is word for word an older USDA record of this barcode ("old" = that version),
+          "newer" = another list, but the newest record's list appeared only after the label photo (or, without a photo,
+                    after the last edit): the maker changed the recipe or the wording since,
+          "nutrition" = only the nutrition table is missing, "brand" = only the brand is missing.
+    A product whose name shares no word with the maker's record is left alone (a wrong or re-used barcode).
+    """
+    plan: dict[int, dict] = {}
+    rows = con.cursor()
+    vers = st.cursor()
+    q = "SELECT c.fdc_id, c.gtin, c.row, f.description FROM chosen c LEFT JOIN food f ON f.fdc_id = c.fdc_id"
+    for fid, gtin, row_json, desc in st.execute(q):
+        tw = twins(gtin)
+        hit = rows.execute("SELECT barcode, payload FROM off_products WHERE source = 'off' AND barcode IN (%s) ORDER BY has_ingredients DESC, "
+                           "length(barcode) DESC LIMIT 1" % ",".join("?" * len(tw)), tw).fetchone()
+        if hit is None:
+            continue
+        raw = mc.decode_payload(hit[1])
+        b = json.loads(row_json)
+        new_key = key_hash(b.get("ingredients"))
+        have = [raw.get(f) for f in _TEXTS if raw.get(f)]
+        k = key_hash(off_text(raw))
+        countries = raw.get("countries_tags") or []
+        us = not countries or any(c in countries for c in ("en:united-states", "en:world", "en:puerto-rico"))
+        kind, old = None, None
+        if not have:
+            if new_key and us:
+                kind = "fill"
+        elif new_key and k and k != new_key:
+            v = vers.execute("SELECT fdc_id FROM ver WHERE gtin = ? AND tk = ? ORDER BY pub DESC, modified DESC, fdc_id DESC LIMIT 1", (gtin, k)).fetchone()
+            if v:
+                kind, old = "copy", v[0]
+            elif us:
+                seen = int(raw.get("ingredients_photo_t") or raw.get("last_modified_t") or 0)
+                first = vers.execute("SELECT MIN(COALESCE(NULLIF(modified, ''), pub)) FROM ver WHERE gtin = ? AND tk = ?", (gtin, new_key)).fetchone()[0]
+                if (_date_t(first) or 0) > seen > 0:
+                    kind = "newer"
+        if kind is None and us and not mc.has_nutrition(raw.get("nutriments") or {}):
+            kind = "nutrition"
+        if kind is None and us and not raw.get("brands") and (b.get("brand_name") or b.get("brand_owner")):
+            kind = "brand"
+        if kind is None:
+            continue
+        a = name_words(" ".join(str(raw.get(f) or "") for f in ("product_name", "product_name_en", "generic_name", "brands")))
+        if a and not a & name_words(" ".join(str(x or "") for x in (desc, b.get("short_description"), b.get("brand_name"), b.get("subbrand_name"), b.get("brand_owner")))):
+            stats["off_other_name"] += 1
+            continue
+        plan[fid] = {"barcode": hit[0], "kind": kind, "old": old, "k": k}
+    log(f"open food facts rows the maker's record completes: {len(plan):,}")
+    return plan
+
+
+def _refresh_row(con: sqlite3.Connection, job: dict, b: dict, nutr: dict, old_nutr: dict, encoding: str, stats: dict) -> dict | None:
+    """Carry one job of the plan out on its row; returns the entry the daily patches need to repeat it."""
+    raw = mc.decode_payload(con.execute("SELECT payload FROM off_products WHERE barcode = ?", (job["barcode"],)).fetchone()[0])
+    new, _extra = build_payload(b, nutr)
+    kind = job["kind"]
+    had = mc.has_nutrition(raw.get("nutriments") or {})
+    full = mc.has_nutrition(nutr)
+    # The old values go only when they are those of the record the list was copied from.
+    give = full and (not had or (kind == "copy" and same_nutrition(raw.get("nutriments") or {}, old_nutr) and all(k in nutr for k in _CORE)
+                                 and plausible(nutr)))
+    entry: dict[str, Any] = {"b": job["barcode"], "k": job["k"], "had_nutr": had, "usda": {**new[PAYLOAD_KEY], "kind": kind}}
+    if kind in ("fill", "copy", "newer"):
+        entry["text"] = new.get("ingredients_text")
+    if give:
+        entry["nutr"] = nutr
+        entry["extra"] = {k: new[k] for k in ("serving_size", "serving_quantity", "serving_quantity_unit") if k in new}
+    more = {k: new[k] for k in ("quantity", "categories_tags", "brands") if new.get(k) and not raw.get(k)}
+    if more:
+        entry["more"] = more
+    if not apply_refresh(raw, entry):
+        return None
+    stats["off_list_filled"] += kind == "fill"
+    stats["off_list_renewed"] += kind == "copy"
+    stats["off_list_newer"] += kind == "newer"
+    stats["off_nutrition_filled"] += bool(give and not had)
+    stats["off_nutrition_renewed"] += bool(give and had)
+    stats["off_brand_filled"] += "brands" in more
+    c = refresh_columns(raw)
+    con.execute("UPDATE off_products SET payload = ?, " + ", ".join(f"{k} = ?" for k in c) + " WHERE barcode = ?",
+                (mc.encode_payload(mc.json_dumps(raw), encoding), *c.values(), job["barcode"]))
+    return entry
+
+
 def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, payload_encoding: str = "zlib",
          batch_size: int = 5000, release_url: str | None = None) -> dict:
     """Add USDA rows to an open mirror database that already holds the OFF family rows.
 
-    Only barcodes (and their UPC-A/EAN-13 twins) absent from off_products are added, so the OFF
-    family always wins. Rows have off_last_modified NULL: a later OFF delta patch for the same
-    barcode replaces them (the patch upsert overwrites rows without a last-modified time).
+    Rows of their own go only to barcodes (and their UPC-A/EAN-13 twins) absent from off_products. They have
+    off_last_modified NULL: a later OFF delta patch for the same barcode replaces them (the patch upsert
+    overwrites rows without a last-modified time). Rows of Open Food Facts are completed (_plan_refresh);
+    what was done is written to <work_dir>/usda-refresh.jsonl.gz, so that the daily patches can repeat it.
     """
     t0 = time.time()
     inp = UsdaInput(spec)
@@ -459,7 +691,9 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
                              "attribution": ATTRIBUTION, "branded_rows": 0, "bad_gtin": 0, "gtins": 0,
                              "superseded_versions": 0, "discontinued": 0, "in_off_family": 0, "empty": 0, "kept": 0,
                              "nutrient_rows": 0, "nutrient_conflicts": 0, "nutrient_implausible": 0,
-                             "with_ingredients": 0, "with_nutrition": 0, "max_last_modified": 0}
+                             "with_ingredients": 0, "with_nutrition": 0, "max_last_modified": 0,
+                             "off_list_filled": 0, "off_list_renewed": 0, "off_list_newer": 0, "off_nutrition_filled": 0,
+                             "off_nutrition_renewed": 0, "off_brand_filled": 0, "off_other_name": 0}
     if os.path.isfile(spec):
         stats["export_bytes"] = os.path.getsize(spec)
         stats["export_sha256"] = sha256_file(spec)
@@ -473,7 +707,7 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
     st.executescript("""
         PRAGMA journal_mode = OFF; PRAGMA synchronous = OFF; PRAGMA cache_size = -131072;
         CREATE TABLE food (fdc_id INTEGER PRIMARY KEY, description TEXT, pub TEXT);
-        CREATE TABLE ver (fdc_id INTEGER PRIMARY KEY, gtin TEXT NOT NULL, pub TEXT, modified TEXT, available TEXT);
+        CREATE TABLE ver (fdc_id INTEGER PRIMARY KEY, gtin TEXT NOT NULL, pub TEXT, modified TEXT, available TEXT, tk TEXT);
         CREATE TABLE chosen (fdc_id INTEGER PRIMARY KEY, gtin TEXT NOT NULL, row TEXT);
         CREATE TABLE nut (fdc_id INTEGER NOT NULL, key TEXT NOT NULL, nbr TEXT NOT NULL, value REAL NOT NULL);
     """)
@@ -507,11 +741,12 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
         if code is None:
             stats["bad_gtin"] += 1
             continue
-        buf.append((fid, code, None, (r.get("modified_date") or "")[:10], (r.get("available_date") or "")[:10]))
+        buf.append((fid, code, None, (r.get("modified_date") or "")[:10], (r.get("available_date") or "")[:10],
+                    key_hash(r.get("ingredients"))))
         if len(buf) >= 50000:
-            st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?)", buf)
+            st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?, ?)", buf)
             buf.clear()
-    st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?)", buf)
+    st.executemany("INSERT OR REPLACE INTO ver VALUES (?, ?, ?, ?, ?, ?)", buf)
     st.execute("UPDATE ver SET pub = (SELECT pub FROM food WHERE food.fdc_id = ver.fdc_id)")
     st.execute("CREATE INDEX ver_gtin ON ver (gtin, pub, modified, available, fdc_id)")
     st.commit()
@@ -548,6 +783,11 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
     st.executemany("INSERT OR REPLACE INTO chosen VALUES (?, ?, ?)", buf)
     st.commit()
 
+    # 3b. What the newest record adds to the rows Open Food Facts already has (decided before the nutrients are read,
+    #     because a renewed list also needs the values of the old version it was copied from).
+    plan = _plan_refresh(con, st, stats)
+    wanted = set(newest) | {x["old"] for x in plan.values() if x.get("old")}
+
     # 4. food_nutrient.csv: the app's nutrients for the chosen versions (amounts are per 100 g/ml).
     ids = _nutrient_ids(inp)
     buf = []
@@ -563,7 +803,7 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
             fid = int(r.get("fdc_id") or "")
         except ValueError:
             continue
-        if fid not in newest:
+        if fid not in wanted:
             continue
         v = _num(r.get("amount"))
         if v is None:
@@ -578,6 +818,8 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
     st.commit()
 
     # 5. Rows: OFF family wins; one row per GTIN.
+    refresh_path = os.path.join(work_dir, REFRESH_NAME)
+    refresh_file = gzip.open(refresh_path, "wb", compresslevel=6)
     cur = con.cursor()
     exists = con.cursor()
     out_batch: list[tuple] = []
@@ -589,6 +831,17 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
         hit = exists.execute("SELECT 1 FROM off_products WHERE barcode IN (%s) LIMIT 1" % ",".join("?" * len(tw)), tw).fetchone()
         if hit:
             stats["in_off_family"] += 1
+            job = plan.get(fid)
+            if job is None:
+                continue
+            b = json.loads(row_json)
+            b.update(fdc_id=fid, gtin=code, description=desc, publication_date=pub)
+            amounts = "SELECT key, nbr, value FROM nut WHERE fdc_id = ?"
+            nutr = _nutrients(nut_q.execute(amounts, (fid,)).fetchall(), {**stats})
+            old = _nutrients(nut_q.execute(amounts, (job["old"],)).fetchall(), {**stats}) if job.get("old") else {}
+            entry = _refresh_row(con, job, b, nutr, old, payload_encoding, stats)
+            if entry is not None and refresh_file is not None:
+                refresh_file.write((mc.json_dumps(entry) + "\n").encode("utf-8"))
             continue
         b = json.loads(row_json)
         b.update(fdc_id=fid, gtin=code, description=desc, publication_date=pub)
@@ -627,11 +880,14 @@ def load(con: sqlite3.Connection, spec: str, fetched_at: int, work_dir: str, pay
     if out_batch:
         cur.executemany(INSERT_SQL, out_batch)
     con.commit()
+    refresh_file.close()
+    stats["refresh_bytes"] = os.path.getsize(refresh_path)
     st.close()
     os.remove(stage_path)
     stats["seconds"] = round(time.time() - t0, 1)
     log(f"done: {stats['branded_rows']:,} versions, {stats['gtins']:,} GTINs, {stats['in_off_family']:,} already in the "
         f"OFF family, {stats['kept']:,} rows added ({stats['seconds']} s)")
+    log("Open Food Facts rows completed: " + ", ".join(f"{k[4:]} {stats[k]:,}" for k in stats if k.startswith("off_")))
     return stats
 
 
@@ -666,7 +922,12 @@ def _nutrients(rows: list[tuple[str, str, float]], stats: dict) -> dict[str, flo
         # fiber + sugar alcohols + ..., https://www.accessdata.fda.gov/scripts/InteractiveNutritionFactsLabel/total-carbohydrate.cfm;
         # USDA's value is "Carbohydrate, by difference"). The app follows the EU/Open Food Facts convention,
         # where carbohydrate excludes fibre (it adds fibre separately in its energy and consistency checks).
-        c = round(max(0.0, out["carbohydrates_100g"] - out["fiber_100g"]), 6)
+        c = max(0.0, out["carbohydrates_100g"] - out["fiber_100g"])
+        # Every value of the label is rounded for itself ("carbs 7 g, fiber 3 g, sugars 5 g"): what is left is at least the sugars.
+        sugars = out.get("sugars_100g")
+        if sugars is not None and c < sugars <= out["carbohydrates_100g"]:
+            c = sugars
+        c = round(c, 6)
         out["carbohydrates_100g"] = int(c) if c.is_integer() else c
     return out
 
