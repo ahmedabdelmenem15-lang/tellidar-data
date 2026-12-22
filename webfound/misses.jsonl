@@ -158,3 +158,6 @@
 {"barcode": "6223004834028", "checked_at": "2026-12-21T08:10:13Z", "reason": "no search result"}
 {"barcode": "667553848178", "checked_at": "2026-12-21T08:10:13Z", "reason": "no search result"}
 {"barcode": "6973474682222", "checked_at": "2026-12-21T08:10:13Z", "reason": "no search result"}
+{"barcode": "0009800830046", "checked_at": "2026-12-22T14:10:05Z", "reason": "no page with this product and an ingredient list (nutella.com biscuits page has ingredients but no barcode/GTIN and no known name to match; cooklist mentions barcode but has no ingredients)"}
+{"barcode": "6281007034180", "checked_at": "2026-12-22T14:10:05Z", "reason": "no page with this product and an ingredient list (barcode pages adamonline/medicalbalsam have no ingredients; nahdionline ingredients lack barcode match and look incomplete)"}
+{"barcode": "0043454000042", "checked_at": "2026-12-22T14:10:05Z", "reason": "already in OFF/OBF"}
