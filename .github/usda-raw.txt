@@ -1,1 +1,1 @@
-USDA raw tables requested: 2026-12-22 (label history of US foods: dyes, titanium dioxide).
+USDA raw tables requested: 2026-12-22, second run with the amounts of the nutrients the site reads.

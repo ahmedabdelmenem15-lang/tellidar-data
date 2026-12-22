@@ -47,10 +47,19 @@ jobs:
           mkdir -p out
           Z="usda-cache/${{ steps.usda.outputs.file }}"
           unzip -l "$Z"
-          for t in branded_food food; do
+          for t in branded_food food nutrient; do
             P=$(unzip -Z1 "$Z" | grep -E "(^|/)$t\.csv$" | head -1)
             unzip -p "$Z" "$P" | gzip -7 > "out/$t.csv.gz"
           done
+          # The amounts of the few nutrients the site reads (13 of about 480), three columns.
+          P=$(unzip -Z1 "$Z" | grep -E "(^|/)food_nutrient\.csv$" | head -1)
+          unzip -p "$Z" "$P" | python -c "
+          import csv, sys
+          want = {'1008', '1062', '1003', '1004', '1005', '2000', '1063', '1079', '1258', '1093', '1085'}
+          r = csv.DictReader(sys.stdin); w = csv.writer(sys.stdout, lineterminator='\n'); w.writerow(['fdc_id', 'nutrient_id', 'amount'])
+          for x in r:
+              if x['nutrient_id'] in want: w.writerow([x['fdc_id'], x['nutrient_id'], x['amount']])
+          " | gzip -6 > out/food_nutrient.csv.gz
           ls -la out
       - name: Publish
         run: |
