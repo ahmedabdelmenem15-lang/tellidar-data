@@ -161,3 +161,20 @@
 {"barcode": "0009800830046", "checked_at": "2026-12-22T14:10:05Z", "reason": "no page with this product and an ingredient list (nutella.com biscuits page has ingredients but no barcode/GTIN and no known name to match; cooklist mentions barcode but has no ingredients)"}
 {"barcode": "6281007034180", "checked_at": "2026-12-22T14:10:05Z", "reason": "no page with this product and an ingredient list (barcode pages adamonline/medicalbalsam have no ingredients; nahdionline ingredients lack barcode match and look incomplete)"}
 {"barcode": "0043454000042", "checked_at": "2026-12-22T14:10:05Z", "reason": "already in OFF/OBF"}
+{"barcode": "3330261045203", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "3760029943562", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "4056489786412", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "4260505990602", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "4260715291353", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "4337185684760", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "5000112682182", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "6111251752779", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "6130760006715", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "6130816010031", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "6135345000010", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "7802955011345", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "8712800011989", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "8850393919968", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "8851959132074", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "8859636811298", "checked_at": "2026-12-22T20:10:01Z", "reason": "already in OFF/OBF"}
+{"barcode": "8421691706262", "checked_at": "2026-12-22T20:10:01Z", "reason": "no search result"}
