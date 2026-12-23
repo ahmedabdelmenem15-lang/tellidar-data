@@ -1039,6 +1039,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T19:28:56Z"
  },
+ "8033897711348": {
+  "name": "Waffeln aus Hirse",
+  "brand": "Langalletta",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T01:43:39Z"
+ },
+ "8410128777425": {
+  "name": "Batido de chocolate sin lactosa",
+  "brand": "Pascual",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T01:43:42Z"
+ },
  "8410376064483": {
   "name": "Finas Gullón Avena y Choco",
   "brand": "Gullón",
@@ -1103,6 +1119,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:17:06Z"
  },
+ "8710998504375": {
+  "name": "Crispy Biscuit Fingers",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T01:43:45Z"
+ },
  "8712800011989": {
   "name": "High Protein Greek Style Yoghurt 5% Fat",
   "brand": "Campina",
@@ -1158,6 +1182,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-19T12:03:48Z"
+ },
+ "8991001501752": {
+  "name": "ช็อกโกแลตแอสซอทเม้นต์",
+  "brand": "Delfi, เดลฟี่",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T01:43:48Z"
  },
  "9222445228233": {
   "name": "شيبسي اكسلانس ملح",
