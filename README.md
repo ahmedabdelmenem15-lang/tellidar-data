@@ -1,5 +1,14 @@
 # tellidar-data: a local copy of the Open Food Facts family for Tellidar
 
+[Tellidar](https://tellidar.com) is a free label checker for food and cosmetics: scan a barcode or paste an ingredient list, no app and no sign-up. This repository holds the machinery behind it.
+Looking for the results? They are on the site, each with its method and a file to download:
+
+- [Which US foods dropped Red 40 and the other synthetic dyes](https://tellidar.com/en/food-dyes)
+- [Old and new recipe of 9,694 US products](https://tellidar.com/en/recipe-changes)
+- [The first US definition of ultra-processed food, tried on 532,860 ingredient lists](https://tellidar.com/en/ultra-processed)
+- [US products that named one of the four additives California bans in 2027](https://tellidar.com/en/california)
+- [383 food additives on halal lists](https://tellidar.com/en/halal/e-numbers)
+
 Tellidar looks products up on Open Food Facts (OFF) from its server. Every visitor shares one Hostinger IP, which OFF limits to 15 product reads and 10 searches per minute. OFF asks apps that need more to download the exports and sync with the daily delta files (https://openfoodfacts.github.io/openfoodfacts-server/api/).
 
 This folder does that at zero cost:
