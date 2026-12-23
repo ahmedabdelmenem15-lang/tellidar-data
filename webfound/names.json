@@ -575,6 +575,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-19T00:03:29Z"
  },
+ "5420033322545": {
+  "name": "Filet poulet",
+  "brand": "Leclerc",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T09:24:31Z"
+ },
  "5711953022883": {
   "name": "جبنة فيتا بوك",
   "brand": "جبنا فيتا",
