@@ -135,6 +135,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-23T03:22:12Z"
  },
+ "0061483005326": {
+  "name": "Lane ground beef",
+  "brand": "Sufra (Halal)",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T12:16:58Z"
+ },
  "0070221014063": {
   "name": "Toblerone Truffles",
   "brand": "Toblerone",
@@ -383,6 +391,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-20T08:10:49Z"
  },
+ "3838975567276": {
+  "name": "Argeta Junior",
+  "brand": "Argeta",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T12:17:00Z"
+ },
  "3948764052910": {
   "name": "Limca",
   "brand": "",
@@ -558,6 +574,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-17T02:10:49Z"
+ },
+ "5012035954376": {
+  "name": "Fraise tagada halal",
+  "brand": "Haribo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T12:17:03Z"
  },
  "5056357908136": {
   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
@@ -1102,6 +1126,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T19:28:56Z"
+ },
+ "7804610850788": {
+  "name": "Lollo Bionda",
+  "brand": "Pura Hoja",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T12:17:06Z"
+ },
+ "7807910048534": {
+  "name": "Atún Lomitos en Agua",
+  "brand": "Cuisine & Co",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T12:17:09Z"
  },
  "8033897711348": {
   "name": "Waffeln aus Hirse",
