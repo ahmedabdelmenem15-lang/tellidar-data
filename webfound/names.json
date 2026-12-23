@@ -119,6 +119,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T13:39:08Z"
  },
+ "0049000002447": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-23T03:22:12Z"
+ },
  "0070221014063": {
   "name": "Toblerone Truffles",
   "brand": "Toblerone",
@@ -206,6 +214,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:47Z"
+ },
+ "0738529926487": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-23T03:22:15Z"
  },
  "076950209763": {
   "name": "",
@@ -438,6 +454,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T22:15:44Z"
+ },
+ "4057295526100": {
+  "name": "Fisch",
+  "brand": "K-Classic",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T03:22:19Z"
  },
  "4061462309175": {
   "name": "ALDI Strawberries",
@@ -1031,6 +1055,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:25Z"
  },
+ "7792710000038": {
+  "name": "Yerba Mate Amanda",
+  "brand": "Adams",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T03:22:22Z"
+ },
  "7802955011345": {
   "name": "Yoghurt con Probiótico Sabor Frutos del Bosque Pote",
   "brand": "Activia",
@@ -1142,6 +1174,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-18T03:20:30Z"
+ },
+ "8850291108792": {
+  "name": "Unsweetened crunchy peanut butter",
+  "brand": "Tong Garden, ทองการ์เด้น",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T03:22:25Z"
  },
  "8850393919968": {
   "name": "Betagen low fat formula",
