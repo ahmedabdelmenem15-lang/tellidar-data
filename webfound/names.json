@@ -1015,6 +1015,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:18Z"
  },
+ "6281100358107": {
+  "name": "ULKER fingers biscuits",
+  "brand": "Ülker",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T23:15:35Z"
+ },
  "6281102101176": {
   "name": "جبنة سالم 8 قطع",
   "brand": "سالم",
