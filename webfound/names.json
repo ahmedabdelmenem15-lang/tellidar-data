@@ -431,6 +431,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T22:15:38Z"
  },
+ "4056489603528": {
+  "name": "Yogurt Intero",
+  "brand": "Villibona",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T07:45:12Z"
+ },
  "4056489728856": {
   "name": "",
   "brand": "Lidl",
@@ -1166,6 +1174,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T01:43:45Z"
+ },
+ "8711258013675": {
+  "name": "Holandse Honing Stroopwafels",
+  "brand": "Henri Willig",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T07:45:14Z"
  },
  "8712800011989": {
   "name": "High Protein Greek Style Yoghurt 5% Fat",
