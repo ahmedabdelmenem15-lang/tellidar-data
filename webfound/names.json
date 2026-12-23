@@ -607,6 +607,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-19T00:03:29Z"
  },
+ "5206546002286": {
+  "name": "Cottage",
+  "brand": "Royal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T15:24:55Z"
+ },
  "5420033322545": {
   "name": "Filet poulet",
   "brand": "Leclerc",
@@ -654,6 +662,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:43Z"
+ },
+ "6130093056807": {
+  "name": "Azro",
+  "brand": "IFRI",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T15:24:58Z"
  },
  "6130760006715": {
   "name": "Bnina chocolat",
