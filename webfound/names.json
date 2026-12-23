@@ -415,6 +415,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:17:03Z"
  },
+ "4018077822414": {
+  "name": "CRUNCHIPS wow PAPRIKA",
+  "brand": "Lorenz",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-23T05:26:08Z"
+ },
  "4047247722476": {
   "name": "Caffè Gustoso",
   "brand": "Barissimo",
