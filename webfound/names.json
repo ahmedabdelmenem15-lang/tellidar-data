@@ -623,6 +623,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T09:24:31Z"
  },
+ "5449000302670": {
+  "name": "coca cola zero",
+  "brand": "soda",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-24T01:43:58Z"
+ },
+ "5603722521515": {
+  "name": "Líquido Pêssego",
+  "brand": "Mimosa",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-24T01:44:00Z"
+ },
  "5711953022883": {
   "name": "جبنة فيتا بوك",
   "brand": "جبنا فيتا",
