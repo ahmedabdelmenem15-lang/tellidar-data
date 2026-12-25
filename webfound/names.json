@@ -487,6 +487,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T02:17:34Z"
  },
+ "3073781073621": {
+  "name": "Fromage",
+  "brand": "La Vache qui rit",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T07:45:22Z"
+ },
  "3073781102093": {
   "name": "La vache qui rit",
   "brand": "La Vache qui rit",
@@ -494,6 +502,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:32:01Z"
+ },
+ "3083681040579": {
+  "name": "Haricots blancs cuisines facon cassoulet",
+  "brand": "Bonduelle",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T07:45:25Z"
  },
  "3178530417241": {
   "name": "سانت ميشيل بسكوت بالشكولاته الدارك",
