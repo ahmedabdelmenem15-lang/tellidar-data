@@ -151,6 +151,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-23T03:22:12Z"
  },
+ "0050000604647": {
+  "name": "Fruit and yogurt smoothies",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T10:22:58Z"
+ },
  "0061483005326": {
   "name": "Lane ground beef",
   "brand": "Sufra (Halal)",
@@ -838,6 +846,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T09:24:31Z"
+ },
+ "5449000046390": {
+  "name": "",
+  "brand": "Schweppes",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T10:23:00Z"
  },
  "5449000302670": {
   "name": "coca cola zero",
