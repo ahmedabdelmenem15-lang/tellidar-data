@@ -1,0 +1,41 @@
+{
+ "barcode": "0767226447056",
+ "searched_at": "2026-12-25T20:25:00Z",
+ "fetched_at": "2026-12-25T20:11:50Z",
+ "pages": [
+  {
+   "url": "https://www.harvestmarket.com/shop/sukhis_chicken_cashew_curry_16_oz/p/1564405684703679041",
+   "title": "Sukhis Chicken Cashew Curry 16 oz | Shop | Harvest Market",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Sukhis Chicken Cashew Curry 16 oz",
+    "brand": "Sukhis",
+    "ids": [
+     "00767226337067",
+     "76722633706"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.instacart.com/products/18239223-sukhi-s-chicken-cashew-curry-16-oz",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Chicken Cashew Curry",
+   "brands": "Sukhi's",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

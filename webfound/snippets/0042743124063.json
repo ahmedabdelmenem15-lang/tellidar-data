@@ -1,0 +1,29 @@
+{
+ "barcode": "0042743124063",
+ "searched_at": "2026-12-25T20:25:00Z",
+ "fetched_at": "2026-12-25T20:11:07Z",
+ "pages": [
+  {
+   "url": "https://www.frysfood.com/p/el-mexicano-queso-requeson-ricotta-style-cheese/0004274312406",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.food4less.com/p/el-mexicano-queso-requeson-ricotta-style-cheese/0004274312406",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Requeson",
+   "brands": "",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

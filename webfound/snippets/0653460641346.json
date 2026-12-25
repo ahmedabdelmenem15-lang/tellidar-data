@@ -1,0 +1,32 @@
+{
+ "barcode": "0653460641346",
+ "searched_at": "2026-12-25T20:25:00Z",
+ "fetched_at": "2026-12-25T20:11:43Z",
+ "pages": [
+  {
+   "url": "https://saadmeats.com/sharifa-halal-deli-sliced-turkey-breast",
+   "title": "Sharifa Halal® Deli Sliced Turkey Breast - Saad Wholesale Meats",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "Turkey Breast, Turkey Broth, Contains 2% or Less of Dextrose, Salt, Sugar, Modified Food Starch, Sodium Lactate, Carrageenan, Sodium Phosphate, Potassium Chloride, Hydrolyzed Soy Protein."
+   ],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Oven Roasted Turkey Breast",
+   "brands": "Sharifa",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

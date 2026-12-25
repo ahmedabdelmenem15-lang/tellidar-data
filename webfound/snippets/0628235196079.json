@@ -1,0 +1,25 @@
+{
+ "barcode": "0628235196079",
+ "searched_at": "2026-12-25T20:25:00Z",
+ "fetched_at": "2026-12-25T20:11:37Z",
+ "pages": [
+  {
+   "url": "https://caffeinecam.com/products/gummy-rush-cola-bottles-gummies-70g-2-5-oz-bag",
+   "status": 404
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Gummy Rush Cola Bottles Gummy’s",
+   "brands": "Cheery Chews",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "barcode": "0070074688114",
+ "searched_at": "2026-12-25T20:25:00Z",
+ "fetched_at": "2026-12-25T20:11:20Z",
+ "pages": [
+  {
+   "url": "https://www.abbottnutrition.com/our-products/pedialyte-fast-hydration",
+   "title": "Pedialyte® Fast Hydration",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "Grape Powder, Apple Powder, Strawberry Powder, Fruit Punch Powder, Dextrose, Citric Acid, Malic Acid, Potassium Citrate, Salt, Sodium Citrate. Less than 2% of: Natural & Artificial Flavors, Calcium Silicate, Sucralose, Acesulfame Potassium, Red 40, and Blue 1.",
+    "Grape Powder Dextrose, Citric Acid, Malic Acid, Potassium Citrate, Salt, Sodium Citrate. Less than 2% of: Natural & Artificial Flavors, Calcium Silicate, Sucralose, Acesulfame Potassium, Red 40, and Blue 1."
+   ],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.pedialyte.com/products/fast-hydration-liters",
+   "title": "Pedialyte® Fast Hydration Liters Iced Berry Flavor",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [],
+   "nutrition_lines": [
+    "2x electrolytes and ¼ the sugar vs leading sports drink*"
+   ]
+  },
+  {
+   "url": "https://www.abbottnutrition.com/our-products/pedialyte-fast-hydration-liters",
+   "title": "Pedialyte® Fast Hydration Liters",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "Grape Liquid, Cherry Frost Liquid, Iced Berry Liquid, Orange Liquid, Water, Dextrose. Less than 0.5% of: Citric Acid, Potassium Citrate, Salt, Magnesium Chloride, Sodium Citrate, Artificial Flavor, Sucralose, Acesulfame Potassium, Red 40, and Blue 1.",
+    "Grape Liquid Water, Dextrose. Less than 0.5% of: Citric Acid, Potassium Citrate, Salt, Magnesium Chloride, Sodium Citrate, Artificial Flavor, Sucralose, Acesulfame Potassium, Red 40, and Blue 1."
+   ],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Pedialyte Fast Hydration",
+   "brands": "Pedialyte",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

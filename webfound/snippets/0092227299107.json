@@ -1,0 +1,51 @@
+{
+ "barcode": "0092227299107",
+ "searched_at": "2026-12-25T20:25:00Z",
+ "fetched_at": "2026-12-25T20:11:28Z",
+ "pages": [
+  {
+   "url": "https://www.costcobusinessdelivery.com/leons-sausage-halal-beef-hot-dogs-5-lbs.product.4201074113.html",
+   "title": "Leon's Sausage Beef Hot Dogs, 5 lbs, 40 Links | Costco",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Leon's Sausage Beef Hot Dogs, 5 lbs, 40 Links",
+    "brand": "Leon's Sausage",
+    "ids": [
+     "2065111"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  },
+  {
+   "url": "https://www.costcobusinessdelivery.com/p/-/leons-sausage-halal-beef-hot-dogs-5-lbs/4201074113",
+   "title": "Leon's Sausage Beef Hot Dogs, 5 lbs, 40 Links | Costco",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Leon's Sausage Beef Hot Dogs, 5 lbs, 40 Links",
+    "brand": "Leon's Sausage",
+    "ids": [
+     "2065111"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Halal Beef Hotdogs",
+   "brands": "Leon’s Sausage",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
