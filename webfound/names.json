@@ -807,6 +807,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T15:24:55Z"
  },
+ "5410188037272": {
+  "name": "Pepsi Max Zero Caffeine",
+  "brand": "Pepsi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T06:27:04Z"
+ },
  "5420033322545": {
   "name": "Filet poulet",
   "brand": "Leclerc",
