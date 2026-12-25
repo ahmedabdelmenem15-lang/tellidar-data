@@ -71,6 +71,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-21T00:14:10Z"
  },
+ "0018000142446": {
+  "name": "Cutout Shape Sugar Cookie Dough",
+  "brand": "Pillsbury",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:31:06Z"
+ },
  "0020685084423": {
   "name": "Croustilles cuites en marmite - Sel de mer",
   "brand": "Cape Cod",
@@ -119,6 +127,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:22Z"
  },
+ "0042743124063": {
+  "name": "Requeson",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:08Z"
+ },
  "0043454000042": {
   "name": "Veggie Meatballs",
   "brand": "LightLife",
@@ -143,6 +159,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T12:16:58Z"
  },
+ "0070074688114": {
+  "name": "Pedialyte Fast Hydration",
+  "brand": "Pedialyte",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:11Z"
+ },
  "0070221014063": {
   "name": "Toblerone Truffles",
   "brand": "Toblerone",
@@ -150,6 +174,46 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:24Z"
+ },
+ "0074323511024": {
+  "name": "Conchas Fine Pastry",
+  "brand": "Bimbo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:31:14Z"
+ },
+ "0077901109606": {
+  "name": "Labneh",
+  "brand": "İçim",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:31:17Z"
+ },
+ "0087919000864": {
+  "name": "Oven roasted turkey breast",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:20Z"
+ },
+ "0089686386219": {
+  "name": "Racik bumbu tumis",
+  "brand": "indofood",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:23Z"
+ },
+ "0092227299107": {
+  "name": "Halal Beef Hotdogs",
+  "brand": "Leon’s Sausage",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:25Z"
  },
  "0200243013427": {
   "name": "Turkey Breast Tenderloins",
@@ -207,6 +271,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:09:58Z"
  },
+ "0628235196079": {
+  "name": "Gummy Rush Cola Bottles Gummy’s",
+  "brand": "Cheery Chews",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:28Z"
+ },
  "0642205535255": {
   "name": "Ground turkey",
   "brand": "Honeysuckle white",
@@ -215,6 +287,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-21T00:14:45Z"
  },
+ "0653460641346": {
+  "name": "Oven Roasted Turkey Breast",
+  "brand": "Sharifa",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:31Z"
+ },
+ "0680306266722": {
+  "name": "White Bread",
+  "brand": "Midwest Bakery Halal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:34Z"
+ },
  "0681131409285": {
   "name": "1,000 mg Vitamin C",
   "brand": "",
@@ -222,6 +310,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T20:15:38Z"
+ },
+ "0705632217665": {
+  "name": "Chicken strips",
+  "brand": "Gourmet",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:36Z"
  },
  "073390015817": {
   "name": "",
@@ -239,6 +335,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-23T03:22:15Z"
  },
+ "0767226447056": {
+  "name": "Chicken Cashew Curry",
+  "brand": "Sukhi's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:39Z"
+ },
  "076950209763": {
   "name": "",
   "brand": "",
@@ -246,6 +350,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:50Z"
+ },
+ "0810107891483": {
+  "name": "Ground Lamb",
+  "brand": "Capra",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:42Z"
  },
  "0810253011988": {
   "name": "assortiment biscuit",
@@ -255,6 +367,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:53Z"
  },
+ "0818972023022": {
+  "name": "Coconut water",
+  "brand": "Coco planet",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:44Z"
+ },
+ "0850027702261": {
+  "name": "Cherry Cola",
+  "brand": "Olipop",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:31:47Z"
+ },
  "0850047450432": {
   "name": "Oat Milk, Hazelnut Cream, And Rice Crisps Cups Chocolate Confection",
   "brand": "7th Heaven",
@@ -262,6 +390,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:56Z"
+ },
+ "0850051517299": {
+  "name": "Instant Bubble Tea Coffee",
+  "brand": "Pocas",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:50Z"
+ },
+ "0850059956144": {
+  "name": "Kashmiri Lamb",
+  "brand": "Just By Quickly",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:53Z"
  },
  "0853146007316": {
   "name": "Beet Juice",
@@ -271,6 +415,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:58Z"
  },
+ "0856515005487": {
+  "name": "Seekh kabab",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:55Z"
+ },
  "0859581006532": {
   "name": "dove nourishing body care",
   "brand": "Dove",
@@ -278,6 +430,14 @@
   "in_obf": true,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:01Z"
+ },
+ "0882391150027": {
+  "name": "Boneless Ribeye Steak",
+  "brand": "Crescent",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:31:58Z"
  },
  "1355956837910": {
   "name": "",
@@ -327,6 +487,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T02:17:34Z"
  },
+ "3073781102093": {
+  "name": "La vache qui rit",
+  "brand": "La Vache qui rit",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:32:01Z"
+ },
  "3178530417241": {
   "name": "سانت ميشيل بسكوت بالشكولاته الدارك",
   "brand": "St Michel",
@@ -350,6 +518,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:47Z"
+ },
+ "3292590819989": {
+  "name": "Souffles aux ecrevisses",
+  "brand": "Thiriet",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:32:03Z"
  },
  "3330261045203": {
   "name": "Saveur vanille",
@@ -438,6 +614,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:17:03Z"
+ },
+ "4008088254687": {
+  "name": "Maryland Walnusskerne",
+  "brand": "Maryland",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:32:06Z"
+ },
+ "4014500040219": {
+  "name": "Schmand",
+  "brand": "Zott",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:32:09Z"
  },
  "4018077822414": {
   "name": "CRUNCHIPS wow PAPRIKA",
@@ -1247,6 +1439,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T18:10:29Z"
  },
+ "8690526047805": {
+  "name": "Milk Burger",
+  "brand": "Eti",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-25T04:32:12Z"
+ },
  "8710447223352": {
   "name": "",
   "brand": "",
@@ -1342,6 +1542,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-19T12:03:48Z"
+ },
+ "8935311140799": {
+  "name": "Rice noodles",
+  "brand": "Vifon",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-25T04:32:19Z"
  },
  "8991001501752": {
   "name": "ช็อกโกแลตแอสซอทเม้นต์",
