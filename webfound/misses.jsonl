@@ -239,3 +239,33 @@
 {"barcode": "0653460641346", "checked_at": "2026-12-26T02:10:32Z", "reason": "no page clearly for this exact product (retailer page is a different-named Sharifa turkey product, no barcode)"}
 {"barcode": "0767226447056", "checked_at": "2026-12-26T02:10:32Z", "reason": "no page with this product and an ingredient list (retailer page has a different UPC)"}
 {"barcode": "3083681040579", "checked_at": "2026-12-26T02:10:32Z", "reason": "no search result"}
+{"barcode": "0882391150027", "checked_at": "2026-12-26T08:10:45Z", "reason": "no page with this product and an ingredient list (candidate pages robots_disallowed)"}
+{"barcode": "3073781073621", "checked_at": "2026-12-26T08:10:45Z", "reason": "no page with this product and an ingredient list (pages are other La Vache qui rit portion sizes/varieties, no barcode match)"}
+{"barcode": "8935311140799", "checked_at": "2026-12-26T08:10:45Z", "reason": "no page with this product and an ingredient list (no barcode match; sizes differ, 400g vs 17.6 oz)"}
+{"barcode": "0012000022760", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0033844000363", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0048000006172", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0070074689968", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0089686043433", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0796252300295", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0804879136965", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0860009568334", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "3155251210283", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "4056489046981", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "6281168001359", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "6287018580425", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "8410128711016", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "9556156046726", "checked_at": "2026-12-26T08:10:45Z", "reason": "already in OFF/OBF"}
+{"barcode": "0032394100325", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0033844005245", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0033844007423", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0042743123905", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0052851113149", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0070074690933", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0073183000020", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0074265005094", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0075013222428", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0076223000264", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0076383811359", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0192699002042", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
+{"barcode": "0601202456291", "checked_at": "2026-12-26T08:10:45Z", "reason": "no search result"}
