@@ -1,0 +1,61 @@
+{
+ "barcode": "3073781073621",
+ "searched_at": "2026-12-26T02:10:32Z",
+ "fetched_at": "2026-12-26T02:11:02Z",
+ "pages": [
+  {
+   "url": "https://www.labellevie.com/produit/74589/fromage-fondu-en-portions-vache-qui-rit-x-32-512-g",
+   "title": "Fromage fondu en portions, Vache qui Rit (x 32, 512 g) | La Belle Vie : Courses en Ligne - Livraison à Domicile",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "LAIT écrémé réhydraté (origine : France), FROMAGES, BEURRE, concentré des minéraux du LAIT, sel de fonte : polyphosphates, protéines de LAIT, concentré LACTIQUE LAITIER."
+   ],
+   "nutrition_lines": [
+    "945 kJ | 228 kcal"
+   ]
+  },
+  {
+   "url": "https://labellevie.com/produit/90571/fromage-fondu-en-portions-vache-qui-rit-x-8-128-g",
+   "title": "Fromage fondu en portions, Vache qui Rit (x 8, 128 g) | La Belle Vie : Courses en Ligne - Livraison à Domicile",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "LAIT frais écrémé pasteurisé réhydraté 49% (origine : France), FROMAGES, BEURRE, concentré des minéraux du LAIT."
+   ],
+   "nutrition_lines": [
+    "903 kJ | 218 kcal"
+   ]
+  },
+  {
+   "url": "https://www.auchan.fr/la-vache-qui-rit-fromage-fondu-en-portions/pr-C1865039",
+   "title": "LA VACHE QUI RIT Fromage fondu en portions 8 portions 120g pas cher - Auchan.fr",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "Saveur Emmental: LAIT écrémé réhydraté, FROMAGES, BEURRE, protéines de LAIT, sels de fonte (polyphosphates), arôme naturel, sel. Saveur Bleu: LAIT écrémé réhydraté, FROMAGES (dont 15 % BLEU), protéines de LAIT, sels de fonte (polyphosphates), calcium, correcteur d'acidité (acide citrique), arômes naturels (LAIT), BEURRE. Saveur Camembert et Chèvre : LAIT écrémé réhydraté, FROMAGES, protéines de LAIT, sels de fonte (polyphosphates), arômes naturels (LAIT ET LAIT DE CHÈVRE), BEURRE, concentré lactique LAITIER."
+   ],
+   "nutrition_lines": [
+    "649 kJ",
+    "156 kcal"
+   ]
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Fromage",
+   "brands": "La Vache qui rit",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

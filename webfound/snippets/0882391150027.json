@@ -1,0 +1,29 @@
+{
+ "barcode": "0882391150027",
+ "searched_at": "2026-12-26T02:10:32Z",
+ "fetched_at": "2026-12-26T02:10:50Z",
+ "pages": [
+  {
+   "url": "https://heb.com/product-detail/crescent-foods-grass-fed-halal-beef-ribeye-steak-boneless/6158040",
+   "status": "robots_disallowed"
+  },
+  {
+   "url": "https://www.ralphs.com/p/crescent-foods-boneless-ribeye-steak/0088239115002",
+   "status": "robots_disallowed"
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Boneless Ribeye Steak",
+   "brands": "Crescent",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

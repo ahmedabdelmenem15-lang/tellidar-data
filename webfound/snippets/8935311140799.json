@@ -1,0 +1,67 @@
+{
+ "barcode": "8935311140799",
+ "searched_at": "2026-12-26T02:10:32Z",
+ "fetched_at": "2026-12-26T02:11:10Z",
+ "pages": [
+  {
+   "url": "https://wholesale.longdan.co.uk/products/vifon-rice-noodle-gluten-free-400g-case-28",
+   "title": "Vifon Rice Noodle Gluten Free 400g (Case 28)\n       – Longdan Wholesale",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "Vifon Rice Noodle Gluten Free 400g (Case 28)",
+    "brand": "Vifon",
+    "ids": [
+     "1303172"
+    ]
+   },
+   "ingredients_snippets": [
+    "Rice (82%), Rice Starch, Modified Starch (E1404), Salt, Stabiliser: Carrageenan (E407)"
+   ],
+   "nutrition_lines": [
+    "Energy: 316.0 kcal",
+    "Protein: 5.8g",
+    "Fat: 0.4g; of which saturated: 0.0g",
+    "Carbohydrate: 72.4g; of which sugar: 0.8g",
+    "Fiber: 0.6g",
+    "Salt: 1.95g",
+    "Energy: 316.0 kcal",
+    "Protein: 5.8g",
+    "Fat: 0.4g; of which saturated: 0.0g",
+    "Carbohydrate: 72.4g; of which sugar: 0.8g",
+    "Fiber: 0.6g",
+    "Salt: 1.95g"
+   ]
+  },
+  {
+   "url": "https://www.sayweee.com/ko/product/VIFON-Bong-Lua-Vang-Dried-Rice-Noodles-17-6-oz/2983611",
+   "title": "VIFON Bong Lua Vang Dried Rice Noodles 17.6 oz 1 pack - Weee!",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "VIFON Bong Lua Vang Dried Rice Noodles 17.6 oz 1 pack",
+    "brand": "",
+    "ids": [
+     "2983611",
+     "2983611"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Rice noodles",
+   "brands": "Vifon",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
