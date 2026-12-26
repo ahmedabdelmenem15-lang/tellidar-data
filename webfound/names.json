@@ -31,6 +31,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-22T08:10:54Z"
  },
+ "0012000022760": {
+  "name": "7up zero sugar",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T05:18:15Z"
+ },
  "0013562300846": {
   "name": "Shells & Real Aged Cheddar",
   "brand": "Annie's",
@@ -79,6 +87,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:31:06Z"
  },
+ "0019175050031": {
+  "name": "Chicken and Beef Luncheon Loaf",
+  "brand": "Siniora",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:18Z"
+ },
  "0020685084423": {
   "name": "Croustilles cuites en marmite - Sel de mer",
   "brand": "Cape Cod",
@@ -102,6 +118,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T10:25:24Z"
+ },
+ "0033844000363": {
+  "name": "Almonds Sliced",
+  "brand": "Badia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T05:18:21Z"
  },
  "0034742072445": {
   "name": "Organic Daybreak Blend",
@@ -182,6 +206,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:11Z"
+ },
+ "0070074689968": {
+  "name": "Pedialyte Iced Berry With Immune Support",
+  "brand": "Pedialyte",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T05:18:24Z"
  },
  "0070074693484": {
   "name": "PediaSure Protein Nutrition Shake vanilla 6 pk",
@@ -335,6 +367,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:22:25Z"
  },
+ "0647086000267": {
+  "name": "Thomas Farms 80/20 Ground Beef",
+  "brand": "Thomas Farms",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:27Z"
+ },
  "0653460641346": {
   "name": "Oven Roasted Turkey Breast",
   "brand": "Sharifa",
@@ -359,6 +399,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T20:15:38Z"
  },
+ "0691027474129": {
+  "name": "Ground Lamb",
+  "brand": "Catelli",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:30Z"
+ },
  "0705632217665": {
   "name": "Chicken strips",
   "brand": "Gourmet",
@@ -366,6 +414,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:36Z"
+ },
+ "0706212004644": {
+  "name": "Halal beef bacon",
+  "brand": "Quality Ethnic Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:33Z"
  },
  "073390015817": {
   "name": "",
@@ -382,6 +438,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-23T03:22:15Z"
+ },
+ "0746241104717": {
+  "name": "Anatolian Chechil Cheese",
+  "brand": "MODA",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:35Z"
  },
  "0767226447056": {
   "name": "Chicken Cashew Curry",
@@ -406,6 +470,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:28Z"
+ },
+ "0804879136965": {
+  "name": "Fermented Chile Paste",
+  "brand": "Yangnyeom",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T05:18:38Z"
+ },
+ "0810057291258": {
+  "name": "BEYOND STEAK PLANT-BASED SEARED TIPS Korean BBQ-Style",
+  "brand": "BEYOND",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:41Z"
  },
  "0810095373596": {
   "name": "Goat Cubes",
@@ -455,6 +535,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:31:47Z"
  },
+ "0850046130410": {
+  "name": "PRE sirloin Steak 6oz",
+  "brand": "PRE",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:44Z"
+ },
  "0850047450432": {
   "name": "Oat Milk, Hazelnut Cream, And Rice Crisps Cups Chocolate Confection",
   "brand": "7th Heaven",
@@ -470,6 +558,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:50Z"
+ },
+ "0850051517923": {
+  "name": "Strawberry Flavor Horchata",
+  "brand": "Pocasville",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:47Z"
  },
  "0850059956144": {
   "name": "Kashmiri Lamb",
@@ -518,6 +614,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:58Z"
+ },
+ "0892681000895": {
+  "name": "Crispy Chicken Tika Samosa",
+  "brand": "Kaiser",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:18:50Z"
  },
  "1355956837910": {
   "name": "",
@@ -590,6 +694,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T07:45:25Z"
+ },
+ "3155251210283": {
+  "name": "Gourmet Butter - Sea Salt Crystals",
+  "brand": "Président",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T05:18:53Z"
  },
  "3178530417241": {
   "name": "سانت ميشيل بسكوت بالشكولاته الدارك",
@@ -1383,6 +1495,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T01:45:45Z"
  },
+ "6281168001359": {
+  "name": "Lipton Ice Tea Red Fruits -",
+  "brand": "Lipton",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T05:18:56Z"
+ },
  "6287004290857": {
   "name": "أنكور جبنة كريم",
   "brand": "أنكور",
@@ -1398,6 +1518,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T16:13:48Z"
+ },
+ "6287018580425": {
+  "name": "Cashew",
+  "brand": "baja",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T05:18:59Z"
  },
  "6291106840803": {
   "name": "Antioxidant Juice",
@@ -1526,6 +1654,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T12:17:09Z"
+ },
+ "7896423423822": {
+  "name": "Snickers",
+  "brand": "Snickers",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T05:19:01Z"
  },
  "8033897711348": {
   "name": "Waffeln aus Hirse",
