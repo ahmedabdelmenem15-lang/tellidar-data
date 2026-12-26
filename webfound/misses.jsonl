@@ -232,3 +232,10 @@
 {"barcode": "0850051517299", "checked_at": "2026-12-25T20:25:00Z", "reason": "no search result"}
 {"barcode": "0850059956144", "checked_at": "2026-12-25T20:25:00Z", "reason": "no search result"}
 {"barcode": "0856515005487", "checked_at": "2026-12-25T20:25:00Z", "reason": "no search result"}
+{"barcode": "0042743124063", "checked_at": "2026-12-26T02:10:32Z", "reason": "no page with this product and an ingredient list (retailer pages robots-disallowed)"}
+{"barcode": "0070074688114", "checked_at": "2026-12-26T02:10:32Z", "reason": "flavor/format not identifiable; brand page lists ingredients for several flavors combined"}
+{"barcode": "0092227299107", "checked_at": "2026-12-26T02:10:32Z", "reason": "no page with this product and an ingredient list"}
+{"barcode": "0628235196079", "checked_at": "2026-12-26T02:10:32Z", "reason": "no page with this product and an ingredient list (page 404)"}
+{"barcode": "0653460641346", "checked_at": "2026-12-26T02:10:32Z", "reason": "no page clearly for this exact product (retailer page is a different-named Sharifa turkey product, no barcode)"}
+{"barcode": "0767226447056", "checked_at": "2026-12-26T02:10:32Z", "reason": "no page with this product and an ingredient list (retailer page has a different UPC)"}
+{"barcode": "3083681040579", "checked_at": "2026-12-26T02:10:32Z", "reason": "no search result"}
