@@ -143,6 +143,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T13:39:08Z"
  },
+ "0048000006172": {
+  "name": "Whole Mackerel Fillet in Brine",
+  "brand": "Chicken of the Sea, Van Camp's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T04:22:12Z"
+ },
  "0049000002447": {
   "name": "",
   "brand": "",
@@ -175,6 +183,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:11Z"
  },
+ "0070074693484": {
+  "name": "PediaSure Protein Nutrition Shake vanilla 6 pk",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:15Z"
+ },
  "0070221014063": {
   "name": "Toblerone Truffles",
   "brand": "Toblerone",
@@ -206,6 +222,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:20Z"
+ },
+ "0089686043433": {
+  "name": "Indomie Mi Goreng Rasa Ayam Geprek",
+  "brand": "indomie",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T04:22:19Z"
  },
  "0089686386219": {
   "name": "Racik bumbu tumis",
@@ -279,6 +303,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:09:58Z"
  },
+ "0624967008130": {
+  "name": "Chicken Gyro Slices",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:22Z"
+ },
  "0628235196079": {
   "name": "Gummy Rush Cola Bottles Gummy’s",
   "brand": "Cheery Chews",
@@ -294,6 +326,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-21T00:14:45Z"
+ },
+ "0643845799373": {
+  "name": "Beef halal pelmeni",
+  "brand": "Fastik",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:25Z"
  },
  "0653460641346": {
   "name": "Oven Roasted Turkey Breast",
@@ -359,6 +399,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:50Z"
  },
+ "0796252300295": {
+  "name": "Lassi Yogurt Drink, Mango",
+  "brand": "Gopi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T04:22:28Z"
+ },
+ "0810095373596": {
+  "name": "Goat Cubes",
+  "brand": "Swift",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:31Z"
+ },
  "0810107891483": {
   "name": "Ground Lamb",
   "brand": "Capra",
@@ -374,6 +430,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:53Z"
+ },
+ "0818745002162": {
+  "name": "Butter chicken With basmati Rice",
+  "brand": "Chef Bombay",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:34Z"
  },
  "0818972023022": {
   "name": "Coconut water",
@@ -438,6 +502,14 @@
   "in_obf": true,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:01Z"
+ },
+ "0860009568334": {
+  "name": "Boorek with vegan be'f",
+  "brand": "European Food Factory",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T04:22:37Z"
  },
  "0882391150027": {
   "name": "Boneless Ribeye Steak",
@@ -671,6 +743,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T22:15:38Z"
  },
+ "4056489046981": {
+  "name": "Mint Humbugs",
+  "brand": "Lidl",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T04:22:40Z"
+ },
  "4056489603528": {
   "name": "Yogurt Intero",
   "brand": "Villibona",
@@ -742,6 +822,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:04Z"
+ },
+ "42380634": {
+  "name": "Hawaï 33cl pet",
+  "brand": "Cocacola",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:43Z"
  },
  "4260505990602": {
   "name": "Mortadelle",
@@ -911,6 +999,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:43Z"
  },
+ "6111252422138": {
+  "name": "Sting Energy drink",
+  "brand": "Pepsi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:46Z"
+ },
  "6130093056807": {
   "name": "Azro",
   "brand": "IFRI",
@@ -966,6 +1062,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-17T04:20:48Z"
+ },
+ "6194001801354": {
+  "name": "#energy fruits",
+  "brand": "Stil",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:49Z"
  },
  "6210201379124": {
   "name": "جبنة بالكريمة هزار 100غم",
@@ -1295,6 +1399,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T16:13:48Z"
  },
+ "6291106840803": {
+  "name": "Antioxidant Juice",
+  "brand": "Fit Fresh",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:52Z"
+ },
  "6291108340349": {
   "name": "جبنة باينر",
   "brand": "",
@@ -1423,6 +1535,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T01:43:39Z"
  },
+ "8410128711016": {
+  "name": "Yema Líquida Pasteurizada",
+  "brand": "Pascual",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T04:22:55Z"
+ },
  "8410128777425": {
   "name": "Batido de chocolate sin lactosa",
   "brand": "Pascual",
@@ -1431,6 +1551,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T01:43:42Z"
  },
+ "8410261775142": {
+  "name": "Frutas Mezcladas",
+  "brand": "Rostoy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:22:58Z"
+ },
  "8410376064483": {
   "name": "Finas Gullón Avena y Choco",
   "brand": "Gullón",
@@ -1438,6 +1566,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T16:13:51Z"
+ },
+ "8410707118670": {
+  "name": "Disfruta melocotón",
+  "brand": "JUVER ALIMENTACION S.L., Juver",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T04:23:01Z"
  },
  "8421691706262": {
   "name": "Yogurt desnatado melocotón",
@@ -1670,5 +1806,13 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:51:10Z"
+ },
+ "9556156046726": {
+  "name": "Chili sauce",
+  "brand": "Yeo's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T04:23:05Z"
  }
 }
