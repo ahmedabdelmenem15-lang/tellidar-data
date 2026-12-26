@@ -1791,6 +1791,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:31:47Z"
  },
+ "0850029953074": {
+  "name": "Plant based General Tso with rice",
+  "brand": "Saffron Road",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:26Z"
+ },
  "0850029953258": {
   "name": "CHICKEN BIRRIA",
   "brand": "SAFFRON ROAD",
@@ -1806,6 +1814,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:29Z"
+ },
+ "0850040427592": {
+  "name": "orange mango energy drink",
+  "brand": "Prime",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:29Z"
  },
  "0850046130410": {
   "name": "PRE sirloin Steak 6oz",
@@ -1943,6 +1959,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:55Z"
  },
+ "0856515005562": {
+  "name": "K&N Fiery Pops",
+  "brand": "K&N",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:31Z"
+ },
  "0857710006026": {
   "name": "Spinach And Cheese Burek Rolls",
   "brand": "Djerdan",
@@ -1991,6 +2015,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:01Z"
  },
+ "0859724007075": {
+  "name": "Chicken Shawarma",
+  "brand": "Mosul Kubba",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:34Z"
+ },
  "0860004246145": {
   "name": "Deli slices",
   "brand": "Kitchen Whichery",
@@ -1998,6 +2030,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:08:11Z"
+ },
+ "0860004246176": {
+  "name": "Chik’n Cutlet",
+  "brand": "Kitchen Whichery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:37Z"
  },
  "0860009568334": {
   "name": "Boorek with vegan be'f",
@@ -2351,6 +2391,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:40Z"
  },
+ "4056489175315": {
+  "name": "Free Range Eggs",
+  "brand": "Lidl, Lidl Woodcote, Woodcote",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T21:07:40Z"
+ },
  "4056489603528": {
   "name": "Yogurt Intero",
   "brand": "Villibona",
@@ -2519,6 +2567,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T12:17:03Z"
  },
+ "5012035972646": {
+  "name": "EXTRA +10% FREE Share Size HARIB Dalla Bites Kids",
+  "brand": "Haribo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T21:07:43Z"
+ },
  "5056357908136": {
   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
   "brand": "Galaxy",
@@ -2543,6 +2599,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-19T00:03:29Z"
  },
+ "5201024008880": {
+  "name": "Salt & Vinegar Flavour",
+  "brand": "Lay's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T21:07:45Z"
+ },
  "5206546002286": {
   "name": "Cottage",
   "brand": "Royal",
@@ -2558,6 +2622,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:03:58Z"
+ },
+ "52940019": {
+  "name": "Kean juice orange",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:48Z"
  },
  "5410188037272": {
   "name": "Pepsi Max Zero Caffeine",
@@ -2606,6 +2678,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-24T01:43:58Z"
+ },
+ "5601165005142": {
+  "name": "Lipton Ice Tea -lemon",
+  "brand": "Lipton",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:51Z"
  },
  "5601227022780": {
   "name": "Amanhecer Iced Tea",
@@ -2671,6 +2751,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:46Z"
  },
+ "6111017045589": {
+  "name": "Pepite chocolat",
+  "brand": "Aiguebelle",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T21:07:54Z"
+ },
  "6111242106703": {
   "name": "Jutos",
   "brand": "Jaouda",
@@ -2686,6 +2774,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:43Z"
+ },
+ "6111252420394": {
+  "name": "Mirinda orange slim 25cl",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:57Z"
  },
  "6111252420561": {
   "name": "Mirinda citron",
@@ -2742,6 +2838,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:52Z"
+ },
+ "6130743018131": {
+  "name": "Boisson gazeuse Miranda Grenadine",
+  "brand": "Mirinda",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:07:59Z"
  },
  "6130760006715": {
   "name": "Bnina chocolat",
@@ -3111,6 +3215,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-22T03:25:07Z"
  },
+ "6281007044103": {
+  "name": "Chocolate cup cake",
+  "brand": "Almarai, المراعي",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T21:08:02Z"
+ },
  "6281007053679": {
   "name": "المراعي عصير ليمون",
   "brand": "Almarai, المراعي",
@@ -3118,6 +3230,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:08:31Z"
+ },
+ "6281007072809": {
+  "name": "المراعي عصير توت",
+  "brand": "Almarai",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:08:05Z"
  },
  "6281018130154": {
   "name": "زبادي ندى",
@@ -3383,6 +3503,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:20:31Z"
  },
+ "8003340806600": {
+  "name": "Choco Wafer Milk Chocolate & Hazelnut",
+  "brand": "Lindt",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T21:08:08Z"
+ },
  "8033897711348": {
   "name": "Waffeln aus Hirse",
   "brand": "Langalletta",
@@ -3438,6 +3566,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:23:01Z"
+ },
+ "8410707175574": {
+  "name": "Disfruta sin azúcar",
+  "brand": "Juver",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:08:10Z"
  },
  "8421691706262": {
   "name": "Yogurt desnatado melocotón",
@@ -3558,6 +3694,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-18T03:20:30Z"
+ },
+ "8801073142725": {
+  "name": "Corn Buldak Ramen",
+  "brand": "Samyang",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T21:08:19Z"
  },
  "8850291108792": {
   "name": "Unsweetened crunchy peanut butter",
