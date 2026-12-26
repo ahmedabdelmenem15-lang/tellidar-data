@@ -927,6 +927,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:13:06Z"
  },
+ "0881428002599": {
+  "name": "Sucuk Pizza",
+  "brand": "Nema Halal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:02Z"
+ },
  "0882391150027": {
   "name": "Boneless Ribeye Steak",
   "brand": "Crescent",
@@ -942,6 +950,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T05:18:50Z"
+ },
+ "0893101001010": {
+  "name": "chicken seekh kebabs",
+  "brand": "Shahnawaz",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:05Z"
  },
  "1355956837910": {
   "name": "",
@@ -1375,6 +1391,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T10:23:00Z"
  },
+ "5449000289209": {
+  "name": "Schweppes GOLD",
+  "brand": "Schweppes",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:09Z"
+ },
  "5449000302670": {
   "name": "coca cola zero",
   "brand": "soda",
@@ -1415,6 +1439,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:51Z"
  },
+ "5999885747023": {
+  "name": "Hell energy drink multivitamin",
+  "brand": "Hell",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:12Z"
+ },
  "6005000415087": {
   "name": "Frozen Hake Medallions",
   "brand": "Woolworths",
@@ -1430,6 +1462,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:43Z"
+ },
+ "6111252422114": {
+  "name": "Sting",
+  "brand": "Pepsi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:15Z"
  },
  "6111252422138": {
   "name": "Sting Energy drink",
@@ -1486,6 +1526,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:53Z"
+ },
+ "6191525200106": {
+  "name": "Orangine light",
+  "brand": "Orangina",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:19Z"
  },
  "6194001710205": {
   "name": "Biscottes",
@@ -1606,6 +1654,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-17T02:10:55Z"
+ },
+ "6221134014495": {
+  "name": "Bounty",
+  "brand": "Bounty",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:22Z"
  },
  "6221333002811": {
   "name": "شيبسي شطه وليمون 20ج",
@@ -1943,6 +1999,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:25Z"
  },
+ "7350021420268": {
+  "name": "White tiger",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:25Z"
+ },
+ "7613287115782": {
+  "name": "Smarties",
+  "brand": "Nestlé",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T08:20:28Z"
+ },
  "7792710000038": {
   "name": "Yerba Mate Amanda",
   "brand": "Adams",
@@ -1983,6 +2055,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T05:19:01Z"
  },
+ "8003180019116": {
+  "name": "Margarina vegetale",
+  "brand": "Sogno Veg",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T08:20:31Z"
+ },
  "8033897711348": {
   "name": "Waffeln aus Hirse",
   "brand": "Langalletta",
@@ -2006,6 +2086,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T01:43:42Z"
+ },
+ "8410199026071": {
+  "name": "Doritos Bits Pizza Pepperoni",
+  "brand": "PepsiCo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T08:20:34Z"
  },
  "8410261775142": {
   "name": "Frutas Mezcladas",
@@ -2038,6 +2126,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T20:19:13Z"
+ },
+ "8423453905630": {
+  "name": "DOUBLE SEVEN - ENERGY DRINK",
+  "brand": "DOUBLE SEVEN",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-26T08:20:37Z"
  },
  "8681323001794": {
   "name": "",
@@ -2078,6 +2174,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:32:12Z"
+ },
+ "8710400666295": {
+  "name": "Ah Puur En Eerlijk Eieren Biologisch",
+  "brand": "Albert Heijn",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-26T08:20:40Z"
  },
  "8710447223352": {
   "name": "",
