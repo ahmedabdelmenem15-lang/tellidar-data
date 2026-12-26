@@ -1,0 +1,42 @@
+{
+ "barcode": "0070074693484",
+ "searched_at": "2026-12-26T08:10:45Z",
+ "fetched_at": "2026-12-26T08:13:15Z",
+ "pages": [
+  {
+   "url": "https://www.abbottnutrition.com/our-products/pediasure-protein",
+   "title": "PediaSure® Protein",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": null,
+   "ingredients_snippets": [
+    "allergen and nutrient profile information., Product Information, Features, 14 g of complete protein with all 9 essential amino acids., Protein to support muscle health., No artificial colors or dyes., 7 Key nutrients for immune support.<sup>†</sup>, Good source of Calcium and Vitamin D for strong bones.",
+    "Chocolate Liquid WATER, MILK PROTEIN CONCENTRATE, CALCIUM CASEINATE, CANE SUGAR; LESS THAN 1% OF: VITAMINS AND MINERALS‡, COCOA POWDER (PROCESSED WITH ALKALI), HIGH OLEIC SAFFLOWER OIL, NATURAL AND ARTIFICIAL FLAVOR, CELLULOSE GEL, CELLULOSE GUM, GELLAN GUM, SALT, STEVIA LEAF EXTRACT, TAURINE, AND MONK FRUIT EXTRACT."
+   ],
+   "nutrition_lines": [
+    "provides 14 g of protein of the 50 g daily value for ages 4+.",
+    "14 g of complete protein with all 9 essential amino acids.",
+    "Pediasure Protein Chocolate 8 fl oz(237 mL) /24 ct",
+    "PediaSure Protein Chocolate, 8-fl-oz Bottle, Pack of 6",
+    "provides 14 g of protein of the 50 g daily value for ages 4+.",
+    "14 g of complete protein with all 9 essential amino acids.",
+    "Pediasure Protein Chocolate 8 fl oz(237 mL) /24 ct",
+    "PediaSure Protein Chocolate, 8-fl-oz Bottle, Pack of 6"
+   ]
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "PediaSure Protein Nutrition Shake vanilla 6 pk",
+   "brands": "",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}

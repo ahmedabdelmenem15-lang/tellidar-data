@@ -1,0 +1,37 @@
+{
+ "barcode": "0019175050031",
+ "searched_at": "2026-12-26T08:10:45Z",
+ "fetched_at": "2026-12-26T08:13:08Z",
+ "pages": [
+  {
+   "url": "https://www.albasha.store/ar/collections/halal-meat-seafood-deli/products/chicken-beef-luncheon-loaf-340g",
+   "title": "ZIYAD Halal Chicken and Beef Luncheon Loaf, 12 oz | AlBasha",
+   "status": 200,
+   "mentions_barcode": false,
+   "jsonld_product": {
+    "name": "ZIYAD Halal Chicken and Beef Luncheon Loaf, 12 oz – For sandwiches and breakfast plates",
+    "brand": "Ziyad",
+    "ids": [
+     "074265004714",
+     "101265"
+    ]
+   },
+   "ingredients_snippets": [],
+   "nutrition_lines": []
+  }
+ ],
+ "open_db": {
+  "off": {
+   "found": true,
+   "name": "Chicken and Beef Luncheon Loaf",
+   "brands": "Siniora",
+   "has_ingredients": false
+  },
+  "obf": {
+   "found": false,
+   "name": "",
+   "brands": "",
+   "has_ingredients": false
+  }
+ }
+}
