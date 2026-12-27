@@ -375,6 +375,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T08:20:33Z"
  },
+ "0042238780309": {
+  "name": "Candy cane gummies",
+  "brand": "Haribo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T17:09:02Z"
+ },
  "0042238780729": {
   "name": "Haribo Goldbears",
   "brand": "Haribo Goldbears",
@@ -3567,6 +3575,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:03:52Z"
  },
+ "4335619102286": {
+  "name": "Bûche glacée aux fruits exotiques",
+  "brand": "Deluxe",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T17:09:05Z"
+ },
  "4337185684760": {
   "name": "Mandeln gemahlen",
   "brand": "K-Classic, Kaufland classic, Lidl",
@@ -4743,6 +4759,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:20:28Z"
  },
+ "7622201121037": {
+  "name": "White oreo",
+  "brand": "Cadbury",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T17:09:08Z"
+ },
  "7792710000038": {
   "name": "Yerba Mate Amanda",
   "brand": "Adams",
@@ -5198,6 +5222,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T11:25:03Z"
+ },
+ "9348207000869": {
+  "name": "Nexba Iced Tea",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T17:09:11Z"
  },
  "9348207004645": {
   "name": "Nexba Kombucha Ginger Lemon",
