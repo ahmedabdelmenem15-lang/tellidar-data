@@ -119,6 +119,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-21T00:14:13Z"
  },
+ "0022000280268": {
+  "name": "Pep o mint mints, pep o mint",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:20Z"
+ },
  "0022440022428": {
   "name": "",
   "brand": "",
@@ -295,6 +303,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:02:00Z"
  },
+ "0042238780729": {
+  "name": "Haribo Goldbears",
+  "brand": "Haribo Goldbears",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T04:27:23Z"
+ },
  "0042743013626": {
   "name": "Aged Part Skim Milk Cheese Grating Cheese",
   "brand": "El Mexicano Cotija",
@@ -414,6 +430,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:06:53Z"
+ },
+ "0054300233613": {
+  "name": "Spooktacular ghost shaped marshmallows",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:27Z"
  },
  "0055000598125": {
   "name": "Masala Chili Sauce",
@@ -742,6 +766,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:08Z"
+ },
+ "0085239988671": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T04:27:30Z"
  },
  "0087919000864": {
   "name": "Oven roasted turkey breast",
@@ -1630,6 +1662,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T01:38:19Z"
+ },
+ "0747444004132": {
+  "name": "Sanissimo Salmas Clásicas",
+  "brand": "Sanissimo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:33Z"
  },
  "0749460717317": {
   "name": "Chicken Gyro Bowl",
@@ -2599,6 +2639,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T21:07:31Z"
  },
+ "0857291004022": {
+  "name": "Kombrewcha, Organic Tea Beer Royal Ginger Kombucha",
+  "brand": "Kobu Beverages  Llc",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:36Z"
+ },
  "0857710006026": {
   "name": "Spinach And Cheese Burek Rolls",
   "brand": "Djerdan",
@@ -3255,6 +3303,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T19:28:53Z"
  },
+ "4316268542128": {
+  "name": "Weichweizen Griess",
+  "brand": "Kornmühle",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:39Z"
+ },
  "4316268680516": {
   "name": "",
   "brand": "",
@@ -3270,6 +3326,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:37Z"
+ },
+ "4337256292344": {
+  "name": "H-Vollmilch",
+  "brand": "ja!, 3, 5%",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:42Z"
+ },
+ "4388860273380": {
+  "name": "Kürbis Mus",
+  "brand": "REWE Beste Wahl, REWE",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:46Z"
  },
  "4605516026313": {
   "name": "АЛЕНКА ВАФЕЛЬНЫЙ ТОРТ",
@@ -3639,6 +3711,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:04:04Z"
  },
+ "6130946000032": {
+  "name": "كاشير لحم الجودة",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T04:27:49Z"
+ },
  "6132112300038": {
   "name": "بسكوت",
   "brand": "chakinb",
@@ -3967,6 +4047,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T01:36:01Z"
  },
+ "6240000038014": {
+  "name": "Milk",
+  "brand": "Candia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:52Z"
+ },
  "6267287302041": {
   "name": "كاله جبنه بالقشطه",
   "brand": "",
@@ -4023,6 +4111,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:18Z"
  },
+ "6281039704617": {
+  "name": "saudia ketchup",
+  "brand": "saudia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:55Z"
+ },
  "6281057013791": {
   "name": "",
   "brand": "",
@@ -4046,6 +4142,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T23:15:35Z"
+ },
+ "6281100358527": {
+  "name": "Biskrem cocoa",
+  "brand": "Ülker",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:27:58Z"
  },
  "6281101260126": {
   "name": "",
@@ -4223,6 +4327,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:20:25Z"
  },
+ "7610900248889": {
+  "name": "Caffè Latte Cappuccino",
+  "brand": "Emmi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:28:01Z"
+ },
  "7613031443000": {
   "name": "Nescafé",
   "brand": "Nestlé, Nescafé",
@@ -4374,6 +4486,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T21:08:10Z"
+ },
+ "8420756008631": {
+  "name": "Yogurt natural KÉFIR",
+  "brand": "Reina",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T04:28:04Z"
  },
  "8421691706262": {
   "name": "Yogurt desnatado melocotón",
