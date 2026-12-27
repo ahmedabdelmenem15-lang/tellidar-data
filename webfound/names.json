@@ -23,6 +23,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:13:56Z"
  },
+ "0009800007318": {
+  "name": "Freshmints",
+  "brand": "Tic Tac",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:07:36Z"
+ },
  "0009800830046": {
   "name": "",
   "brand": "",
@@ -415,6 +423,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:12Z"
  },
+ "0048001703056": {
+  "name": "Hollandaise sauce",
+  "brand": "Knorr, Unilever",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:07:40Z"
+ },
  "0048939192663": {
   "name": "Beef Salami",
   "brand": "Emir Halal Foods",
@@ -494,6 +510,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T20:04:56Z"
+ },
+ "0059642923451": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T11:07:44Z"
  },
  "0061483005326": {
   "name": "Lane ground beef",
@@ -2671,6 +2695,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T01:39:44Z"
  },
+ "0851600008237": {
+  "name": "Lollipops lovely",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T11:07:46Z"
+ },
  "0851683005369": {
   "name": "",
   "brand": "",
@@ -3119,6 +3151,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:32:03Z"
  },
+ "3292590879938": {
+  "name": "Risotto aux champignons et cèpes",
+  "brand": "Thiriet",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:07:49Z"
+ },
  "3330261045203": {
   "name": "Saveur vanille",
   "brand": "Danone",
@@ -3183,6 +3223,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-19T12:03:42Z"
  },
+ "4001518117170": {
+  "name": "duo Keks Kakao",
+  "brand": "Griesson",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:07:52Z"
+ },
  "4002971037203": {
   "name": "Almighurt",
   "brand": "Ehrmann",
@@ -3223,6 +3271,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:32:06Z"
  },
+ "4008258100042": {
+  "name": "Seeberger Haselnusskerne Mit Schale",
+  "brand": "Seeberger",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:07:55Z"
+ },
  "4008400115535": {
   "name": "Mon Cherie",
   "brand": "Ferrero",
@@ -3230,6 +3286,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T02:24:03Z"
+ },
+ "4008467097416": {
+  "name": "Frutti di mare",
+  "brand": "Costa",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:07:57Z"
  },
  "4014500040219": {
   "name": "Schmand",
@@ -3382,6 +3446,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T22:15:47Z"
+ },
+ "4068261047390": {
+  "name": "Black And White Cookies",
+  "brand": "Trader Joes",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:08:00Z"
  },
  "4084500795297": {
   "name": "بانتين شامبو",
@@ -3599,6 +3671,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T05:23:18Z"
  },
+ "5111040101116": {
+  "name": "غاني جودة فانيلا",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T11:08:03Z"
+ },
  "5201024008880": {
   "name": "Salt & Vinegar Flavour",
   "brand": "Lay's",
@@ -3646,6 +3726,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-25T06:27:04Z"
+ },
+ "5411188140283": {
+  "name": "Iced Coffee Karanell Soya",
+  "brand": "alpro",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:08:06Z"
  },
  "5420033322545": {
   "name": "Filet poulet",
@@ -5015,6 +5103,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T09:21:06Z"
  },
+ "9010158004271": {
+  "name": "BIO TELLER LINSEN",
+  "brand": "Ja natürlich",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:08:09Z"
+ },
  "9120074820234": {
   "name": "Ginger kombucha",
   "brand": "Roy",
@@ -5094,6 +5190,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:51:10Z"
+ },
+ "9415007038955": {
+  "name": "Queso Cheddar Procesado en Rebanadas",
+  "brand": "Anchor",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T11:08:11Z"
  },
  "9556156046726": {
   "name": "Chili sauce",
