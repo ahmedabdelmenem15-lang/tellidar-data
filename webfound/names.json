@@ -39,6 +39,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T05:18:15Z"
  },
+ "0012546004756": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:34:59Z"
+ },
+ "0012546135115": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:02Z"
+ },
  "0013562300846": {
   "name": "Shells & Real Aged Cheddar",
   "brand": "Annie's",
@@ -175,6 +191,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:01:53Z"
  },
+ "0031903063328": {
+  "name": "Marshmallows",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:05Z"
+ },
  "0032394100325": {
   "name": "Garlic flatbread",
   "brand": "Kontos Foods Inc.",
@@ -302,6 +326,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:02:00Z"
+ },
+ "0041420042867": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:08Z"
  },
  "0042238780729": {
   "name": "Haribo Goldbears",
@@ -903,6 +935,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T00:02:46Z"
  },
+ "0096619188123": {
+  "name": "Nut bars",
+  "brand": "Kirkland Signature",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T07:35:11Z"
+ },
  "0096757001216": {
   "name": "Panela Touma Village Cheese",
   "brand": "Karoun Dairies",
@@ -926,6 +966,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:02:52Z"
+ },
+ "0144066964873": {
+  "name": "ديليسيمو الجودة الطبيعي",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:14Z"
+ },
+ "0147742103702": {
+  "name": "حليب جودة",
+  "brand": "جودة",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:17Z"
  },
  "0192699000147": {
   "name": "Bulgogi Noodle Soup Big Bowl Ramen Soup",
@@ -2014,6 +2070,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:28Z"
+ },
+ "0801541050505": {
+  "name": "ORGANIC INDIA TULSI ORIGINAL",
+  "brand": "Organic india",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T07:35:20Z"
  },
  "0804879136965": {
   "name": "Fermented Chile Paste",
@@ -3239,6 +3303,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T03:22:19Z"
  },
+ "4061458045315": {
+  "name": "ALDI ALL SEASONS Tk- PILZE Pilzmischung",
+  "brand": "Aldi, All Seasons, ALDI ALL SEASONS Tk- PILZE",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T07:35:23Z"
+ },
  "4061462309175": {
   "name": "ALDI Strawberries",
   "brand": "Aldi",
@@ -3311,6 +3383,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T05:23:15Z"
  },
+ "4270000616396": {
+  "name": "Roy Christmas Kombucha",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:26Z"
+ },
  "4316268542128": {
   "name": "Weichweizen Griess",
   "brand": "Kornmühle",
@@ -3358,6 +3438,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-16T20:10:07Z"
+ },
+ "4901515118807": {
+  "name": "Kikkoman Sushi & Sashimi Soy Souce 150 ML.",
+  "brand": "Kikkoman",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T07:35:29Z"
  },
  "5000112682182": {
   "name": "Coke lemon zero",
@@ -3607,6 +3695,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T05:23:21Z"
  },
+ "6111242105782": {
+  "name": "خليع الجودة 850غ",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:32Z"
+ },
+ "6111242106659": {
+  "name": "لبن جودة ساشي 160غ",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:35Z"
+ },
  "6111242106703": {
   "name": "Jutos",
   "brand": "Jaouda",
@@ -3703,6 +3807,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:52Z"
  },
+ "6130433001764": {
+  "name": "كانديا لحظة",
+  "brand": "Candia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:37Z"
+ },
  "6130646006044": {
   "name": "Danao",
   "brand": "Danone",
@@ -3759,6 +3871,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T05:23:28Z"
  },
+ "6130946000216": {
+  "name": "كشير لحم الجودة",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:40Z"
+ },
  "6132112300038": {
   "name": "بسكوت",
   "brand": "chakinb",
@@ -3782,6 +3902,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:53Z"
+ },
+ "6135847000211": {
+  "name": "Beurre de cacahuète",
+  "brand": "Tartinella",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T07:35:43Z"
  },
  "6191525200106": {
   "name": "Orangine light",
@@ -4095,6 +4223,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T04:27:52Z"
  },
+ "6253806090551": {
+  "name": "لبنة بلدية كانديا",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:46Z"
+ },
  "6267287302041": {
   "name": "كاله جبنه بالقشطه",
   "brand": "",
@@ -4110,6 +4246,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T22:14:22Z"
+ },
+ "6281006710009": {
+  "name": "Lipton Ice Tea Peach",
+  "brand": "Lipton",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T07:35:49Z"
  },
  "6281007034180": {
   "name": "",
@@ -4311,6 +4455,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:09Z"
  },
+ "7252404005140": {
+  "name": "مرتديلا جودة صغير حار",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:52Z"
+ },
  "7290000060088": {
   "name": "بسكوت بيجلا اوسم عيدان  300gm",
   "brand": "אסם",
@@ -4462,6 +4614,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T01:43:39Z"
+ },
+ "80905059": {
+  "name": "Incredible chew Chupa Chups",
+  "brand": "Chupa Chups",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T07:35:55Z"
  },
  "8410128711016": {
   "name": "Yema Líquida Pasteurizada",
@@ -4750,6 +4910,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-25T09:21:06Z"
+ },
+ "9120074820234": {
+  "name": "Ginger kombucha",
+  "brand": "Roy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T07:35:58Z"
  },
  "9222445228233": {
   "name": "شيبسي اكسلانس ملح",
