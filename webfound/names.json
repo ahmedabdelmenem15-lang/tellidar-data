@@ -287,6 +287,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:11:10Z"
  },
+ "0034000002290": {
+  "name": "KIT KAT Milk Chocolate Wafer King Size",
+  "brand": "KitKat",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T14:13:14Z"
+ },
  "0034742072445": {
   "name": "Organic Daybreak Blend",
   "brand": "Wawona",
@@ -3366,6 +3374,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T02:24:09Z"
+ },
+ "4056489600985": {
+  "name": "",
+  "brand": "J.D. Gross",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T14:13:17Z"
  },
  "4056489603528": {
   "name": "Yogurt Intero",
