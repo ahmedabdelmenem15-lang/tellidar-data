@@ -439,6 +439,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T13:39:08Z"
  },
+ "0044000002114": {
+  "name": "Cheese Crackers",
+  "brand": "Nabisco Ritz Crackers Sandwiches",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T19:16:40Z"
+ },
  "0048000006172": {
   "name": "Whole Mackerel Fillet in Brine",
   "brand": "Chicken of the Sea, Van Camp's",
@@ -534,6 +542,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T20:04:56Z"
+ },
+ "0057700010389": {
+  "name": "avalanche ice",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T19:16:43Z"
  },
  "0059642923451": {
   "name": "",
@@ -2279,6 +2295,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T01:39:06Z"
  },
+ "0810165019591": {
+  "name": "Organic Variety Box",
+  "brand": "YumEarth",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T19:16:46Z"
+ },
  "0810201280190": {
   "name": "Clean Chicken Fajita Rice Bowl",
   "brand": "Healthy Meals Direct",
@@ -3342,6 +3366,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T02:24:06Z"
+ },
+ "4027400070835": {
+  "name": "Kruiden Ketchup",
+  "brand": "Hela",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T19:16:49Z"
  },
  "4030444616310": {
   "name": "Ginger Kombucha",
@@ -4431,6 +4463,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T04:27:52Z"
  },
+ "6253806090032": {
+  "name": "كانديا شوكو ١لتر",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T19:16:51Z"
+ },
  "6253806090162": {
   "name": "لبن ٧٥٠ كانديا",
   "brand": "Candia",
@@ -4438,6 +4478,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T08:20:58Z"
+ },
+ "6253806090186": {
+  "name": "لبن ١٥٠غم كانديا",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T19:16:54Z"
  },
  "6253806090551": {
   "name": "لبنة بلدية كانديا",
@@ -4630,6 +4678,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:51:07Z"
+ },
+ "6294017138281": {
+  "name": "Nescafe cappuccino 19.3g",
+  "brand": "Nescafé",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T19:16:57Z"
  },
  "6521009007837": {
   "name": "",
@@ -5158,6 +5214,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T11:08:09Z"
+ },
+ "9100000697147": {
+  "name": "Österreichische Buttermilch",
+  "brand": "Spar",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T19:17:00Z"
  },
  "9120074820234": {
   "name": "Ginger kombucha",
