@@ -159,6 +159,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-21T00:14:13Z"
  },
+ "0020735161296": {
+  "name": "turky hill",
+  "brand": "Turkey Hill",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:14Z"
+ },
  "0022000011251": {
   "name": "Mints, Wint O Green",
   "brand": "Lifesavers",
@@ -166,6 +174,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T20:05:32Z"
+ },
+ "0022000168863": {
+  "name": "Wrigley's, freedent, peppermint gum",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:17Z"
  },
  "0022000280268": {
   "name": "Pep o mint mints, pep o mint",
@@ -302,6 +318,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T14:13:14Z"
+ },
+ "0034000040476": {
+  "name": "Caramello bar - big bar",
+  "brand": "Cadbury",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:20Z"
  },
  "0034742072445": {
   "name": "Organic Daybreak Blend",
@@ -566,6 +590,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T11:07:44Z"
+ },
+ "0060383206918": {
+  "name": "Yogourt skyr",
+  "brand": "President's Choice, Le Choix du Président, PC Biologique, PC Organics",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:23Z"
  },
  "0061483005326": {
   "name": "Lane ground beef",
@@ -2799,6 +2831,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T01:39:50Z"
  },
+ "0852466006016": {
+  "name": "Mint Gum",
+  "brand": "Simply Gum",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:26Z"
+ },
  "0853146007316": {
   "name": "Beet Juice",
   "brand": "",
@@ -2991,6 +3031,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T02:23:44Z"
  },
+ "0860014484346": {
+  "name": "Choco Yums Chocolate Candies",
+  "brand": "YumEarth",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:28Z"
+ },
  "0863441000059": {
   "name": "Beef Ribeye Steak",
   "brand": "Pre Brands LLC",
@@ -3167,6 +3215,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T02:17:34Z"
  },
+ "3068320113777": {
+  "name": "Eau",
+  "brand": "Evian",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:31Z"
+ },
  "3073781073621": {
   "name": "Fromage",
   "brand": "La Vache qui rit",
@@ -3287,6 +3343,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-20T08:10:49Z"
  },
+ "3760341070724": {
+  "name": "Les riz gourmands",
+  "brand": "Lustucru",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:34Z"
+ },
  "3838975567276": {
   "name": "Argeta Junior",
   "brand": "Argeta",
@@ -3374,6 +3438,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T11:07:57Z"
+ },
+ "4009900546102": {
+  "name": "Crazy Sours",
+  "brand": "Skittles",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:37Z"
  },
  "4014500040219": {
   "name": "Schmand",
@@ -3598,6 +3670,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T19:28:53Z"
+ },
+ "4260742810374": {
+  "name": "Raspberry Kombucha Organic Fermented Tea",
+  "brand": "Roy Kombucha Brewery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T22:08:39Z"
  },
  "4270000613272": {
   "name": "Fermentált szénsavas BIO tea málna ízesítéssel",
@@ -3919,6 +3999,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T01:45:40Z"
  },
+ "5900617036728": {
+  "name": "Fit cereal biscuits",
+  "brand": "Sante Fit",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T22:08:42Z"
+ },
  "59080039": {
   "name": "Hydrating Light Moisturiser",
   "brand": "Simple",
@@ -3942,6 +4030,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:20:12Z"
+ },
+ "6001299033674": {
+  "name": "Choc Chip Double Cream Yoghurt",
+  "brand": "Clover",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:45Z"
  },
  "6005000415087": {
   "name": "Frozen Hake Medallions",
@@ -4046,6 +4142,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:22:46Z"
+ },
+ "6111266961326": {
+  "name": "لانشون سيليكتا جودة",
+  "brand": "y",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:47Z"
+ },
+ "6111266963627": {
+  "name": "فلان جودة هنريس",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T22:08:50Z"
  },
  "6111271520037": {
   "name": "",
@@ -4623,6 +4735,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T04:27:55Z"
  },
+ "6281039720211": {
+  "name": "Saudia",
+  "brand": "Saudi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T22:08:53Z"
+ },
  "6281057013791": {
   "name": "",
   "brand": "",
@@ -4686,6 +4806,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T02:24:23Z"
+ },
+ "6285602011706": {
+  "name": "Softi Softi date bar",
+  "brand": "Deemah",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T22:08:55Z"
  },
  "6287004290857": {
   "name": "أنكور جبنة كريم",
@@ -4879,6 +5007,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T17:09:08Z"
  },
+ "7622210120854": {
+  "name": "Choco Prince",
+  "brand": "LU",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:08:58Z"
+ },
+ "7627536577122": {
+  "name": "coop prix garantie",
+  "brand": "Prix Garantie",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:09:01Z"
+ },
  "7792710000038": {
   "name": "Yerba Mate Amanda",
   "brand": "Adams",
@@ -4918,6 +5062,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T05:19:01Z"
+ },
+ "8000500326527": {
+  "name": "Schoko-Bons",
+  "brand": "Kinder",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:09:03Z"
  },
  "8001860010064": {
   "name": "Riso carnaroli",
@@ -4998,6 +5150,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:20:34Z"
+ },
+ "8410261621579": {
+  "name": "Jus orange",
+  "brand": "Don Simon",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:09:06Z"
  },
  "8410261775142": {
   "name": "Frutas Mezcladas",
@@ -5215,6 +5375,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T03:22:25Z"
  },
+ "8850329140107": {
+  "name": "Greek Style Yoghurt Natural Flavour",
+  "brand": "Meiji, เมจิ",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:09:09Z"
+ },
  "8850393919968": {
   "name": "Betagen low fat formula",
   "brand": "Betagen, บีทาเก้น",
@@ -5294,6 +5462,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:12:03Z"
+ },
+ "9000159161639": {
+  "name": "Riffels Sour Cream",
+  "brand": "Kelly's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T22:09:11Z"
  },
  "9002490295738": {
   "name": "ThePeachEdition",
