@@ -1511,6 +1511,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:03:59Z"
  },
+ "0721557731178": {
+  "name": "Frozen Yogurt Brown Sugar Cheese",
+  "brand": "Merino",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:04Z"
+ },
  "0722776006405": {
   "name": "Stevia",
   "brand": "Splenda",
@@ -1543,6 +1551,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:12:03Z"
  },
+ "0723246287829": {
+  "name": "Bullet Naan",
+  "brand": "Laxmi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:07Z"
+ },
+ "0723246291383": {
+  "name": "Khudri Dates",
+  "brand": "Meharban",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:10Z"
+ },
  "0723751024452": {
   "name": "Astig 3inone",
   "brand": "Kopiko",
@@ -1550,6 +1574,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:59Z"
+ },
+ "0732146740747": {
+  "name": "White Sauce",
+  "brand": "Shah's Halal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T01:38:13Z"
  },
  "073390015817": {
   "name": "",
@@ -1575,6 +1607,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:12:06Z"
  },
+ "0746241092144": {
+  "name": "Pastirma",
+  "brand": "Moda",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:16Z"
+ },
  "0746241104717": {
   "name": "Anatolian Chechil Cheese",
   "brand": "MODA",
@@ -1582,6 +1622,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T05:18:35Z"
+ },
+ "0746241106223": {
+  "name": "Halva Cocoa",
+  "brand": "MODA",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:19Z"
+ },
+ "0749460717317": {
+  "name": "Chicken Gyro Bowl",
+  "brand": "Halal Gyro Express",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:22Z"
  },
  "0754007600281": {
   "name": "Clover Honey",
@@ -1623,6 +1679,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:06:04Z"
  },
+ "0760695343553": {
+  "name": "Breaded Halal Chicken Breast Chunks",
+  "brand": "Garden Valley",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:25Z"
+ },
  "0760695343560": {
   "name": "Chicken Wings",
   "brand": "Halal Spicy Chicken Wings",
@@ -1630,6 +1694,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:31Z"
+ },
+ "0760695343577": {
+  "name": "Halal Chicken Bread Patty",
+  "brand": "Garden Valley",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:28Z"
+ },
+ "0760695345533": {
+  "name": "Grilled Halal Chicken Breast Fillets",
+  "brand": "Garden Valley",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:31Z"
  },
  "0761062171250": {
   "name": "Beef Pepperoni",
@@ -1663,6 +1743,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:03:07Z"
  },
+ "0767226333205": {
+  "name": "CHICKEN COCONUT CURRY RICE BOWL",
+  "brand": "Sukhi's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:34Z"
+ },
  "0767226333526": {
   "name": "Samosas Butter Chicken",
   "brand": "Sukhi's",
@@ -1695,6 +1783,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T20:06:09Z"
  },
+ "0767532030010": {
+  "name": "Marinated Cottage Cheese & Green Pepper (Paneer Tikka)",
+  "brand": "Truly Indian",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:37Z"
+ },
  "0767532030089": {
   "name": "Garlic Naan",
   "brand": "Truly Indian",
@@ -1711,6 +1807,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:50Z"
  },
+ "0769828940300": {
+  "name": "Binggrae Taro 200 ml",
+  "brand": "Binggrae",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:40Z"
+ },
+ "0773821365503": {
+  "name": "Black Sesame Powder",
+  "brand": "Greenmax",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:42Z"
+ },
  "0781231002802": {
   "name": "rap snacks",
   "brand": "",
@@ -1726,6 +1838,30 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:37Z"
+ },
+ "0788821005847": {
+  "name": "Moong Dal Lentils",
+  "brand": "Shan",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:45Z"
+ },
+ "0788821067142": {
+  "name": "Haleem masala mix",
+  "brand": "Shan",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T01:38:48Z"
+ },
+ "0791241300133": {
+  "name": "Pepperoni Flavored Beef Sausafe",
+  "brand": "Deen Halal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:51Z"
  },
  "0791241394446": {
   "name": "Chicken Chapli Kabab",
@@ -1791,6 +1927,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:45Z"
  },
+ "0794711015216": {
+  "name": "Gummy Beach Party Mix",
+  "brand": "Zweet",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:38:54Z"
+ },
  "0795981810983": {
   "name": "Safflower (Le Carthame)",
   "brand": "Pamana",
@@ -1798,6 +1942,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T20:06:15Z"
+ },
+ "0795981810990": {
+  "name": "Annatto Seed",
+  "brand": "Pamana",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T01:38:57Z"
  },
  "0796252000089": {
   "name": "Karoun",
@@ -1863,6 +2015,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T13:25:30Z"
  },
+ "0810037811100": {
+  "name": "THAI LEMONGRASS RAMEN",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:00Z"
+ },
  "0810057291258": {
   "name": "BEYOND STEAK PLANT-BASED SEARED TIPS Korean BBQ-Style",
   "brand": "BEYOND",
@@ -1911,6 +2071,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:22:31Z"
  },
+ "0810099202014": {
+  "name": "Stew Meat",
+  "brand": "Crescent",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:03Z"
+ },
  "0810107891483": {
   "name": "Ground Lamb",
   "brand": "Capra",
@@ -1919,6 +2087,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:42Z"
  },
+ "0810121150504": {
+  "name": "Duplex Sandwich Cookie",
+  "brand": "Sobisk",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T01:39:06Z"
+ },
  "0810201280190": {
   "name": "Clean Chicken Fajita Rice Bowl",
   "brand": "Healthy Meals Direct",
@@ -1926,6 +2102,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:51Z"
+ },
+ "0810201280749": {
+  "name": "Brown Stew Chicken and Rice",
+  "brand": "Healthy Meals Direct",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:08Z"
+ },
+ "0810201280794": {
+  "name": "Teriyaki chicken fried rice",
+  "brand": "healthy meals direct",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:11Z"
  },
  "0810253011988": {
   "name": "assortiment biscuit",
@@ -2031,6 +2223,30 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:54Z"
  },
+ "0822514225737": {
+  "name": "Halal Marshmallow Rice Treats Rainbow Sparkles",
+  "brand": "Well made",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:14Z"
+ },
+ "0822514225775": {
+  "name": "Halal marshmallow",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:17Z"
+ },
+ "0822514242253": {
+  "name": "wellmade marshmallow rope",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:19Z"
+ },
  "0822514253808": {
   "name": "White Marshmallows",
   "brand": "",
@@ -2078,6 +2294,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T10:11:23Z"
+ },
+ "0850001846103": {
+  "name": "Beef Burger Patties",
+  "brand": "Mezban",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:22Z"
  },
  "0850002949674": {
   "name": "Lemon Potato Chicken",
@@ -2135,6 +2359,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:29Z"
  },
+ "0850029953562": {
+  "name": "Tteokbokki",
+  "brand": "Saffron Road",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:25Z"
+ },
+ "0850032825047": {
+  "name": "Barista Oat Light",
+  "brand": "Minor Figures",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T01:39:28Z"
+ },
  "0850040427592": {
   "name": "orange mango energy drink",
   "brand": "Prime",
@@ -2142,6 +2382,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T21:07:29Z"
+ },
+ "0850046130397": {
+  "name": "90/10 Lean Ground Beef Grass Fed",
+  "brand": "Pre",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:30Z"
  },
  "0850046130410": {
   "name": "PRE sirloin Steak 6oz",
@@ -2175,6 +2423,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T05:18:47Z"
  },
+ "0850051517947": {
+  "name": "Mango Flavor Horchata",
+  "brand": "Pocasville",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:33Z"
+ },
  "0850051813773": {
   "name": "Beef Shawarma",
   "brand": "Gourme",
@@ -2182,6 +2438,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:12:50Z"
+ },
+ "0850052954574": {
+  "name": "Chicken Kofta Kabab",
+  "brand": "Kaiser",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:36Z"
  },
  "0850052954802": {
   "name": "Chicken Doner Kabab",
@@ -2223,6 +2487,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:12:53Z"
  },
+ "0850074763222": {
+  "name": "POLLO ASADO Seasoned Diced Chicken Thigh Meat",
+  "brand": "ON THE Street FOODS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:39Z"
+ },
+ "0850074767053": {
+  "name": "Dahi Chicken",
+  "brand": "On The Street Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:41Z"
+ },
  "0850446008142": {
   "name": "Coconut Curry with Basmati Rice",
   "brand": "Saffron Road",
@@ -2247,6 +2527,30 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:03:40Z"
  },
+ "0851139005929": {
+  "name": "Kachava - Chocolate",
+  "brand": "Ka’chava",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:44Z"
+ },
+ "0851683005369": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:47Z"
+ },
+ "0851850006878": {
+  "name": "Gourmet beef tamales",
+  "brand": "Capra",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:50Z"
+ },
  "0853146007316": {
   "name": "Beet Juice",
   "brand": "",
@@ -2262,6 +2566,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:08:00Z"
+ },
+ "0855780006724": {
+  "name": "Key Lime Pie",
+  "brand": "Dolceria Sweet Craft",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T01:39:53Z"
  },
  "0856435001002": {
   "name": "Korean-Style Kimchi Rice",
@@ -2366,6 +2678,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:37Z"
+ },
+ "0860009568358": {
+  "name": "Boorek with cheese",
+  "brand": "European Food Factory",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T01:39:56Z"
  },
  "0860009568365": {
   "name": "Boorek with spinach & cheese",
