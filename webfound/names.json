@@ -2695,6 +2695,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T10:11:35Z"
  },
+ "0860009568396": {
+  "name": "Boorek with apple",
+  "brand": "European Food Factory",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:23:35Z"
+ },
+ "0860011161202": {
+  "name": "Butter Chicken",
+  "brand": "Just By Quickly",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:23:38Z"
+ },
  "0860011234524": {
   "name": "Potatoes & Peas Samosas",
   "brand": "Just By Quicklly",
@@ -2702,6 +2718,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:38Z"
+ },
+ "0860013014216": {
+  "name": "Pineapple Water + Lychee",
+  "brand": "Raya Fruit Water",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:23:41Z"
+ },
+ "0860013014223": {
+  "name": "Passion punch water",
+  "brand": "Raya Fruit water",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:23:44Z"
  },
  "0863441000059": {
   "name": "Beef Ribeye Steak",
@@ -2719,6 +2751,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:20:02Z"
  },
+ "0881428003459": {
+  "name": "Nema Kasap sucuk cured sausage",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:23:46Z"
+ },
  "0882391112834": {
   "name": "Ground Chicken",
   "brand": "Crescent Flods",
@@ -2734,6 +2774,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:08:14Z"
+ },
+ "0882391135208": {
+  "name": "Seasoned Roast Beef",
+  "brand": "Adams Halal Deli",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:23:49Z"
+ },
+ "0882391150003": {
+  "name": "Extra lean ground beef",
+  "brand": "Crescent Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:23:52Z"
  },
  "0882391150027": {
   "name": "Boneless Ribeye Steak",
@@ -2783,6 +2839,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:08:17Z"
  },
+ "0895071000871": {
+  "name": "Chicken patty",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:23:55Z"
+ },
  "0896546000174": {
   "name": "Chapati Roti",
   "brand": "Taza",
@@ -2790,6 +2854,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:08:20Z"
+ },
+ "0897455002143": {
+  "name": "Halal beef sandwich slice",
+  "brand": "Phillys Best Steak",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:23:58Z"
  },
  "1355956837910": {
   "name": "",
@@ -2927,6 +2999,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:16:55Z"
  },
+ "3608580107026": {
+  "name": "Liégeois pomme fraise",
+  "brand": "Andros",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:01Z"
+ },
  "3760029943562": {
   "name": "Crème de caramel au sel de Guérande",
   "brand": "Dame Cerise",
@@ -2999,6 +3079,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:32:06Z"
  },
+ "4008400115535": {
+  "name": "Mon Cherie",
+  "brand": "Ferrero",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:03Z"
+ },
  "4014500040219": {
   "name": "Schmand",
   "brand": "Zott",
@@ -3014,6 +3102,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T05:26:08Z"
+ },
+ "4025500278427": {
+  "name": "DAIRY MILK WITH Mini eggs",
+  "brand": "Cadbury",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:06Z"
  },
  "4047247722476": {
   "name": "Caffè Gustoso",
@@ -3038,6 +3134,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T21:07:40Z"
+ },
+ "4056489221937": {
+  "name": "Deluxe cloudy lemonade",
+  "brand": "Lidl",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:09Z"
  },
  "4056489603528": {
   "name": "Yogurt Intero",
@@ -3271,6 +3375,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T21:07:48Z"
  },
+ "5310267001845": {
+  "name": "Salakis Traditional",
+  "brand": "Président",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:12Z"
+ },
  "5410188037272": {
   "name": "Pepsi Max Zero Caffeine",
   "brand": "Pepsi",
@@ -3455,6 +3567,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:04:01Z"
  },
+ "6130003015061": {
+  "name": "Sprite mini 25 cl",
+  "brand": "Sprite",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:24:14Z"
+ },
  "6130093056807": {
   "name": "Azro",
   "brand": "IFRI",
@@ -3478,6 +3598,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:52Z"
+ },
+ "6130646006044": {
+  "name": "Danao",
+  "brand": "Danone",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:17Z"
  },
  "6130743018131": {
   "name": "Boisson gazeuse Miranda Grenadine",
@@ -3558,6 +3686,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:22:49Z"
+ },
+ "6194019607542": {
+  "name": "Boga bitter",
+  "brand": "Boga",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:24:20Z"
  },
  "6210201379124": {
   "name": "جبنة بالكريمة هزار 100غم",
@@ -3935,6 +4071,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T05:18:56Z"
  },
+ "6281168003087": {
+  "name": "Green iced tea",
+  "brand": "Lipton",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:23Z"
+ },
  "6287004290857": {
   "name": "أنكور جبنة كريم",
   "brand": "أنكور",
@@ -3998,6 +4142,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:07Z"
+ },
+ "6924743926660": {
+  "name": "Chips lays avocat",
+  "brand": "Lay's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T02:24:26Z"
  },
  "6929992820615": {
   "name": "شامبو ‏",
@@ -4190,6 +4342,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:22:58Z"
+ },
+ "8410280210051": {
+  "name": "Zumo melocotón",
+  "brand": "Cofrutos",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T02:24:28Z"
  },
  "8410376064483": {
   "name": "Finas Gullón Avena y Choco",
