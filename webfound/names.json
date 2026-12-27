@@ -127,6 +127,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:16Z"
  },
+ "0027466001143": {
+  "name": "Chicken Franks With Chicken Skins",
+  "brand": "Fatima Zabiha Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:01:50Z"
+ },
  "0028400769204": {
   "name": "Cheetos XXTRA Flamin' Hot Crunchy",
   "brand": "Cheetos",
@@ -150,6 +158,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:02:20Z"
+ },
+ "0030802256084": {
+  "name": "Boneless Skinless Chicken Thighs",
+  "brand": "Noor Al Jabal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:01:53Z"
  },
  "0032394100325": {
   "name": "Garlic flatbread",
@@ -255,6 +271,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:22Z"
  },
+ "0041364088501": {
+  "name": "Sour Punch Bites",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:01:57Z"
+ },
  "0041364882116": {
   "name": "Apple & Cranberry Trees",
   "brand": "Sour Punch",
@@ -262,6 +286,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:06:48Z"
+ },
+ "0041364882314": {
+  "name": "Banana Sour Punch Bites",
+  "brand": "Sour Punch",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:00Z"
  },
  "0042743013626": {
   "name": "Aged Part Skim Milk Cheese Grating Cheese",
@@ -278,6 +310,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:04:50Z"
+ },
+ "0042743123882": {
+  "name": "Queso Panela",
+  "brand": "El Mexicano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:03Z"
  },
  "0042743123905": {
   "name": "Queso oaxaca",
@@ -431,6 +471,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T18:02:29Z"
  },
+ "0070074569765": {
+  "name": "Similac Soy Concentrated Liquid 1/13 Oz Can",
+  "brand": "Abbott",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:06Z"
+ },
  "0070074666563": {
   "name": "PRO-AVANCE Infant Formula",
   "brand": "Abbott",
@@ -479,6 +527,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:02:32Z"
  },
+ "0070074682235": {
+  "name": "Pure Bliss Organic Infant Formula",
+  "brand": "Similac",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:02:14Z"
+ },
  "0070074688114": {
   "name": "Pedialyte Fast Hydration",
   "brand": "Pedialyte",
@@ -486,6 +542,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:11Z"
+ },
+ "0070074688558": {
+  "name": "Pure Bliss",
+  "brand": "Similac",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:02:18Z"
  },
  "0070074689968": {
   "name": "Pedialyte Iced Berry With Immune Support",
@@ -518,6 +582,30 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:24Z"
+ },
+ "0070470003009": {
+  "name": "strawberry yogurt",
+  "brand": "Yoplait Strawberry Yogurt",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:02:21Z"
+ },
+ "0071270600740": {
+  "name": "Garlic & Herb goat cheese",
+  "brand": "Celebrity",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:24Z"
+ },
+ "0072830007276": {
+  "name": "Hot Habanero Jack Pepper Jack",
+  "brand": "Tillamook",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:27Z"
  },
  "0072830901581": {
   "name": "Cracker Cuts Pepper Jack",
@@ -566,6 +654,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:10:46Z"
+ },
+ "0075013222114": {
+  "name": "Kefalotyri",
+  "brand": "Krinos",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:30Z"
  },
  "0075013222428": {
   "name": "Halloumi Cheese",
@@ -631,6 +727,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T13:25:11Z"
  },
+ "0081211625503": {
+  "name": "Halal Beef Sticks",
+  "brand": "Sharifa",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:33Z"
+ },
  "0083608804126": {
   "name": "Halal ground lamb",
   "brand": "New Zealand Spring Lamb",
@@ -671,6 +775,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:11Z"
  },
+ "0088239115006": {
+  "name": "Halal Chuck Roast Beef",
+  "brand": "Crescent Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:36Z"
+ },
  "0089686043433": {
   "name": "Indomie Mi Goreng Rasa Ayam Geprek",
   "brand": "indomie",
@@ -678,6 +790,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:19Z"
+ },
+ "0089686067019": {
+  "name": "Pop Mie pangsit Jontor",
+  "brand": "Pop Mie",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:40Z"
  },
  "0089686386219": {
   "name": "Racik bumbu tumis",
@@ -719,6 +839,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:25Z"
  },
+ "0094776225859": {
+  "name": "Spicy Smokie Beef Stick",
+  "brand": "Shahia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:43Z"
+ },
  "0094776225910": {
   "name": "Mild Smoke Beef Sticks",
   "brand": "Shahia",
@@ -735,6 +863,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:02:42Z"
  },
+ "0094776233298": {
+  "name": "Sour watermelon slices",
+  "brand": "Sweets Through The Ages",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:02:46Z"
+ },
+ "0096757001216": {
+  "name": "Panela Touma Village Cheese",
+  "brand": "Karoun Dairies",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:49Z"
+ },
  "0098571000499": {
   "name": "Halal Chicken wrap",
   "brand": "Good To Go FRESH",
@@ -743,6 +887,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:21Z"
  },
+ "0118446340052": {
+  "name": "Oualmes Tropical",
+  "brand": "Oualmes",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:52Z"
+ },
  "0192699000147": {
   "name": "Bulgogi Noodle Soup Big Bowl Ramen Soup",
   "brand": "Samyang",
@@ -750,6 +902,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:07:14Z"
+ },
+ "0192699000352": {
+  "name": "Tom Yum Ramen",
+  "brand": "Buldak",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:55Z"
  },
  "0192699000819": {
   "name": "Sweet & Sour Chicken Flavored Ramen",
@@ -775,6 +935,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:02:45Z"
  },
+ "0199284047112": {
+  "name": "Beef Bone Broth",
+  "brand": "Simply Halal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:02:58Z"
+ },
+ "0199284552722": {
+  "name": "Halal Beef jerky",
+  "brand": "Al Noor",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:01Z"
+ },
  "0199284686908": {
   "name": "Boorek Pizza flavored(Mozzarella, Provolone, Parmesan, Pizza Sauce)",
   "brand": "European Food Factory",
@@ -782,6 +958,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T20:05:23Z"
+ },
+ "0199284895645": {
+  "name": "Beef Jerky Mango Habanero",
+  "brand": "Halal Bites",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:04Z"
  },
  "0200243013427": {
   "name": "Turkey Breast Tenderloins",
@@ -839,6 +1023,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:11:41Z"
  },
+ "0609125186233": {
+  "name": "Halal Hickory Smoked Bacon",
+  "brand": "Bea's Best",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:07Z"
+ },
  "0612330651328": {
   "name": "شامبو",
   "brand": "",
@@ -846,6 +1038,14 @@
   "in_obf": true,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:09:58Z"
+ },
+ "0613310983590": {
+  "name": "Beef Jerky",
+  "brand": "Saad Halal Meats",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:10Z"
  },
  "0613310983613": {
   "name": "Black pepper beef jerky",
@@ -870,6 +1070,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:26Z"
+ },
+ "0620514007717": {
+  "name": "Punjabi Chana",
+  "brand": "National",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:13Z"
  },
  "0624967008130": {
   "name": "Chicken Gyro Slices",
@@ -902,6 +1110,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:32Z"
+ },
+ "0624967016012": {
+  "name": "Chicken breast nuggets",
+  "brand": "Al Safa",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:16Z"
  },
  "0624967111717": {
   "name": "Chicken Chevapi Kebab",
@@ -967,6 +1183,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:42Z"
  },
+ "0629040000926": {
+  "name": "Tandoori Naan",
+  "brand": "Taza",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:19Z"
+ },
+ "0630456822699": {
+  "name": "TallowRise Organic Halal Beef Tallow 14 oz",
+  "brand": "TallowRise",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:03:22Z"
+ },
  "0630808825859": {
   "name": "Jalapeño Beef Stick",
   "brand": "Sharifa Halal",
@@ -991,6 +1223,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:11:50Z"
  },
+ "0639839000433": {
+  "name": "Organic feta",
+  "brand": "Epirus",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:25Z"
+ },
  "0642205535255": {
   "name": "Ground turkey",
   "brand": "Honeysuckle white",
@@ -998,6 +1238,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-21T00:14:45Z"
+ },
+ "0643556053757": {
+  "name": "Chapli Kabob",
+  "brand": "Aliyans",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:28Z"
+ },
+ "0643556054884": {
+  "name": "Chicken Nuggets",
+  "brand": "Aliyans",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:31Z"
  },
  "0643845799373": {
   "name": "Beef halal pelmeni",
@@ -1015,6 +1271,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T05:18:27Z"
  },
+ "0647086011652": {
+  "name": "Ground Lamb",
+  "brand": "Thomas Farms",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:34Z"
+ },
  "0647086012505": {
   "name": "Ground Goat",
   "brand": "Thomas Farms",
@@ -1022,6 +1286,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:02:51Z"
+ },
+ "0647086033067": {
+  "name": "Free Range Boneless Goat For Stew",
+  "brand": "Thomas Farms",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:37Z"
  },
  "0648436746590": {
   "name": "Instant noodles With Black Bean Sauce",
@@ -1046,6 +1318,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:31Z"
+ },
+ "0654858705886": {
+  "name": "Gouda Cheese Slices",
+  "brand": "Castello",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:03:40Z"
  },
  "0655471970804": {
   "name": "Chicken Tenders",
@@ -1087,6 +1367,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:48Z"
  },
+ "0671866149761": {
+  "name": "Pasta Spaghetti",
+  "brand": "Kolson",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:03:43Z"
+ },
+ "0679262041979": {
+  "name": "Halal Dumplings - Lamb",
+  "brand": "Belevini",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:46Z"
+ },
  "0680306266517": {
   "name": "Whole Wheat Halal Bread",
   "brand": "Midwest Bakery Halal",
@@ -1119,6 +1415,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:34Z"
  },
+ "0680866085146": {
+  "name": "Beef Bologna",
+  "brand": "Halal Fresh",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:49Z"
+ },
  "0681131409285": {
   "name": "1,000 mg Vitamin C",
   "brand": "",
@@ -1126,6 +1430,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T20:15:38Z"
+ },
+ "0683203904551": {
+  "name": "Real Coconut Water with Real Pineapple",
+  "brand": "Green Valley",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T00:03:56Z"
  },
  "0684753737378": {
   "name": "Animal Crackers Vanilla Biscuits",
@@ -1190,6 +1502,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:03:03Z"
+ },
+ "0713733958974": {
+  "name": "Ground Lamb",
+  "brand": "Frederik’s",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T00:03:59Z"
  },
  "0722776006405": {
   "name": "Stevia",
