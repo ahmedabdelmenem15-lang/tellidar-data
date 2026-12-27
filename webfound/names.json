@@ -3303,6 +3303,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T19:28:53Z"
  },
+ "4270000616372": {
+  "name": "Ginger Kombucha",
+  "brand": "Roy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T05:23:15Z"
+ },
  "4316268542128": {
   "name": "Weichweizen Griess",
   "brand": "Kornmühle",
@@ -3414,6 +3422,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-19T00:03:29Z"
+ },
+ "5060770730786": {
+  "name": "Nexba",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T05:23:18Z"
  },
  "5201024008880": {
   "name": "Salt & Vinegar Flavour",
@@ -3583,6 +3599,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T21:07:54Z"
  },
+ "6111242102569": {
+  "name": "جودة شكلاط كراميل",
+  "brand": "Jaouda",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T05:23:21Z"
+ },
  "6111242106703": {
   "name": "Jutos",
   "brand": "Jaouda",
@@ -3630,6 +3654,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:22:46Z"
+ },
+ "6111271520037": {
+  "name": "",
+  "brand": "Marjane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-27T05:23:25Z"
  },
  "6130002005094": {
   "name": "Ice Tea",
@@ -3718,6 +3750,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T04:27:49Z"
+ },
+ "6130946000179": {
+  "name": "كشير لحم الجودة",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T05:23:28Z"
  },
  "6132112300038": {
   "name": "بسكوت",
@@ -4766,6 +4806,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T11:25:03Z"
+ },
+ "9348207004645": {
+  "name": "Nexba Kombucha Ginger Lemon",
+  "brand": "Nexba",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-27T05:23:31Z"
  },
  "9415007018728": {
   "name": "جبنة كريمة قابلة للدهن",
