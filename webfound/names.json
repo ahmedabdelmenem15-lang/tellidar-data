@@ -207,6 +207,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T04:27:20Z"
  },
+ "0022000300270": {
+  "name": "Goodies Original",
+  "brand": "Starburst",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T01:49:08Z"
+ },
  "0022440022428": {
   "name": "",
   "brand": "",
