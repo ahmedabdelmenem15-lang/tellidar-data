@@ -463,6 +463,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-21T22:16:38Z"
  },
+ "0035855003630": {
+  "name": "Lincolnshire sausages",
+  "brand": "Linda McCartney’s",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:00Z"
+ },
  "0036492991236": {
   "name": "Fatima Gyros cooked and sliced",
   "brand": "",
@@ -607,6 +615,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:08Z"
  },
+ "0043000048689": {
+  "name": "Gelatine; Unflavored",
+  "brand": "Knox",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:27:03Z"
+ },
  "0043000057698": {
   "name": "Orange Naranja Drink Mix, Orange",
   "brand": "Tang",
@@ -743,6 +759,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:43:30Z"
  },
+ "0056210257017": {
+  "name": "FlavourCrisp",
+  "brand": "Cavendish Farms",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:06Z"
+ },
  "0056210259042": {
   "name": "Fritte",
   "brand": "Cavendish Farms",
@@ -750,6 +774,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T17:24:42Z"
+ },
+ "0056210411204": {
+  "name": "2 x frites Les fermes cavendish",
+  "brand": "Cavendish Farms, frites",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:08Z"
  },
  "0057700010389": {
   "name": "avalanche ice",
@@ -774,6 +806,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:43:33Z"
+ },
+ "0059441001121": {
+  "name": "deluxe MOZZARELLA PIZZA MOZZARELLA CHEESE",
+  "brand": "Tre Stelle",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:27:11Z"
  },
  "0059642923451": {
   "name": "",
@@ -1263,6 +1303,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T16:26:26Z"
  },
+ "0085444200749": {
+  "name": "Organic Lowfat Yogurt",
+  "brand": "Alexandre Family Farm",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:14Z"
+ },
  "0087919000864": {
   "name": "Oven roasted turkey breast",
   "brand": "",
@@ -1630,6 +1678,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:42Z"
+ },
+ "0544442007130": {
+  "name": "100% Grass-Fed A2/A2 Milk",
+  "brand": "Alexandre Family Farm",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:17Z"
  },
  "0600699661027": {
   "name": "Jet-Puffed Marshmallows",
@@ -3063,6 +3119,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T13:25:39Z"
  },
+ "0840205713035": {
+  "name": "Pran Potato biscuits",
+  "brand": "Pran",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:21Z"
+ },
  "0840205749379": {
   "name": "Choco Bean Toffee",
   "brand": "PRAN",
@@ -3070,6 +3134,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T10:11:23Z"
+ },
+ "0846656009314": {
+  "name": "Tamarind Premium",
+  "brand": "Pran",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:24Z"
  },
  "0850001846103": {
   "name": "Beef Burger Patties",
@@ -3126,6 +3198,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:03:31Z"
+ },
+ "0850021228118": {
+  "name": "CACAO WATER",
+  "brand": "Blue Stripes",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:27:27Z"
  },
  "0850027702261": {
   "name": "Cherry Cola",
@@ -3679,6 +3759,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:13:06Z"
  },
+ "0870906181574": {
+  "name": "Cream of Wheat",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:30Z"
+ },
  "0881428002599": {
   "name": "Sucuk Pizza",
   "brand": "Nema Halal",
@@ -3862,6 +3950,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:50:44Z"
+ },
+ "22246380504147": {
+  "name": "Jason's Deli, Banana Pudding, For Salad Bar",
+  "brand": "Jason's Deli",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:27:32Z"
  },
  "2234006591493": {
   "name": "كتشب تيفاني كبير حار",
@@ -4263,6 +4359,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:40Z"
  },
+ "4056489108184": {
+  "name": "Butterschmalz",
+  "brand": "Milbona",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:27:36Z"
+ },
  "4056489175315": {
   "name": "Free Range Eggs",
   "brand": "Lidl, Lidl Woodcote, Woodcote",
@@ -4455,6 +4559,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:04Z"
  },
+ "4088700034576": {
+  "name": "Tomato sauce",
+  "brand": "Colway",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:27:39Z"
+ },
  "4088700128206": {
   "name": "Tomato sauce",
   "brand": "Colway",
@@ -4502,6 +4614,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T04:22:43Z"
+ },
+ "4251097405544": {
+  "name": "Peperami",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:42Z"
  },
  "4260505990602": {
   "name": "Mortadelle",
@@ -4711,6 +4831,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T03:26:50Z"
  },
+ "5010292967566": {
+  "name": "Squeaky bean roast chicken style slices",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:45Z"
+ },
  "5010292967733": {
   "name": "Squeaky bean",
   "brand": "",
@@ -4855,6 +4983,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:27:07Z"
  },
+ "5054267008755": {
+  "name": "Ribena Blandet bær og frugt",
+  "brand": "Ribena",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:27:48Z"
+ },
  "5056053305093": {
   "name": "Vegetarian sausages",
   "brand": "Linda Mccartney's",
@@ -4902,6 +5038,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T13:45:27Z"
+ },
+ "5060072990062": {
+  "name": "Mash Direct Colcannon",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:51Z"
+ },
+ "5060072990192": {
+  "name": "Chilli baby bakes",
+  "brand": "Mash Direct",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:54Z"
  },
  "5060072990369": {
   "name": "Potato, Cheese and Onion Croquettes",
@@ -6071,6 +6223,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:18Z"
  },
+ "6281026306701": {
+  "name": "Hibiscus Cocktail With Rose Flavor",
+  "brand": "Al Rabie",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:27:56Z"
+ },
  "6281034001063": {
   "name": "Vimto Squashes Fruit Cordial",
   "brand": "VimtoAujan Soft Drinks IndustriesNichols",
@@ -6214,6 +6374,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T06:30:48Z"
+ },
+ "6291003078491": {
+  "name": "شكلاته تيك فايف صغير تيفاني",
+  "brand": "Tiffany",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:28:00Z"
+ },
+ "6291003084355": {
+  "name": "ويفر ماجيستو تيفاني",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:28:03Z"
  },
  "6291003628191": {
   "name": "كتشب الطماطم المخلل تيفاني",
@@ -6374,6 +6550,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:25Z"
+ },
+ "7310865061935": {
+  "name": "Visp Grädde",
+  "brand": "Arla Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:28:06Z"
  },
  "7350021420268": {
   "name": "White tiger",
@@ -6839,6 +7023,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T19:28:59Z"
  },
+ "8713576236231": {
+  "name": "",
+  "brand": "Terra Sana",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:28:09Z"
+ },
  "8800272721489": {
   "name": "",
   "brand": "",
@@ -6910,6 +7102,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:59Z"
+ },
+ "8885012290548": {
+  "name": "Ribena",
+  "brand": "Ribena",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T19:28:11Z"
  },
  "8888440000024": {
   "name": "Processed Cheddar Cheese",
@@ -7039,6 +7239,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:27:43Z"
  },
+ "8906080600937": {
+  "name": "Paper boat",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:28:14Z"
+ },
  "8906112660182": {
   "name": "Whole oatmeal",
   "brand": "True Elements",
@@ -7134,6 +7342,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:31:06Z"
+ },
+ "9066085211367": {
+  "name": "البقرة السعيده",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:28:17Z"
  },
  "9100000697147": {
   "name": "Österreichische Buttermilch",
@@ -7278,6 +7494,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:38Z"
+ },
+ "9310288712825": {
+  "name": "Peckish",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:28:20Z"
  },
  "9332172020595": {
   "name": "Pot Set Greek Yoghurt ('25)",
@@ -7462,6 +7686,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:46Z"
+ },
+ "9421021173206": {
+  "name": "Collagen granola",
+  "brand": "Vogel's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T19:28:23Z"
  },
  "9421021173978": {
   "name": "Raspberry Granola",
