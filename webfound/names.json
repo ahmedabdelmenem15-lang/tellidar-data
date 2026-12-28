@@ -6727,6 +6727,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T22:17:19Z"
  },
+ "6287006941412": {
+  "name": "Kitco Popcorn Chesse",
+  "brand": "KITCO",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:19:43Z"
+ },
  "6287006941801": {
   "name": "Kitco nacho cheese",
   "brand": "",
@@ -6750,6 +6758,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T05:18:59Z"
+ },
+ "6290340391706": {
+  "name": "Kitco Hot&Spicy Nice",
+  "brand": "Kitco",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:19:51Z"
  },
  "6290340401702": {
   "name": "Kitco Nice chips",
@@ -7159,6 +7175,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T21:08:08Z"
  },
+ "8008714006327": {
+  "name": "Amica",
+  "brand": "Amica Chips",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:19:56Z"
+ },
+ "8017596076519": {
+  "name": "Pisellini e carotine",
+  "brand": "Eurospin",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:00Z"
+ },
  "8032551580610": {
   "name": "Spc flakes",
   "brand": "",
@@ -7311,6 +7343,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T04:21:00Z"
  },
+ "8683508112073": {
+  "name": "GO ahead Protein Bar",
+  "brand": "Ülker",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:04Z"
+ },
  "8683923556117": {
   "name": "CHICO MIKO Mini BISCUITS",
   "brand": "",
@@ -7455,6 +7495,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T21:08:19Z"
  },
+ "8801448383906": {
+  "name": "Konjac jelly apple",
+  "brand": "Nong hyeonb",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:07Z"
+ },
  "8850291108792": {
   "name": "Unsweetened crunchy peanut butter",
   "brand": "Tong Garden, ทองการ์เด้น",
@@ -7543,6 +7591,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:16Z"
  },
+ "8888440008945": {
+  "name": "Cowhead All Purpose Cream",
+  "brand": "Cowhead",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:20:10Z"
+ },
  "8888440010078": {
   "name": "Cowhead 100% Fresh Milk",
   "brand": "Cowhead",
@@ -7558,6 +7614,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:19Z"
+ },
+ "8888440011853": {
+  "name": "cowhead sandwich cheddar",
+  "brand": "Cowhead",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:20:13Z"
  },
  "8888440012294": {
   "name": "Cowhead Sandwich Cheddar",
@@ -7607,6 +7671,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:25:56Z"
  },
+ "8906021120272": {
+  "name": "Aachi Biryani Masala",
+  "brand": "Aachi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:17Z"
+ },
  "8906021120449": {
   "name": "Aachi chicken masala",
   "brand": "Aachi",
@@ -7614,6 +7686,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T20:14:55Z"
+ },
+ "8906021120678": {
+  "name": "Aachi",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:20Z"
  },
  "8906021122245": {
   "name": "Aachi Mixed Veg.pickle",
@@ -7630,6 +7710,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T15:22:27Z"
+ },
+ "8906021122450": {
+  "name": "Aachi",
+  "brand": "Aachi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:24Z"
  },
  "8906021128728": {
   "name": "aachi Citron pickle",
@@ -7678,6 +7766,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:26:02Z"
+ },
+ "8906112662087": {
+  "name": "Whole Instant Oats",
+  "brand": "True Elements",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:27Z"
+ },
+ "8906172783227": {
+  "name": "Brazil nuts",
+  "brand": "True Elements",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:30Z"
  },
  "8906172784071": {
   "name": "True Elements High Protein Oats Indi Masala",
@@ -7742,6 +7846,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-25T09:21:06Z"
+ },
+ "9009700310687": {
+  "name": "Vöslauer Bio Limonade",
+  "brand": "Vöslauer",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:33Z"
  },
  "9010158004271": {
   "name": "BIO TELLER LINSEN",
@@ -7839,6 +7951,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T20:15:01Z"
  },
+ "9300619513078": {
+  "name": "Jelly Lite",
+  "brand": "Aeroplane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:36Z"
+ },
  "9300619571863": {
   "name": "Jelly",
   "brand": "Aeroplane",
@@ -7854,6 +7974,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T17:25:02Z"
+ },
+ "9300624010524": {
+  "name": "KIRKS PASITO",
+  "brand": "Kirks",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:20:39Z"
  },
  "9300624016540": {
   "name": "sugar free lemonade",
@@ -7878,6 +8006,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:33Z"
+ },
+ "9300624610045": {
+  "name": "LEMONADE",
+  "brand": "KIRKS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:43Z"
  },
  "9300624610939": {
   "name": "Kirks lemon squash",
@@ -7919,6 +8055,30 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T09:38:52Z"
  },
+ "9300675093538": {
+  "name": "Kirks",
+  "brand": "Kirks",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:46Z"
+ },
+ "9310006400836": {
+  "name": "Spc Baked Beans Ham flavour",
+  "brand": "SPC",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:49Z"
+ },
+ "9310288712504": {
+  "name": "Tangy bbq",
+  "brand": "Peckish",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:20:52Z"
+ },
  "9310288712818": {
   "name": "Peckish",
   "brand": "",
@@ -7942,6 +8102,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T20:15:07Z"
+ },
+ "9310288715369": {
+  "name": "Peckish Air Baked Layers Fancies Caramelised Onion & Balsamic Vinegar",
+  "brand": "Peckish",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:20:56Z"
+ },
+ "9310288715475": {
+  "name": "Rice crackers",
+  "brand": "Peckish",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:20:59Z"
  },
  "9332172020595": {
   "name": "Pot Set Greek Yoghurt ('25)",
@@ -7967,6 +8143,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T20:15:10Z"
  },
+ "9336243002817": {
+  "name": "HYDRATE",
+  "brand": "cocobella",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T23:21:02Z"
+ },
  "9336243003036": {
   "name": "",
   "brand": "",
@@ -7974,6 +8158,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:27:55Z"
+ },
+ "9336243003050": {
+  "name": "Coconut water",
+  "brand": "Cocobella",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:21:05Z"
+ },
+ "9336243008901": {
+  "name": "Cocobella Protein Strawberry",
+  "brand": "Cocobella",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:21:08Z"
  },
  "9339687027149": {
   "name": "Lean beef mince",
@@ -8054,6 +8254,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:31:15Z"
+ },
+ "9354849012702": {
+  "name": "Youfoodz Chipotle Chicken Bites",
+  "brand": "Youfoodz",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T23:21:11Z"
  },
  "9354849012764": {
   "name": "Youfoodz Honey Mustard Chicken",
