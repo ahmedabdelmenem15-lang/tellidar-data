@@ -4935,6 +4935,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T01:45:40Z"
  },
+ "5775345201256": {
+  "name": "Sunquick zero",
+  "brand": "Sunquick",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:21:43Z"
+ },
  "5900617036728": {
   "name": "Fit cereal biscuits",
   "brand": "Sante Fit",
@@ -4990,6 +4998,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:46Z"
+ },
+ "6084015540618": {
+  "name": "Hibiscus Drink",
+  "brand": "Sharbat",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:21:46Z"
  },
  "6111017041697": {
   "name": "Sweeties",
@@ -5583,6 +5599,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:04Z"
  },
+ "6224008267034": {
+  "name": "Suntop mango",
+  "brand": "Mango juice",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:21:49Z"
+ },
  "6224009337651": {
   "name": "برافو شيبسي",
   "brand": "",
@@ -5647,6 +5671,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T07:35:46Z"
  },
+ "6254000591530": {
+  "name": "مايونيز لايت تيفاني",
+  "brand": "Tiffany",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:21:52Z"
+ },
  "6267287302041": {
   "name": "كاله جبنه بالقشطه",
   "brand": "",
@@ -5654,6 +5686,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:51:04Z"
+ },
+ "6271001320501": {
+  "name": "Kitco stix tomato ketchup",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:21:54Z"
  },
  "6271001360453": {
   "name": "Kitco stix grilled chicken",
@@ -5742,6 +5782,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:18Z"
+ },
+ "6281034001063": {
+  "name": "Vimto Squashes Fruit Cordial",
+  "brand": "VimtoAujan Soft Drinks IndustriesNichols",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T15:21:57Z"
  },
  "6281039704617": {
   "name": "saudia ketchup",
@@ -5919,6 +5967,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T19:16:57Z"
  },
+ "6417808290047": {
+  "name": "Street kitchen garlic dressing",
+  "brand": "Felix",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:00Z"
+ },
  "6521009007837": {
   "name": "",
   "brand": "",
@@ -6047,6 +6103,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T10:11:57Z"
  },
+ "7613033687884": {
+  "name": "MAGGI Bouillon KUB Volaille 180g",
+  "brand": "Maggi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T15:22:03Z"
+ },
  "7613287115782": {
   "name": "Smarties",
   "brand": "Nestlé",
@@ -6086,6 +6150,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T22:08:58Z"
+ },
+ "7622210258779": {
+  "name": "Maynards bassetts",
+  "brand": "Bassetts",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T15:22:06Z"
  },
  "7622300768874": {
   "name": "Tang orange",
@@ -6142,6 +6214,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T12:17:09Z"
+ },
+ "7809611718495": {
+  "name": "Filetitos de Pechuga",
+  "brand": "Super Pollo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T15:22:08Z"
  },
  "7896423423822": {
   "name": "Snickers",
@@ -6222,6 +6302,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T07:35:55Z"
+ },
+ "8410109122442": {
+  "name": "Chocolates Valor",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:11Z"
  },
  "8410128711016": {
   "name": "Yema Líquida Pasteurizada",
@@ -6511,6 +6599,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T16:26:59Z"
  },
+ "8888440000543": {
+  "name": "Processed Cheddar Cheese",
+  "brand": "Cowhead",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:14Z"
+ },
+ "8888440008716": {
+  "name": "Cowhead Lactose Free Milk",
+  "brand": "Cowhead",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:16Z"
+ },
  "8888440010078": {
   "name": "Cowhead 100% Fresh Milk",
   "brand": "Cowhead",
@@ -6519,6 +6623,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T11:25:50Z"
  },
+ "8888440010122": {
+  "name": "Cowhead Parmesan",
+  "brand": "Cowhead",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:19Z"
+ },
  "8888440012294": {
   "name": "Cowhead Sandwich Cheddar",
   "brand": "Cowhead",
@@ -6526,6 +6638,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T11:25:53Z"
+ },
+ "8888440013031": {
+  "name": "Pop Corn Sour Cream & Onion",
+  "brand": "Cowhead",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:22Z"
  },
  "8901764012716": {
   "name": "",
@@ -6550,6 +6670,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:25:56Z"
+ },
+ "8906021122245": {
+  "name": "Aachi Mixed Veg.pickle",
+  "brand": "Aachi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:24Z"
+ },
+ "8906021122290": {
+  "name": "Aachi Mutton Masala",
+  "brand": "Aachi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T15:22:27Z"
  },
  "8906112660182": {
   "name": "Whole oatmeal",
@@ -6671,6 +6807,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T18:10:38Z"
  },
+ "9291493049114": {
+  "name": "كاتشب الطماطم (تيفاني)",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:30Z"
+ },
  "9300617069744": {
   "name": "Pascall Eclairs",
   "brand": "",
@@ -6703,6 +6847,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:31:09Z"
  },
+ "9300624035343": {
+  "name": "Lemon Squash",
+  "brand": "Kirks",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:33Z"
+ },
  "9300633304386": {
   "name": "Essentials Tuna in Oil",
   "brand": "Woolworths",
@@ -6710,6 +6862,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T11:24:48Z"
+ },
+ "9300639605012": {
+  "name": "devondale unsaulted butter",
+  "brand": "Devondale",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T15:22:35Z"
  },
  "9300675090919": {
   "name": "Sprite mini",
@@ -6726,6 +6886,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T09:38:52Z"
+ },
+ "9310288712818": {
+  "name": "Peckish",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:38Z"
  },
  "9332172020595": {
   "name": "Pot Set Greek Yoghurt ('25)",
@@ -6790,6 +6958,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T05:23:31Z"
+ },
+ "9353333002243": {
+  "name": "My Muscle Chef",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:41Z"
  },
  "9353333004063": {
   "name": "Smokey BBQ Brisket",
@@ -6871,6 +7047,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T11:08:11Z"
  },
+ "9415421021724": {
+  "name": "Hellers Protein Roast Chicken Sausage",
+  "brand": "Hellers",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:44Z"
+ },
  "9421021170397": {
   "name": "Crunchy honey clusters",
   "brand": "Vogel's",
@@ -6878,6 +7062,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T09:38:55Z"
+ },
+ "9421021173176": {
+  "name": "Spiced Gingernut",
+  "brand": "Vogel's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T15:22:46Z"
  },
  "9556156046726": {
   "name": "Chili sauce",
