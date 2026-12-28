@@ -287,6 +287,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:16Z"
  },
+ "0024000162872": {
+  "name": "Cut green beans",
+  "brand": "Del Monte, Del Monte Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T17:24:34Z"
+ },
+ "0027000650226": {
+  "name": "Pure wesson corn oil",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T17:24:37Z"
+ },
  "0027331000592": {
   "name": "CHORIZO SAUSAGE",
   "brand": "OLÉ MEXICAN FOODS",
@@ -591,6 +607,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-25T04:31:08Z"
  },
+ "0043000057698": {
+  "name": "Orange Naranja Drink Mix, Orange",
+  "brand": "Tang",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T17:24:40Z"
+ },
  "0043454000042": {
   "name": "Veggie Meatballs",
   "brand": "LightLife",
@@ -719,6 +743,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:43:30Z"
  },
+ "0056210259042": {
+  "name": "Fritte",
+  "brand": "Cavendish Farms",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T17:24:42Z"
+ },
  "0057700010389": {
   "name": "avalanche ice",
   "brand": "",
@@ -798,6 +830,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:43:36Z"
+ },
+ "0064420000224": {
+  "name": "Homogenized milk",
+  "brand": "Sealtest",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T17:24:45Z"
  },
  "0064420001412": {
   "name": "Skim Milk",
@@ -1590,6 +1630,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:42Z"
+ },
+ "0600699661027": {
+  "name": "Jet-Puffed Marshmallows",
+  "brand": "Kraft",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T17:24:48Z"
  },
  "0601202456291": {
   "name": "Organic Grass Fed Ground Beef",
@@ -3047,6 +3095,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:26Z"
  },
+ "0850006687008": {
+  "name": "Christmas Sequins",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T17:24:51Z"
+ },
  "0850018276757": {
   "name": "New York Spicy Dill Pickle Popcorn",
   "brand": "Deep River Snacks",
@@ -4503,6 +4559,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:45:04Z"
  },
+ "4311501100769": {
+  "name": "Bio Agavendicksaft",
+  "brand": "Edeka",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T17:24:54Z"
+ },
  "4311501605608": {
   "name": "Pfefferminztaler",
   "brand": "Edeka",
@@ -4894,6 +4958,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T09:38:24Z"
+ },
+ "5060072995494": {
+  "name": "Wedges",
+  "brand": "Mash Direct",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T17:24:57Z"
  },
  "5060142212780": {
   "name": "RW García Veggie Mix",
@@ -6855,6 +6927,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:14Z"
  },
+ "8888440001731": {
+  "name": "Cowhead",
+  "brand": "Cowhead",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T17:24:59Z"
+ },
  "8888440008716": {
   "name": "Cowhead Lactose Free Milk",
   "brand": "Cowhead",
@@ -7126,6 +7206,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T09:38:49Z"
+ },
+ "9300619572365": {
+  "name": "Glitter Jelly",
+  "brand": "Aeroplane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T17:25:02Z"
  },
  "9300624016540": {
   "name": "sugar free lemonade",
