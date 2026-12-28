@@ -927,6 +927,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T09:37:42Z"
  },
+ "0069588650861": {
+  "name": "Corn Oil",
+  "brand": "Wesson",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:14:25Z"
+ },
  "0070074534329": {
   "name": "ensure vanilla",
   "brand": "ensure",
@@ -3143,6 +3151,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T19:27:24Z"
  },
+ "0850000080881": {
+  "name": "Actual Veggies Burger",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T20:14:28Z"
+ },
  "0850001846103": {
   "name": "Beef Burger Patties",
   "brand": "Mezban",
@@ -4159,6 +4175,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T02:24:01Z"
  },
+ "3662790002632": {
+  "name": "Cocobella",
+  "brand": "Mémé Georgette",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T20:14:31Z"
+ },
  "3760029943562": {
   "name": "Crème de caramel au sel de Guérande",
   "brand": "Dame Cerise",
@@ -4222,6 +4246,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T11:07:52Z"
+ },
+ "4001724037781": {
+  "name": "Pizza Margherita",
+  "brand": "Dr. Oetker",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:14:34Z"
  },
  "4002971037203": {
   "name": "Almighurt",
@@ -4567,6 +4599,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T19:27:39Z"
  },
+ "4088700051986": {
+  "name": "Coleslaw Dressing",
+  "brand": "Colway",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T20:14:37Z"
+ },
  "4088700128206": {
   "name": "Tomato sauce",
   "brand": "Colway",
@@ -4582,6 +4622,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:08:23Z"
+ },
+ "4099100126709": {
+  "name": "Black Beans",
+  "brand": "Dakota's Pride",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:14:40Z"
  },
  "4099100216844": {
   "name": "GROUND LAMB",
@@ -4686,6 +4734,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T17:24:54Z"
+ },
+ "4311501149430": {
+  "name": "Herzstücke Crunchy Chips Smoky Paprika",
+  "brand": "Edeka",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:14:43Z"
  },
  "4311501605608": {
   "name": "Pfefferminztaler",
@@ -4807,6 +4863,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T11:25:17Z"
  },
+ "5000232253309": {
+  "name": "Skinless And Boneless Mackerel Fillets",
+  "brand": "Princes",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:14:46Z"
+ },
  "5000328333991": {
   "name": "' Snack a Jacks sizzlin barbecue",
   "brand": "",
@@ -4830,6 +4894,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T03:26:50Z"
+ },
+ "5010292954191": {
+  "name": "Fishless Fingers",
+  "brand": "Squeaky Bean",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T20:14:49Z"
  },
  "5010292967566": {
   "name": "Squeaky bean roast chicken style slices",
@@ -6367,6 +6439,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T09:38:41Z"
  },
+ "6291003012648": {
+  "name": "Oats ville",
+  "brand": "تيفاني",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T20:14:52Z"
+ },
  "6291003049224": {
   "name": "Tomato Ketchup",
   "brand": "Tiffany",
@@ -7207,6 +7287,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:25:56Z"
  },
+ "8906021120449": {
+  "name": "Aachi chicken masala",
+  "brand": "Aachi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:14:55Z"
+ },
  "8906021122245": {
   "name": "Aachi Mixed Veg.pickle",
   "brand": "Aachi",
@@ -7270,6 +7358,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:26:02Z"
+ },
+ "8906172784071": {
+  "name": "True Elements High Protein Oats Indi Masala",
+  "brand": "True Elements",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T20:14:58Z"
  },
  "8908000738270": {
   "name": "Meriba",
@@ -7415,6 +7511,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:26:08Z"
  },
+ "9300619501051": {
+  "name": "Aeroplane Lemon Flavored Jelly",
+  "brand": "Aeroplane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:15:01Z"
+ },
  "9300619571863": {
   "name": "Jelly",
   "brand": "Aeroplane",
@@ -7454,6 +7558,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:33Z"
+ },
+ "9300624610939": {
+  "name": "Kirks lemon squash",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:15:04Z"
  },
  "9300633304386": {
   "name": "Essentials Tuna in Oil",
@@ -7503,6 +7615,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T19:28:20Z"
  },
+ "9310288715338": {
+  "name": "Peckish Parmesan & herb rice crackers",
+  "brand": "Peckish",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:15:07Z"
+ },
  "9332172020595": {
   "name": "Pot Set Greek Yoghurt ('25)",
   "brand": "Barambah Organics",
@@ -7518,6 +7638,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:31:12Z"
+ },
+ "9336243002800": {
+  "name": "Hydrate Raspberry",
+  "brand": "Cocobella",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T20:15:10Z"
  },
  "9336243003036": {
   "name": "",
@@ -7702,6 +7830,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:27:58Z"
+ },
+ "9504000291143": {
+  "name": "Red Grape Fruit Drink",
+  "brand": "RANI",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T20:15:13Z"
  },
  "9556156046726": {
   "name": "Chili sauce",
