@@ -1791,6 +1791,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:03:59Z"
  },
+ "0716270075470": {
+  "name": "chocolove milk chocolate peanut butter hearts",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T03:26:47Z"
+ },
  "0721557731178": {
   "name": "Frozen Yogurt Brown Sugar Cheese",
   "brand": "Merino",
@@ -3838,6 +3846,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T08:20:53Z"
+ },
+ "5010251603535": {
+  "name": "Breaded chicken mini fillets",
+  "brand": "Morrisons",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T03:26:50Z"
  },
  "5011005056645": {
   "name": "Mediterraneo Tomato and basil Tapas crackers",
