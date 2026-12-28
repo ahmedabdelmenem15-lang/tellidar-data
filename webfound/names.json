@@ -47,6 +47,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:24:41Z"
  },
+ "0008500000070": {
+  "name": "Honey Mustard Popcorn",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:24Z"
+ },
  "0009542454159": {
   "name": "Assorted Milk Chocolate Truffles",
   "brand": "Lindt LINDOR",
@@ -270,6 +278,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:16Z"
+ },
+ "0027331000592": {
+  "name": "CHORIZO SAUSAGE",
+  "brand": "OLÉ MEXICAN FOODS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:27Z"
  },
  "0027466001143": {
   "name": "Chicken Franks With Chicken Skins",
@@ -679,6 +695,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T20:04:56Z"
  },
+ "0055300111024": {
+  "name": "Lait écrémé",
+  "brand": "Beatrice",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:30Z"
+ },
  "0057700010389": {
   "name": "avalanche ice",
   "brand": "",
@@ -694,6 +718,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T11:24:50Z"
+ },
+ "0059290470567": {
+  "name": "Table Water Crackers Cracked Pepper",
+  "brand": "Carr's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:33Z"
  },
  "0059642923451": {
   "name": "",
@@ -742,6 +774,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T12:06:59Z"
+ },
+ "0063400050112": {
+  "name": "D'Italiano 100% Whole Wheat Bread",
+  "brand": "D'Italiano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:36Z"
+ },
+ "0064420001412": {
+  "name": "Skim Milk",
+  "brand": "Sealtest",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:43:39Z"
  },
  "0069588612869": {
   "name": "Vegetable Oil",
@@ -975,6 +1023,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T04:42:12Z"
  },
+ "0073731084359": {
+  "name": "Grain Free Tortilla Style Chips Sea Salt",
+  "brand": "Mission",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:43Z"
+ },
  "0074265001072": {
   "name": "Halal marshmallows",
   "brand": "",
@@ -1062,6 +1118,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:10Z"
+ },
+ "0077567903341": {
+  "name": "Sealtest milk",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:43:46Z"
  },
  "0077901109606": {
   "name": "Labneh",
@@ -1199,6 +1263,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T09:37:45Z"
  },
+ "0091674000205": {
+  "name": "Kettle Cooked Potato Chips",
+  "brand": "Good's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:49Z"
+ },
  "0092227299107": {
   "name": "Halal Beef Hotdogs",
   "brand": "Leon’s Sausage",
@@ -1318,6 +1390,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:11:38Z"
+ },
+ "0194346375394": {
+  "name": "Valentines Brownie Bites",
+  "brand": "Walmart",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:52Z"
  },
  "0198168749982": {
   "name": "Original Beef Jerky",
@@ -1495,6 +1575,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:26Z"
  },
+ "0619567770785": {
+  "name": "Premium Potato Chips",
+  "brand": "LITYS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:43:55Z"
+ },
  "0620514007717": {
   "name": "Punjabi Chana",
   "brand": "National",
@@ -1502,6 +1590,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:03:13Z"
+ },
+ "0622201128692": {
+  "name": "Mango Flavored Artificial Drink Powder",
+  "brand": "Tang",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:43:59Z"
  },
  "0624967008130": {
   "name": "Chicken Gyro Slices",
@@ -1590,6 +1686,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T20:05:40Z"
+ },
+ "0627987468847": {
+  "name": "Sparkling Kefir",
+  "brand": "Kirks",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:02Z"
  },
  "0628235196079": {
   "name": "Gummy Rush Cola Bottles Gummy’s",
@@ -1814,6 +1918,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T11:24:53Z"
+ },
+ "0677210090727": {
+  "name": "Organic Grain Free Granola",
+  "brand": "Inno Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:05Z"
  },
  "0679262041979": {
   "name": "Halal Dumplings - Lamb",
@@ -2062,6 +2174,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:12:06Z"
+ },
+ "0745178578592": {
+  "name": "Baked Calabaza Chips",
+  "brand": "Lifestyle Gourmet",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:44:08Z"
  },
  "0746241092144": {
   "name": "Pastirma",
@@ -2439,6 +2559,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T04:22:28Z"
  },
+ "0799771150013": {
+  "name": "Cream of Wheat Farina",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:18Z"
+ },
  "0801541050505": {
   "name": "ORGANIC INDIA TULSI ORIGINAL",
   "brand": "Organic india",
@@ -2478,6 +2606,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T18:03:25Z"
+ },
+ "0810006871654": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:22Z"
  },
  "0810037670738": {
   "name": "Roasted Chicken Ramen",
@@ -2638,6 +2774,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:12Z"
+ },
+ "0810975020886": {
+  "name": "Chocolates Valor",
+  "brand": "Valor",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:26Z"
  },
  "0812664009158": {
   "name": "Tamarind concentrate paste",
@@ -2822,6 +2966,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:11:26Z"
+ },
+ "0850020260362": {
+  "name": "The Actual Truffle Burger",
+  "brand": "Actual Veggies",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:29Z"
  },
  "0850020846030": {
   "name": "Fusilli Pasta",
@@ -3095,6 +3247,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T09:37:59Z"
  },
+ "0854442007253": {
+  "name": "100% Grass-Fed Milk Extra Cream Top Certified Regenerative",
+  "brand": "Alexandre Family Farm",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:33Z"
+ },
+ "0854442007458": {
+  "name": "Lowfat Milk",
+  "brand": "Alexandre Family Farm",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:36Z"
+ },
  "0854444003482": {
   "name": "A2/A2 100% Grass-fed Regenerative Organic Probiotic Kefir",
   "brand": "Alexandre Family Farms",
@@ -3198,6 +3366,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:29:48Z"
+ },
+ "0858788004471": {
+  "name": "Hazelnut Milk Chocolate 55% With Alexandre Family Farm A2/A2 Milk",
+  "brand": "Dick Taylor",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:39Z"
  },
  "0859581006532": {
   "name": "dove nourishing body care",
@@ -3447,6 +3623,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T02:23:58Z"
  },
+ "0944029303776": {
+  "name": "Aachi lime pikle",
+  "brand": "Aachi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:44:42Z"
+ },
  "12970439": {
   "name": "Vimto",
   "brand": "Vimto",
@@ -3471,6 +3655,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:41Z"
  },
+ "20225568": {
+  "name": "",
+  "brand": "Primadonna",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:44:45Z"
+ },
  "20342104": {
   "name": "",
   "brand": "",
@@ -3487,6 +3679,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-15T22:50:44Z"
  },
+ "26239590": {
+  "name": "worcestershire sauce",
+  "brand": "colway",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:44:49Z"
+ },
  "2740958537675": {
   "name": "شامبو",
   "brand": "",
@@ -3494,6 +3694,14 @@
   "in_obf": true,
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:01Z"
+ },
+ "2859191004810": {
+  "name": "Chocolate Chip Cookie",
+  "brand": "KiZE",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:44:52Z"
  },
  "3000000000328": {
   "name": "Kitcorsu",
@@ -3631,6 +3839,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T09:38:07Z"
  },
+ "3426560404206": {
+  "name": "Cavendish Farms French Fries",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:44:55Z"
+ },
  "3564884027715": {
   "name": "Café moulu saveur Noisette",
   "brand": "LE TEMPS DES CERISES",
@@ -3702,6 +3918,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-19T12:03:42Z"
+ },
+ "4000251007649": {
+  "name": "Alaska Seelachs Filet",
+  "brand": "Fisch, Paulus",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:44:58Z"
  },
  "4001518117170": {
   "name": "duo Keks Kakao",
@@ -4031,6 +4255,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:04Z"
  },
+ "4088700128206": {
+  "name": "Tomato sauce",
+  "brand": "Colway",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:01Z"
+ },
  "4099100044478": {
   "name": "Blueberry Vanilla Goat Cheese",
   "brand": "Aldi",
@@ -4118,6 +4350,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T07:35:26Z"
+ },
+ "4305615664149": {
+  "name": "Reisflocken",
+  "brand": "Rossmann, ener Bio",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:45:04Z"
  },
  "4311501792414": {
   "name": "Junger Gouda",
@@ -4239,6 +4479,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:25:20Z"
  },
+ "5000354405402": {
+  "name": "Peckish rice crackers tangy barbecue",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:08Z"
+ },
  "5010251603535": {
   "name": "Breaded chicken mini fillets",
   "brand": "Morrisons",
@@ -4295,6 +4543,30 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T21:07:43Z"
  },
+ "5012389000903": {
+  "name": "Encona West Indian Hot Pepper Sauce",
+  "brand": "Encona",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:11Z"
+ },
+ "5012389001146": {
+  "name": "EnconaJamaican Style Jerk BBQ Sauce",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:14Z"
+ },
+ "5012389670434": {
+  "name": "Sauce Encona Barbecue Au Piment",
+  "brand": "Encona",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:45:17Z"
+ },
  "5012389674180": {
   "name": "Encona",
   "brand": "",
@@ -4302,6 +4574,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:30:17Z"
+ },
+ "5014272108055": {
+  "name": "Vogel's bread sunflowers, chia& pumpkin",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:20Z"
  },
  "5016805003158": {
   "name": "Veetee Dine In Basmati Rice",
@@ -4351,6 +4631,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:30:26Z"
  },
+ "5056053305260": {
+  "name": "Tofu mince",
+  "brand": "Linda mccartney's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:23Z"
+ },
  "5056053306922": {
   "name": "Vegetarian chorizo cocktail sausages",
   "brand": "Linda McCartney's",
@@ -4374,6 +4662,38 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T18:10:17Z"
+ },
+ "5060072990024": {
+  "name": "CHAMP Mashed Potato with Spring Onion Steam Cooked for Flavour",
+  "brand": "MASH DIRECT",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:27Z"
+ },
+ "5060072990369": {
+  "name": "Potato, Cheese and Onion Croquettes",
+  "brand": "Mash Direct",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-28T13:45:30Z"
+ },
+ "5060072990512": {
+  "name": "Mashed Potato",
+  "brand": "Mash Direct",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:33Z"
+ },
+ "5060072990543": {
+  "name": "Carrot & Parsnip",
+  "brand": "Mash Direct",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-28T13:45:36Z"
  },
  "5060072995470": {
   "name": "Potatoe croquettes",
