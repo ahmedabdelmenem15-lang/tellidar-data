@@ -8095,6 +8095,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T21:07:48Z"
  },
+ "5300651617707": {
+  "name": "COLES CHEESE & BACON ROLLS 4pk SC",
+  "brand": "coles BAKERY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:19:59Z"
+ },
  "53032041": {
   "name": "Reddi Wip",
   "brand": "",
@@ -8151,6 +8159,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:24Z"
  },
+ "5391511420537": {
+  "name": "Cottage Pie",
+  "brand": "Cully & Sully",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:02Z"
+ },
+ "5391511421701": {
+  "name": "Warming Beef Broth",
+  "brand": "Cully & Sully",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:05Z"
+ },
  "5391511421800": {
   "name": "Onion Soup with Butter and Red Wine",
   "brand": "Cully & Sully",
@@ -8158,6 +8182,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:26:03Z"
+ },
+ "5391511421848": {
+  "name": "British Chicken Broth",
+  "brand": "Cully & Sully",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:08Z"
+ },
+ "5391511421862": {
+  "name": "Beef Bone Broth",
+  "brand": "Cully & Sully",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:11Z"
  },
  "5391511422012": {
   "name": "Brilliant Butternut Risotto",
@@ -8326,6 +8366,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:32Z"
+ },
+ "5410438042971": {
+  "name": "Yazoo",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:14Z"
  },
  "5410438043039": {
   "name": "Yazoo",
@@ -8598,6 +8646,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T17:26:02Z"
+ },
+ "6009218465858": {
+  "name": "Fruit & nut muesli - PicknPay - PicknPay - PicknPay - PicknPay",
+  "brand": "Pick n Pay",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:17Z"
+ },
+ "6009219504815": {
+  "name": "Green tea",
+  "brand": "Pick n Pay",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:20:20Z"
  },
  "6009242002807": {
   "name": "chicken frikkadel picknpay",
@@ -9735,6 +9799,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:07Z"
  },
+ "67537938": {
+  "name": "Northern Catch - Breaded Whiting",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:23Z"
+ },
  "6877260006332": {
   "name": "Love Beets Organic Beet Juice",
   "brand": "",
@@ -9806,6 +9878,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:45Z"
+ },
+ "7031020542266": {
+  "name": "Grønnsaksgryte",
+  "brand": "Noka",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:26Z"
  },
  "7031020552265": {
   "name": "",
@@ -9895,6 +9975,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T08:34:50Z"
  },
+ "7320880010016": {
+  "name": "Glutenfritt mel",
+  "brand": "orkla-health-as",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:20:29Z"
+ },
  "7350021420268": {
   "name": "White tiger",
   "brand": "",
@@ -9950,6 +10038,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:26:17Z"
+ },
+ "7611690302003": {
+  "name": "Huile de colza suisse",
+  "brand": "Sabo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:20:31Z"
  },
  "7613031443000": {
   "name": "Nescafé",
@@ -10045,7 +10141,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-22T19:28:56Z"
+  "checked_at": "2026-12-29T20:20:34Z"
  },
  "7804610850788": {
   "name": "Lollo Bionda",
@@ -10158,6 +10254,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T21:08:08Z"
+ },
+ "8005110518003": {
+  "name": "Sugo con peperoncino",
+  "brand": "Mutti",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:20:37Z"
  },
  "8008714006327": {
   "name": "Amica",
@@ -10333,7 +10437,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-22T20:19:13Z"
+  "checked_at": "2026-12-29T20:20:40Z"
  },
  "8423453905630": {
   "name": "DOUBLE SEVEN - ENERGY DRINK",
@@ -10509,7 +10613,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-22T19:28:59Z"
+  "checked_at": "2026-12-29T20:20:43Z"
  },
  "8713576236231": {
   "name": "",
@@ -10589,7 +10693,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-22T19:29:02Z"
+  "checked_at": "2026-12-29T20:20:46Z"
  },
  "8851123229494": {
   "name": "Shark Stimulation",
@@ -10807,6 +10911,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T11:26:26Z"
  },
+ "8904067709321": {
+  "name": "jabsons chikki til gud",
+  "brand": "Jabsons",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:20:49Z"
+ },
  "8904067709482": {
   "name": "Jabsons cocktail Nuts",
   "brand": "",
@@ -10982,6 +11094,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T18:18:08Z"
+ },
+ "8906001054306": {
+  "name": "Mother's Recipe Chana Masala papad",
+  "brand": "Mother's Recipe",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:52Z"
  },
  "8906001054580": {
   "name": "Mixed Pickle",
@@ -11215,6 +11335,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T13:42:10Z"
  },
+ "8906133100803": {
+  "name": "",
+  "brand": "Karachi Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:55Z"
+ },
  "8906133312305": {
   "name": "butter shortbread biscuit",
   "brand": "Karachi Bakery",
@@ -11222,6 +11350,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:27:16Z"
+ },
+ "8906161390023": {
+  "name": "Aloo Bhujia",
+  "brand": "Let's Try",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:20:59Z"
  },
  "8906161391105": {
   "name": "Cheese Balls",
@@ -11238,6 +11374,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T18:18:20Z"
+ },
+ "8906161394670": {
+  "name": "Aaloo bhujia",
+  "brand": "Let's try",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:02Z"
  },
  "8906172783227": {
   "name": "Brazil nuts",
@@ -11375,6 +11519,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:22:00Z"
  },
+ "8908010900063": {
+  "name": "Peanut Butter All Natural Creamy Unsweetened",
+  "brand": "Pintola",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:05Z"
+ },
  "8935239904145": {
   "name": "Prawn hargow",
   "brand": "Mr Chen's",
@@ -11422,6 +11574,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T10:12:03Z"
+ },
+ "8997001270469": {
+  "name": "vitalife c-500mg 30s",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:08Z"
  },
  "9000159161639": {
   "name": "Riffels Sour Cream",
@@ -11487,6 +11647,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T19:17:00Z"
  },
+ "9120007367249": {
+  "name": "Burgenland 2015",
+  "brand": "Heinrich",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:11Z"
+ },
  "9120074820234": {
   "name": "Ginger kombucha",
   "brand": "Roy",
@@ -11543,6 +11711,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T12:22:15Z"
  },
+ "9300614000832": {
+  "name": "Cottees Lemon Crush Cordial. Fugar Free",
+  "brand": "Cottee's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:14Z"
+ },
+ "9300614001259": {
+  "name": "COTT CORD APL&RASP Z/SUG 1L",
+  "brand": "Cottee's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:17Z"
+ },
  "9300614001303": {
   "name": "COOLA Lime Flavour Cordial",
   "brand": "Cottee's",
@@ -11550,6 +11734,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:22:18Z"
+ },
+ "9300614001358": {
+  "name": "COOLA LIME FLAVOUR CORDIAL",
+  "brand": "Cottee's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:20Z"
  },
  "9300614001396": {
   "name": "LEMON CRUSH FLAVOUR",
@@ -11799,6 +11991,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:22:34Z"
  },
+ "9310053106989": {
+  "name": "Perfect Mexican Style Grated Cheese",
+  "brand": "Perfect Italiano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:23Z"
+ },
  "9310053108082": {
   "name": "",
   "brand": "",
@@ -11838,6 +12038,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T12:22:43Z"
+ },
+ "9310061124876": {
+  "name": "Sea salt",
+  "brand": "McKenzie's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:26Z"
  },
  "9310061126399": {
   "name": "Chickpeas",
@@ -11991,6 +12199,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T15:29:02Z"
  },
+ "9310653103319": {
+  "name": "Organic Yogurt Blackberry & Raspberry",
+  "brand": "Gippsland Dairy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T20:21:29Z"
+ },
  "9310653105412": {
   "name": "Gippsland Mango & Blood Orange Yogurt",
   "brand": "GIPPSLAND DAIRY",
@@ -12007,6 +12223,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T18:18:52Z"
  },
+ "9310653105771": {
+  "name": "Strawberries & Cream Twist Yogurt",
+  "brand": "Gippsland Dairy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:32Z"
+ },
  "9310653107140": {
   "name": "Beechworth Honey Yoghurt",
   "brand": "Gippsland Dairy",
@@ -12022,6 +12246,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T18:18:58Z"
+ },
+ "9311485004133": {
+  "name": "Chipotle sauce",
+  "brand": "Beerenberg",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:35Z"
  },
  "9311485501304": {
   "name": "Corn relish",
@@ -12047,6 +12279,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T18:19:07Z"
  },
+ "9315090200881": {
+  "name": "Freedom Foods Extra Milky Soy Milk 12X1L",
+  "brand": "Freedom Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:38Z"
+ },
+ "9315090300109": {
+  "name": "Freedom foods",
+  "brand": "Messy Monkeys",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:41Z"
+ },
  "9317444000215": {
   "name": "Spinach Sauce",
   "brand": "Yumi's",
@@ -12063,6 +12311,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T18:19:13Z"
  },
+ "9317444003742": {
+  "name": "Yumi’s red capsicum pesto dip",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:44Z"
+ },
  "9319946006788": {
   "name": "Butter Chicken",
   "brand": "Strength Meals Co",
@@ -12070,6 +12326,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T18:19:16Z"
+ },
+ "9319946006894": {
+  "name": "Chicken Laksa",
+  "brand": "Strength Meals Co",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:46Z"
  },
  "9319946008140": {
   "name": "Beef Lasagne",
@@ -12198,6 +12462,30 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T23:21:05Z"
+ },
+ "9336243003944": {
+  "name": "Protein Milk Smoothie",
+  "brand": "ROKEBY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:49Z"
+ },
+ "9336243004378": {
+  "name": "Rokeby Dutch Chocolate",
+  "brand": "Rokeby",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:52Z"
+ },
+ "9336243004675": {
+  "name": "Banana Snack",
+  "brand": "ROKEBY Protein",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T20:21:55Z"
  },
  "9336243008901": {
   "name": "Cocobella Protein Strawberry",
