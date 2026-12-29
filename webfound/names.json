@@ -159,6 +159,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:33:26Z"
  },
+ "0012000110559": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:26:44Z"
+ },
  "0012000110931": {
   "name": "",
   "brand": "",
@@ -342,6 +350,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T09:28:59Z"
+ },
+ "0021333601078": {
+  "name": "Blueberry Pre-Sliced Bagels, Blueberry",
+  "brand": "Fareway",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:26:47Z"
  },
  "0022000011251": {
   "name": "Mints, Wint O Green",
@@ -1927,6 +1943,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:02:36Z"
  },
+ "0089087120139": {
+  "name": "Dg spicy jamaican ginger beer",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:26:51Z"
+ },
  "0089686043433": {
   "name": "Indomie Mi Goreng Rasa Ayam Geprek",
   "brand": "indomie",
@@ -2983,6 +3007,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T18:03:00Z"
  },
+ "0687910001824": {
+  "name": "Joybursts Energy Drink",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:26:54Z"
+ },
  "0687910002678": {
   "name": "Joyburst",
   "brand": "",
@@ -3814,6 +3846,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:24:56Z"
+ },
+ "0810165015913": {
+  "name": "Organic Sour Littles Soft Chewy Candy",
+  "brand": "YumEarth",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:26:56Z"
  },
  "0810165018365": {
   "name": "Organic Gummy Hearts",
@@ -5143,6 +5183,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T10:28:00Z"
  },
+ "1696735630354": {
+  "name": "Reddi wip",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:26:59Z"
+ },
  "2000000151726": {
   "name": "Farmley Trail Mix",
   "brand": "",
@@ -5511,6 +5559,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T12:17:00Z"
  },
+ "3859052630133": {
+  "name": "Vanilla Cinnamon",
+  "brand": "Cocojune",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:27:02Z"
+ },
  "39151551": {
   "name": "Almond Butter",
   "brand": "Barney Butter",
@@ -5670,6 +5726,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-23T05:26:08Z"
+ },
+ "4018862145803": {
+  "name": "Sweet Potatoe Chips",
+  "brand": "Clancys",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:27:05Z"
  },
  "4024297013945": {
   "name": "Naturata Tomatenmark 2-fach Konzentriert Tube",
@@ -5831,6 +5895,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-23T03:22:19Z"
  },
+ "4061458014724": {
+  "name": "Eiweibreiches toastbrötchen",
+  "brand": "Mühlengold",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:27:08Z"
+ },
  "4061458045315": {
   "name": "ALDI ALL SEASONS Tk- PILZE Pilzmischung",
   "brand": "Aldi, All Seasons, ALDI ALL SEASONS Tk- PILZE",
@@ -5887,6 +5959,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-22T23:09:55Z"
  },
+ "4061462765919": {
+  "name": "Limoncello",
+  "brand": "The dessert menu",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:11Z"
+ },
  "4061462999055": {
   "name": "Vitamin B Shot with Mixed Berries",
   "brand": "Vitalife",
@@ -5910,6 +5990,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T10:28:14Z"
+ },
+ "4061463733931": {
+  "name": "Apple Tart",
+  "brand": "Aldi The Dessert Menu",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:14Z"
  },
  "4061463781949": {
   "name": "Meeresfrüchte-Mischung",
@@ -6031,6 +6119,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T10:28:20Z"
  },
+ "4088600264523": {
+  "name": "Duneen Blackberry and Blackcurrant Yogurt",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:17Z"
+ },
  "4088600265254": {
   "name": "Natural 0% fat",
   "brand": "Duneen",
@@ -6102,6 +6198,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T09:29:55Z"
+ },
+ "4088700266410": {
+  "name": "Vintage Cheese",
+  "brand": "Westacre Dairy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:20Z"
  },
  "4099100027723": {
   "name": "LiveGfree",
@@ -6383,6 +6487,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-16T20:10:07Z"
  },
+ "4800092110016": {
+  "name": "Rebisco Cream",
+  "brand": "Rebisco",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:23Z"
+ },
  "4807770273100": {
   "name": "Lucky Me Jjamppong 55g",
   "brand": "Lucky Me!",
@@ -6487,6 +6599,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T06:54:50Z"
  },
+ "5000326011105": {
+  "name": "12 large free range eggs",
+  "brand": "The Happy Egg Co.",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:26Z"
+ },
  "5000326011990": {
   "name": "Vitality eggs",
   "brand": "The Happy Egg Co.",
@@ -6534,6 +6654,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:21:28Z"
+ },
+ "5010092292547": {
+  "name": "Kingsmill 6pk Crumpets",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:27:29Z"
  },
  "5010092832316": {
   "name": "Kingsmill Pancake",
@@ -6606,6 +6734,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:16Z"
+ },
+ "5011040022360": {
+  "name": "Odlums SR Flour 500G",
+  "brand": "Odlums",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:32Z"
  },
  "5011040028010": {
   "name": "Porridge Oats",
@@ -6830,6 +6966,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T22:16:59Z"
+ },
+ "5051007083942": {
+  "name": "Pitted  black olives in brine",
+  "brand": "The Grower's Harvest",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:35Z"
  },
  "5051007083959": {
   "name": "Pitted green olives in brine",
@@ -7335,6 +7479,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T09:30:27Z"
  },
+ "5397199004373": {
+  "name": "Straight Chips",
+  "brand": "Green Isle",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:38Z"
+ },
  "5397199004564": {
   "name": "Potato Croquettes",
   "brand": "Green Isle",
@@ -7358,6 +7510,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-25T06:27:04Z"
+ },
+ "5410438037793": {
+  "name": "Yazoo",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:27:41Z"
  },
  "5410438037977": {
   "name": "Yazoo Strawberry",
@@ -7503,6 +7663,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-24T01:44:00Z"
  },
+ "56567595": {
+  "name": "Garden Veggie Straws Zesty Ranch",
+  "brand": "Sensible Portions",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:27:44Z"
+ },
  "5711953022883": {
   "name": "جبنة فيتا بوك",
   "brand": "جبنا فيتا",
@@ -7534,6 +7702,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-27T22:08:42Z"
+ },
+ "5900864780733": {
+  "name": "FREEEAT GLUTENFREI",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:27:49Z"
  },
  "59080039": {
   "name": "Hydrating Light Moisturiser",
@@ -7590,6 +7766,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T09:30:32Z"
+ },
+ "6001007678876": {
+  "name": "Blueberries",
+  "brand": "Pick n Pay",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:27:58Z"
  },
  "6001299033674": {
   "name": "Choc Chip Double Cream Yoghurt",
@@ -9191,6 +9375,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T07:35:55Z"
  },
+ "8410050021009": {
+  "name": "El Castillo Leche Entera 1L",
+  "brand": "LACTALIS PULEVA S.L.U.",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:03Z"
+ },
  "8410109122442": {
   "name": "Chocolates Valor",
   "brand": "",
@@ -9679,6 +9871,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T13:42:00Z"
  },
+ "8901595862818": {
+  "name": "Dark Soy sauce",
+  "brand": "Ching's Secret",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:28:06Z"
+ },
  "8901595972111": {
   "name": "8901595972111",
   "brand": "Ching's Secret",
@@ -9815,6 +10015,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:26:37Z"
  },
+ "8904327600832": {
+  "name": "Chocolate Peanut Butter Smooth",
+  "brand": "MYFITNESS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:28:10Z"
+ },
  "8904327600924": {
   "name": "Myfitness Peanut Butter",
   "brand": "Myfitness",
@@ -9822,6 +10030,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:26:40Z"
+ },
+ "8904327600931": {
+  "name": "Myfitness Chocolate peanut butter",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:17Z"
  },
  "8904482000003": {
   "name": "Hamdard Roohafza",
@@ -9951,6 +10167,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:26:58Z"
  },
+ "8906074820532": {
+  "name": "Karachi bakery",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:24Z"
+ },
  "8906074821454": {
   "name": "Date Biscuits",
   "brand": "Karachi Bakery",
@@ -10031,6 +10255,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T23:20:27Z"
  },
+ "8906120100373": {
+  "name": "Farmley Broken Walnuts",
+  "brand": "Farmley",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:28:33Z"
+ },
  "8906120100823": {
   "name": "Farmley Cream & Onion Makhana",
   "brand": "Farmley",
@@ -10078,6 +10310,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T20:14:58Z"
+ },
+ "8907316005281": {
+  "name": "Mother's Recipe Tamarind date chutney",
+  "brand": "Mother's Recipe",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T15:28:36Z"
  },
  "8907316006172": {
   "name": "Mother's Recipe Panipuri Mix Paste",
@@ -10575,6 +10815,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:22:37Z"
  },
+ "9310053108167": {
+  "name": "Lactose Free Perfect Bakes 3 Cheeses",
+  "brand": "Perfect Italiano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:39Z"
+ },
  "9310061122797": {
   "name": "McKenzies Pink Rock Salt",
   "brand": "Mckenzie's",
@@ -10606,6 +10854,38 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:22:48Z"
+ },
+ "9310162861410": {
+  "name": "Sunbeam Flaked Almonds",
+  "brand": "Sunbeam",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:42Z"
+ },
+ "9310213562273": {
+  "name": "Crumbed Nuggets Crumbed",
+  "brand": "Steggles",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:45Z"
+ },
+ "9310213563508": {
+  "name": "Steggles Crumbed Chicken Breast Fingers (400g)",
+  "brand": "Steggles",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:48Z"
+ },
+ "9310213564246": {
+  "name": "Chicken Schnitzel",
+  "brand": "Steggles",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:51Z"
  },
  "9310288712504": {
   "name": "Tangy bbq",
@@ -10654,6 +10934,46 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T23:20:59Z"
+ },
+ "9310354180008": {
+  "name": "Natural Yoghurt",
+  "brand": "Jalna",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:53Z"
+ },
+ "9310645241371": {
+  "name": "COLES BAKERY WHITE FLATBREAD PB 6PK",
+  "brand": "COLES BAKERY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:56Z"
+ },
+ "9310645393544": {
+  "name": "Coles Bakery pancakes 5pk",
+  "brand": "Coles",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:28:59Z"
+ },
+ "9310653102657": {
+  "name": "Gippsland Mango YGT",
+  "brand": "Gippsland Dairy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:29:02Z"
+ },
+ "9310653105412": {
+  "name": "Gippsland Mango & Blood Orange Yogurt",
+  "brand": "GIPPSLAND DAIRY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T15:29:05Z"
  },
  "9332172020595": {
   "name": "Pot Set Greek Yoghurt ('25)",
