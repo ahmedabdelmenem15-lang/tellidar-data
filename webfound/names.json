@@ -12919,6 +12919,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T21:20:50Z"
  },
+ "9361769000689": {
+  "name": "SLOW COOKED BEEF LASAGNE",
+  "brand": "STRENGTH MEALS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T22:12:57Z"
+ },
  "9400550646276": {
   "name": "Pascall Family Pack Sweets Fruit Bursts",
   "brand": "Pascall",
@@ -12926,6 +12934,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:31:18Z"
+ },
+ "9414911197505": {
+  "name": "Parmesan",
+  "brand": "Perfect Italiano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T22:13:00Z"
  },
  "9414987011040": {
   "name": "Vogels Dark Rye",
@@ -12959,6 +12975,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T11:08:11Z"
  },
+ "9415142001739": {
+  "name": "Burgen",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T22:13:03Z"
+ },
  "9415421021724": {
   "name": "Hellers Protein Roast Chicken Sausage",
   "brand": "Hellers",
@@ -12966,6 +12990,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:44Z"
+ },
+ "9421008322504": {
+  "name": "Beef Chill Con Carne",
+  "brand": "Strength Meals",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T22:13:06Z"
  },
  "9421021170397": {
   "name": "Crunchy honey clusters",
@@ -12999,6 +13031,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:27:58Z"
  },
+ "9421905854917": {
+  "name": "Pistachio Spread",
+  "brand": "Fix & Fogg",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T22:13:10Z"
+ },
+ "9501101824966": {
+  "name": "",
+  "brand": "بلدنا",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T22:13:13Z"
+ },
  "9504000291143": {
   "name": "Red Grape Fruit Drink",
   "brand": "RANI",
@@ -13006,6 +13054,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T20:15:13Z"
+ },
+ "95517308": {
+  "name": "ALMOND BUTTER",
+  "brand": "Fix & Fogg",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T22:13:16Z"
  },
  "9556156046726": {
   "name": "Chili sauce",
