@@ -6503,6 +6503,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T09:30:10Z"
  },
+ "5034467001176": {
+  "name": "Tofoo Chunkies",
+  "brand": "The Tofoo Co.",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:25:46Z"
+ },
+ "5034467001435": {
+  "name": "Silken",
+  "brand": "The Tofoo Co.",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:25:49Z"
+ },
  "5034467002548": {
   "name": "Thai Burgers",
   "brand": "The Tofoo Co., Tofoo",
@@ -6598,6 +6614,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T06:55:01Z"
+ },
+ "5060002044094": {
+  "name": "Booja-Booja",
+  "brand": "Deeply Chocolate",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:25:52Z"
  },
  "5060054131353": {
   "name": "",
@@ -6743,6 +6767,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T11:25:31Z"
  },
+ "5060280600135": {
+  "name": "Nudie Snacks Original",
+  "brand": "Nudie",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:25:55Z"
+ },
  "5060406081619": {
   "name": "Oat Mylk",
   "brand": "Minor Figures",
@@ -6799,6 +6831,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T09:38:27Z"
  },
+ "5099839696930": {
+  "name": "The Happy Pear Blissful Burgers",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:25:58Z"
+ },
  "5111040101116": {
   "name": "غاني جودة فانيلا",
   "brand": "",
@@ -6847,6 +6887,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T21:07:48Z"
  },
+ "53032041": {
+  "name": "Reddi Wip",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:00Z"
+ },
  "5310267001845": {
   "name": "Salakis Traditional",
   "brand": "Président",
@@ -6887,6 +6935,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:24Z"
  },
+ "5391511421800": {
+  "name": "Onion Soup with Butter and Red Wine",
+  "brand": "Cully & Sully",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:03Z"
+ },
  "5391511422012": {
   "name": "Brilliant Butternut Risotto",
   "brand": "Cully & Sully",
@@ -6902,6 +6958,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:27Z"
+ },
+ "5391527072409": {
+  "name": "Oven chips",
+  "brand": "Green Isle",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:06Z"
  },
  "5397199000283": {
   "name": "BROCCOLI FLORETS",
@@ -6966,6 +7030,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:34Z"
+ },
+ "5410438043053": {
+  "name": "Yazoo",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:09Z"
  },
  "5410438043756": {
   "name": "Yazoo",
@@ -7143,6 +7215,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T05:34:43Z"
  },
+ "6001000008106": {
+  "name": "Vanilla Chai",
+  "brand": "Pick n Pay",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:26:12Z"
+ },
  "6001007271282": {
   "name": "Cheese Griller",
   "brand": "Pick n Pay",
@@ -7166,6 +7246,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-22T22:15:50Z"
+ },
+ "6009242002807": {
+  "name": "chicken frikkadel picknpay",
+  "brand": "Pick n Pay",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:14Z"
  },
  "6059886000035": {
   "name": "Sapporo Ichiban",
@@ -8471,6 +8559,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T04:28:01Z"
  },
+ "7610900289073": {
+  "name": "Onken natural",
+  "brand": "Onken",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:17Z"
+ },
  "7613031443000": {
   "name": "Nescafé",
   "brand": "Nestlé, Nescafé",
@@ -8598,6 +8694,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T15:22:08Z"
+ },
+ "7891515604318": {
+  "name": "دجاج بروستد هلابينو",
+  "brand": "ساديا",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:20Z"
  },
  "7896423423822": {
   "name": "Snickers",
@@ -9055,6 +9159,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T22:09:09Z"
  },
+ "8850367990733": {
+  "name": "Mae Ploy Longans In Syrup",
+  "brand": "Mae Ploy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:23Z"
+ },
  "8850393919968": {
   "name": "Betagen low fat formula",
   "brand": "Betagen, บีทาเก้น",
@@ -9223,6 +9335,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T09:30:55Z"
  },
+ "8904067702599": {
+  "name": "Jabsons Peanuts Black Pepper",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:26:26Z"
+ },
+ "8904067709482": {
+  "name": "Jabsons cocktail Nuts",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:26:29Z"
+ },
  "8904109471490": {
   "name": "Chyawanprash",
   "brand": "Patanjali",
@@ -9247,6 +9375,38 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T09:30:58Z"
  },
+ "8904320075439": {
+  "name": "Peanut Butter Creamy",
+  "brand": "DiSano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:26:31Z"
+ },
+ "8904327600320": {
+  "name": "Peanut Butter",
+  "brand": "MYFITNESS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:34Z"
+ },
+ "8904327600412": {
+  "name": "Smooth Peanut Butter",
+  "brand": "MyFitness",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:37Z"
+ },
+ "8904327600924": {
+  "name": "Myfitness Peanut Butter",
+  "brand": "Myfitness",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:40Z"
+ },
  "8904482000003": {
   "name": "Hamdard Roohafza",
   "brand": "Hamdard",
@@ -9254,6 +9414,38 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:25:56Z"
+ },
+ "8906001050667": {
+  "name": "Mother's recipe Mango pickle",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:26:43Z"
+ },
+ "8906001051145": {
+  "name": "mother's recipe Gujarati chhundo pickle 300gm",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:46Z"
+ },
+ "8906001054580": {
+  "name": "Mixed Pickle",
+  "brand": "Mother's Recipe",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:26:49Z"
+ },
+ "8906001056393": {
+  "name": "Pulpa mango",
+  "brand": "Mother's Recipe",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:52Z"
  },
  "8906021120272": {
   "name": "Aachi Biryani Masala",
@@ -9311,6 +9503,38 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:27:40Z"
  },
+ "8906037624658": {
+  "name": "كريم ماما افريكا للرضع",
+  "brand": "ماما افريكا",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:55Z"
+ },
+ "8906065034665": {
+  "name": "Chocolate Chip Cake",
+  "brand": "Karachi Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:26:58Z"
+ },
+ "8906074821454": {
+  "name": "Date Biscuits",
+  "brand": "Karachi Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:27:01Z"
+ },
+ "8906074821485": {
+  "name": "Premium Cashew Butterscotch Butter Biscuit",
+  "brand": "Karachi Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:04Z"
+ },
  "8906080600258": {
   "name": "Paper Boat",
   "brand": "",
@@ -9326,6 +9550,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T19:28:14Z"
+ },
+ "8906081123206": {
+  "name": "Dried Strawberry",
+  "brand": "Happilo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:27:07Z"
+ },
+ "8906081123725": {
+  "name": "Premium Dryfruit Collection",
+  "brand": "Happilo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:27:10Z"
  },
  "8906112660182": {
   "name": "Whole oatmeal",
@@ -9359,6 +9599,30 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T23:20:27Z"
  },
+ "8906120100823": {
+  "name": "Farmley Cream & Onion Makhana",
+  "brand": "Farmley",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:13Z"
+ },
+ "8906133312305": {
+  "name": "butter shortbread biscuit",
+  "brand": "Karachi Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:16Z"
+ },
+ "8906161391105": {
+  "name": "Cheese Balls",
+  "brand": "Let's Try",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:19Z"
+ },
  "8906172783227": {
   "name": "Brazil nuts",
   "brand": "True Elements",
@@ -9375,6 +9639,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T20:14:58Z"
  },
+ "8907316010902": {
+  "name": "Mother's recipe Mango pickle",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:27:22Z"
+ },
  "8908000738270": {
   "name": "Meriba",
   "brand": "Meriba",
@@ -9382,6 +9654,54 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-19T12:03:48Z"
+ },
+ "8908003113913": {
+  "name": "Peanut Butter",
+  "brand": "Myfitness",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T11:27:25Z"
+ },
+ "8908003115191": {
+  "name": "Osmania Biscuits",
+  "brand": "Karachi Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:28Z"
+ },
+ "8908004010556": {
+  "name": "Chand biscuits",
+  "brand": "Karachi bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:31Z"
+ },
+ "8908009059178": {
+  "name": "",
+  "brand": "",
+  "in_off": false,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:33Z"
+ },
+ "8908009059208": {
+  "name": "Zero Maida Bombay Pav",
+  "brand": "The Health Factory",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:36Z"
+ },
+ "8908009059628": {
+  "name": "Zero Maida Cake",
+  "brand": "The Health Factory",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T11:27:39Z"
  },
  "8935311140799": {
   "name": "Rice noodles",
