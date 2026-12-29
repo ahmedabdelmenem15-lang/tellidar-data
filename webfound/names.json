@@ -10407,6 +10407,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T12:21:49Z"
  },
+ "8901207001888": {
+  "name": "Dabur Honitus",
+  "brand": "Dabur",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:17:49Z"
+ },
  "8901207047473": {
   "name": "Dabur Honey",
   "brand": "Dabur",
@@ -10470,6 +10478,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T08:35:06Z"
+ },
+ "8904067702490": {
+  "name": "Jabsons Hing Jeera CHANA",
+  "brand": "Jabsons",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:17:52Z"
  },
  "8904067702551": {
   "name": "Roasted Peanuts",
@@ -10535,6 +10551,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T09:30:58Z"
  },
+ "8904320007034": {
+  "name": "honey",
+  "brand": "DiSano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:17:55Z"
+ },
+ "8904320007041": {
+  "name": "DiSano Honey",
+  "brand": "DiSano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:17:58Z"
+ },
  "8904320007768": {
   "name": "Elbow Pasta",
   "brand": "Disano",
@@ -10591,6 +10623,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T15:28:17Z"
  },
+ "8904327600948": {
+  "name": "MYFITNESS Chocolate Peanut Butter Crunchy",
+  "brand": "MYFITNESS",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:01Z"
+ },
  "8904482000003": {
   "name": "Hamdard Roohafza",
   "brand": "Hamdard",
@@ -10615,6 +10655,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:26:46Z"
  },
+ "8906001052043": {
+  "name": "mother's recipe chicken biryani masala",
+  "brand": "Mother's Recipe",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:05Z"
+ },
  "8906001053088": {
   "name": "Chicken Tikka",
   "brand": "Mother's Recipe",
@@ -10622,6 +10670,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:21:55Z"
+ },
+ "8906001053521": {
+  "name": "Mother's recipe ragastani sweet lime pickle",
+  "brand": "Mother's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:08Z"
  },
  "8906001054580": {
   "name": "Mixed Pickle",
@@ -10711,6 +10767,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:21:58Z"
  },
+ "8906047529578": {
+  "name": "DiSano Apple Cider Vinegar with Mother of vinegar",
+  "brand": "DiSano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:11Z"
+ },
+ "8906065030131": {
+  "name": "Karachi Biscuits Fruit Almond",
+  "brand": "Karachi Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:14Z"
+ },
  "8906065034665": {
   "name": "Chocolate Chip Cake",
   "brand": "Karachi Bakery",
@@ -10774,6 +10846,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T11:27:10Z"
+ },
+ "8906081128805": {
+  "name": "Rose Almonds Dryfruit Bar",
+  "brand": "Happilo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:17Z"
  },
  "8906112660182": {
   "name": "Whole oatmeal",
@@ -10847,6 +10927,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:27:19Z"
  },
+ "8906161391129": {
+  "name": "let's try sabudana mixture",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:20Z"
+ },
  "8906172783227": {
   "name": "Brazil nuts",
   "brand": "True Elements",
@@ -10862,6 +10950,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T20:14:58Z"
+ },
+ "8907316003270": {
+  "name": "MOTHER'S GREEN CHILLI SAUCE",
+  "brand": "Mother Recipe",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:23Z"
  },
  "8907316005281": {
   "name": "Mother's Recipe Tamarind date chutney",
@@ -10910,6 +11006,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:27:28Z"
+ },
+ "8908003115269": {
+  "name": "Karachi bakery zeera biscuits",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:26Z"
+ },
+ "8908003115979": {
+  "name": "karachi's cashew biscuits",
+  "brand": "karachi bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:29Z"
  },
  "8908004010556": {
   "name": "Chand biscuits",
@@ -11095,6 +11207,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T15:22:30Z"
  },
+ "9300601388172": {
+  "name": "Coles Bakery Rustic Baguette",
+  "brand": "coles BAKERY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:32Z"
+ },
  "9300614000603": {
   "name": "COTT CORD COOLA",
   "brand": "Cottee's",
@@ -11271,6 +11391,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T12:22:23Z"
  },
+ "9300657801564": {
+  "name": "Cottee's Apricot Jam",
+  "brand": "Cottee's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:35Z"
+ },
  "9300657802073": {
   "name": "Plum Jam",
   "brand": "Cottee’s",
@@ -11286,6 +11414,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T13:42:22Z"
+ },
+ "9300665023118": {
+  "name": "Parmesan",
+  "brand": "Perfect Italiano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:37Z"
  },
  "9300675090919": {
   "name": "Sprite mini",
@@ -11334,6 +11470,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T12:22:29Z"
+ },
+ "9310053000362": {
+  "name": "Perfect Bakes Grated Cheese",
+  "brand": "Perfect Italiano",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:40Z"
  },
  "9310053104510": {
   "name": "Perfect Pizza 3 Cheeses",
@@ -11390,6 +11534,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T12:22:43Z"
+ },
+ "9310061126399": {
+  "name": "Chickpeas",
+  "brand": "McKenzie’s",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:43Z"
  },
  "9310162320054": {
   "name": "",
@@ -11495,6 +11647,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T15:28:53Z"
  },
+ "9310354982275": {
+  "name": "Iogurt",
+  "brand": "Jalna",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:46Z"
+ },
  "9310645241371": {
   "name": "COLES BAKERY WHITE FLATBREAD PB 6PK",
   "brand": "COLES BAKERY",
@@ -11510,6 +11670,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T15:28:59Z"
+ },
+ "9310653102640": {
+  "name": "PASSIONFRUIT TWIST YOGURT",
+  "brand": "GIPPSLAND DAIRY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:49Z"
  },
  "9310653102657": {
   "name": "Gippsland Mango YGT",
@@ -11527,6 +11695,86 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T15:29:05Z"
  },
+ "9310653105740": {
+  "name": "SMOOTH & CREAMY YOGURT",
+  "brand": "GIPPSLAND DAIRY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:52Z"
+ },
+ "9310653107140": {
+  "name": "Beechworth Honey Yoghurt",
+  "brand": "Gippsland Dairy",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:18:55Z"
+ },
+ "9311485001255": {
+  "name": "Beerenberg Peppercorn Sauce",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:18:58Z"
+ },
+ "9311485501304": {
+  "name": "Corn relish",
+  "brand": "Beerenberg",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:19:01Z"
+ },
+ "9311485600212": {
+  "name": "Australian Blackberry Jam",
+  "brand": "Beerenberg",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:04Z"
+ },
+ "9315090000603": {
+  "name": "Freedom Foods No Salt Potato Chips 100GM",
+  "brand": "Freedom Foods",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:19:07Z"
+ },
+ "9317444000215": {
+  "name": "Spinach Sauce",
+  "brand": "Yumi's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:10Z"
+ },
+ "9317444000901": {
+  "name": "yumi's roasted pumpkin and hommus",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:19:13Z"
+ },
+ "9319946006788": {
+  "name": "Butter Chicken",
+  "brand": "Strength Meals Co",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:16Z"
+ },
+ "9319946008140": {
+  "name": "Beef Lasagne",
+  "brand": "Strength Meals Co",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:19Z"
+ },
  "9332172020595": {
   "name": "Pot Set Greek Yoghurt ('25)",
   "brand": "Barambah Organics",
@@ -11535,6 +11783,54 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T11:24:51Z"
  },
+ "9334169000443": {
+  "name": "Stone Baked Pizza Base",
+  "brand": "Simson's Pantry",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:22Z"
+ },
+ "9334169000535": {
+  "name": "Chapati",
+  "brand": "Simson's Pantry",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:25Z"
+ },
+ "9334169000955": {
+  "name": "Low Carb Keto wrap",
+  "brand": "Simson's Pantry",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:28Z"
+ },
+ "9334169001037": {
+  "name": "Garlic & Herb Naan",
+  "brand": "Simson's Pantry",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:31Z"
+ },
+ "9334169001143": {
+  "name": "WHITE PREMIUM WRAPS",
+  "brand": "SIMSON'S PANTRY",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:34Z"
+ },
+ "9334169001334": {
+  "name": "White Wraps",
+  "brand": "Simpson Pantry, Simson's Pantry",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:37Z"
+ },
  "9334279004829": {
   "name": "Kit Pad thai - street kitchen",
   "brand": "",
@@ -11542,6 +11838,30 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:31:12Z"
+ },
+ "9335777002355": {
+  "name": "Mini Rice Cakes Pure Dark Chocolate",
+  "brand": "Table of plenty",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-29T18:19:40Z"
+ },
+ "9335777002454": {
+  "name": "Mini rice cakes",
+  "brand": "Table of Plenty",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:43Z"
+ },
+ "9335777004168": {
+  "name": "Poppers Truffle Parmesan",
+  "brand": "Table Of Plenty",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-29T18:19:46Z"
  },
  "9336243002800": {
   "name": "Hydrate Raspberry",
