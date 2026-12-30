@@ -63,6 +63,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:13:56Z"
  },
+ "0008152000077": {
+  "name": "Hot Honey Popcorn",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:15:54Z"
+ },
  "0008277000099": {
   "name": "Sweet Chili Black-Eyed Pea Tempeh Chips",
   "brand": "Trader Joe's",
@@ -118,6 +126,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T16:25:30Z"
+ },
+ "0011110866752": {
+  "name": "Mexican Style Vegetables",
+  "brand": "The Kroger Co.",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:15:57Z"
  },
  "0011206004501": {
   "name": "original candy rolls",
@@ -791,6 +807,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T19:29:38Z"
  },
+ "0039047031449": {
+  "name": "Shortbread pure butter",
+  "brand": "Walkers",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:00Z"
+ },
  "0039244644480": {
   "name": "Buffalo Pretzel Pita Chips",
   "brand": "Pretzelized Snacks",
@@ -918,6 +942,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T19:29:44Z"
+ },
+ "0041498232764": {
+  "name": "Light Spreadable Butter",
+  "brand": "Countryside Creamery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:03Z"
  },
  "0041498279639": {
   "name": "Northern Catch",
@@ -1551,6 +1583,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T22:15:39Z"
  },
+ "0066013595131": {
+  "name": "Unsalted Butter",
+  "brand": "Gay lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:06Z"
+ },
+ "0066013598620": {
+  "name": "butter salted",
+  "brand": "Gay Lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:09Z"
+ },
  "0068400371595": {
   "name": "Margarine Sans Lactose Et Gluten",
   "brand": "Becel",
@@ -1742,6 +1790,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T09:29:11Z"
+ },
+ "0071248073651": {
+  "name": "Griffin's Pancake Syrup",
+  "brand": "Griffin's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:12Z"
  },
  "0071270600740": {
   "name": "Garlic & Herb goat cheese",
@@ -3263,6 +3319,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:03:46Z"
  },
+ "0679339000007": {
+  "name": "roasted chickpeas",
+  "brand": "three farmers",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:16Z"
+ },
  "0679339000816": {
   "name": "Crunchy Lentil Topper",
   "brand": "Three Farmers",
@@ -3726,6 +3790,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:12:09Z"
+ },
+ "0755355000075": {
+  "name": "Veggie Straws",
+  "brand": "Good Health",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:18Z"
  },
  "0760695029877": {
   "name": "Halal Baked Beef & Chicken Meatballs",
@@ -4598,6 +4670,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T19:30:24Z"
+ },
+ "0841144901903": {
+  "name": "Kettle Brand Airfried Jalapeño Chips",
+  "brand": "Kettle Brand",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:21Z"
  },
  "0841165109036": {
   "name": "Sundrop Mango Drink",
@@ -6879,6 +6959,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T10:28:23Z"
  },
+ "4088600282169": {
+  "name": "SLICED COOKED CHICKEN",
+  "brand": "BRANNAN'S",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:24Z"
+ },
+ "4088600358413": {
+  "name": "Roasted Turkey Slices",
+  "brand": "Brannan's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:27Z"
+ },
  "4088600418292": {
   "name": "Lean Aberdeen Angus Steak Mince",
   "brand": "Aldi, Specially Selected",
@@ -7039,6 +7135,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T17:24:50Z"
  },
+ "4099100347623": {
+  "name": "Baker’s Treat Mini Muffins Confetti Cake",
+  "brand": "Baker’s Treat",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:30Z"
+ },
  "4099200010946": {
   "name": "Gugelhupf Topfen",
   "brand": "Finest Bakery",
@@ -7054,6 +7158,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:25:14Z"
+ },
+ "42238782": {
+  "name": "Zentis Leichte Früchte Stevia Sauerkirsche",
+  "brand": "Zentis",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:33Z"
  },
  "42299783": {
   "name": "",
@@ -7575,6 +7687,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:30:11Z"
  },
+ "5010292968167": {
+  "name": "Olives",
+  "brand": "Unearthed",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:36Z"
+ },
  "5010292969508": {
   "name": "Squeaky Bean Cooking Chorizo",
   "brand": "Squeaky Bean",
@@ -7598,6 +7718,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T10:22:58Z"
+ },
+ "5010975070477": {
+  "name": "",
+  "brand": "Tunnock's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:39Z"
  },
  "5010975075120": {
   "name": "Caramel Wafer Biscuit",
@@ -7950,6 +8078,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T11:25:28Z"
+ },
+ "5056053308865": {
+  "name": "Hearty Tomato, Chickpea & Smoky Chorizo Soup",
+  "brand": "Yorkshire Provender",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:42Z"
  },
  "5056357908136": {
   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
@@ -10191,6 +10327,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:15:09Z"
  },
+ "70000811": {
+  "name": "YORKSHIRE PROVENDER A well seasoned chicken and le",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:45Z"
+ },
  "7031020532267": {
   "name": "Pasta Bolognese",
   "brand": "Noka",
@@ -10791,6 +10935,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:20:37Z"
  },
+ "8435130119100": {
+  "name": "Ichoc",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:48Z"
+ },
  "8436048722161": {
   "name": "Jugo de Tamarindo",
   "brand": "Amazonia Fruit",
@@ -11222,6 +11374,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T09:30:49Z"
+ },
+ "8901512140609": {
+  "name": "Peanut spread",
+  "brand": "Sundrop",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:51Z"
  },
  "8901595862733": {
   "name": "Green chilli sauce",
@@ -11974,6 +12134,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T20:21:08Z"
+ },
+ "89972040600065": {
+  "name": "",
+  "brand": "OATSIDE, โอ๊ตไซด์",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T12:16:54Z"
  },
  "8997240600393": {
   "name": "Oatside Oat Milk Barista Blend",
@@ -13151,6 +13319,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T21:19:47Z"
  },
+ "9349809000349": {
+  "name": "Health lab mixed berry gut health ball",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:16:57Z"
+ },
  "9349809002404": {
   "name": "Health Lab",
   "brand": "",
@@ -13399,6 +13575,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:31:18Z"
  },
+ "9414757202708": {
+  "name": "Chicken Burgers",
+  "brand": "Ingham's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:17:00Z"
+ },
  "9414911197505": {
   "name": "Parmesan",
   "brand": "Perfect Italiano",
@@ -13542,5 +13726,13 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:26:22Z"
+ },
+ "9764499266163": {
+  "name": "Stokes Tomato Ketchup",
+  "brand": "Stokes",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T12:17:03Z"
  }
 }
