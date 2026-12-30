@@ -103,6 +103,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:43:24Z"
  },
+ "0009488000090": {
+  "name": "Golden Rounds Crackers",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T14:29:49Z"
+ },
  "0009542454159": {
   "name": "Assorted Milk Chocolate Truffles",
   "brand": "Lindt LINDOR",
@@ -1614,6 +1622,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T22:15:39Z"
+ },
+ "0066013592277": {
+  "name": "Grass-Fed Unsalted Butter",
+  "brand": "Gay Lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T14:29:52Z"
+ },
+ "0066013592444": {
+  "name": "Sea salted salted butter",
+  "brand": "Gay Lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T14:29:56Z"
  },
  "0066013595131": {
   "name": "Unsalted Butter",
@@ -7143,6 +7167,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T08:34:11Z"
  },
+ "4099100108866": {
+  "name": "Sweet Cream Unsalted Butter",
+  "brand": "Countryside Creamery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T14:29:59Z"
+ },
  "4099100108996": {
   "name": "Sweet Cream Unsalted Butter",
   "brand": "Countryside Creamery",
@@ -7831,6 +7863,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-30T10:23:01Z"
  },
+ "5010975075175": {
+  "name": "Mini tunnock's",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T14:30:02Z"
+ },
  "5011005056645": {
   "name": "Mediterraneo Tomato and basil Tapas crackers",
   "brand": "Jacob's",
@@ -8190,6 +8230,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T12:16:42Z"
+ },
+ "5056053308995": {
+  "name": "Chicken Laska Noodle Soup",
+  "brand": "The Yorkshire Provender",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T14:30:05Z"
  },
  "5056357908136": {
   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
@@ -13598,6 +13646,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T21:20:17Z"
+ },
+ "9358553100045": {
+  "name": "Turkey nuggets",
+  "brand": "Ingham's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T14:30:08Z"
  },
  "9359054000186": {
   "name": "Protein pancakes",
