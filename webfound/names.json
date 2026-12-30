@@ -47,6 +47,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:24:38Z"
  },
+ "0006424000053": {
+  "name": "Horseradish & Chives Potato Chips",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T20:19:36Z"
+ },
  "0007019000083": {
   "name": "Papadums Lentil and Chickpea Crisps",
   "brand": "Trader Joe's",
@@ -7047,6 +7055,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:04Z"
  },
+ "4088500762211": {
+  "name": "Country Recipe Homestyle Spread",
+  "brand": "Countryside Creamery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:19:39Z"
+ },
  "4088500762228": {
   "name": "Butter",
   "brand": "Countryside Creamery",
@@ -7143,6 +7159,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T05:30:47Z"
  },
+ "4088600229218": {
+  "name": "Sausages",
+  "brand": "Brannan's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:19:42Z"
+ },
  "4088600264523": {
   "name": "Duneen Blackberry and Blackcurrant Yogurt",
   "brand": "",
@@ -7198,6 +7222,30 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T19:31:00Z"
+ },
+ "4088600540269": {
+  "name": "Roast Chicken Shavings",
+  "brand": "Brannan’s",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:19:45Z"
+ },
+ "4088600571003": {
+  "name": "Assorted Jam Tarts",
+  "brand": "Holly Lane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:19:48Z"
+ },
+ "4088600574264": {
+  "name": "Oaty Flapjack 80g",
+  "brand": "Aldi, Holly Lane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T20:19:51Z"
  },
  "4088700034576": {
   "name": "Tomato sauce",
@@ -7975,6 +8023,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-30T10:22:58Z"
  },
+ "5010718214717": {
+  "name": "",
+  "brand": "Ginsters",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:00Z"
+ },
  "5010718319818": {
   "name": "Pastry Toastie",
   "brand": "Ginsters",
@@ -8639,6 +8695,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T19:31:28Z"
  },
+ "5060198820106": {
+  "name": "Peter's Yard Sourdough Crispbread Seeded Wholegrain",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:04Z"
+ },
  "5060198820946": {
   "name": "Peter's Yard Sourdough Crispbread Spelt & Poppy Seed",
   "brand": "",
@@ -9270,6 +9334,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T16:27:21Z"
+ },
+ "5602353907750": {
+  "name": "Quinoa Puff Biológica 150 GR - Próvida",
+  "brand": "Provida",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T20:20:06Z"
  },
  "5603722521515": {
   "name": "Líquido Pêssego",
@@ -11287,6 +11359,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T12:16:48Z"
  },
+ "8435130123213": {
+  "name": "ichoc vanilla",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:09Z"
+ },
+ "8435130124043": {
+  "name": "Glace ichoc",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:12Z"
+ },
  "8436048722161": {
   "name": "Jugo de Tamarindo",
   "brand": "Amazonia Fruit",
@@ -11695,6 +11783,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T10:23:16Z"
  },
+ "8901155106321": {
+  "name": "Gits Khatta Dhokla Mix",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:15Z"
+ },
  "8901155108219": {
   "name": "Gits Sambar",
   "brand": "Gits",
@@ -11710,6 +11806,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T03:27:09Z"
+ },
+ "8901155420311": {
+  "name": "Methi matar - gits ready meals",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:18Z"
  },
  "8901155442313": {
   "name": "Masala rice",
@@ -12503,6 +12607,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-30T12:16:54Z"
  },
+ "8997240600010": {
+  "name": "Oat Milk",
+  "brand": "Oatside",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:21Z"
+ },
+ "8997240600232": {
+  "name": "Oat Milk Coffee",
+  "brand": "Oatside",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:24Z"
+ },
  "8997240600393": {
   "name": "Oatside Oat Milk Barista Blend",
   "brand": "Oatside",
@@ -12526,6 +12646,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T04:31:46Z"
+ },
+ "8997240600997": {
+  "name": "Outside macha",
+  "brand": "Oatside",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:27Z"
  },
  "8997240602878": {
   "name": "Oatside Matcha",
@@ -13719,6 +13847,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T03:27:17Z"
  },
+ "9349809002572": {
+  "name": "Health lab kids",
+  "brand": "Health Lab",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T20:20:30Z"
+ },
  "9350007001335": {
   "name": "Hart & Soul Tom Yum soup cup",
   "brand": "Hart & Soul",
@@ -14078,6 +14214,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T22:13:10Z"
+ },
+ "9434904600010": {
+  "name": "Oat Milk Barista Blend",
+  "brand": "Oatside",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T20:20:32Z"
  },
  "9501101824966": {
   "name": "",
