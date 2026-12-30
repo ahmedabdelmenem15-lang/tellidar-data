@@ -8943,6 +8943,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T16:25:01Z"
  },
+ "5060339302089": {
+  "name": "Proteine mass matrix",
+  "brand": "The Protein Works",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T23:12:31Z"
+ },
  "5060360420783": {
   "name": "Lemon squares",
   "brand": "",
