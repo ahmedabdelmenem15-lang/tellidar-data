@@ -751,6 +751,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T10:10:23Z"
  },
+ "0036933000336": {
+  "name": "Tea Cake, Dark Chocolate",
+  "brand": "Tunnock’s",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:22:23Z"
+ },
  "0037578621061": {
   "name": "BLUE CORN TORTILLA CHIPS",
   "brand": "Jason's Deli",
@@ -1046,6 +1054,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T22:15:30Z"
+ },
+ "0045650596336": {
+  "name": "Blue Corn Tortilla Chips",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:22:26Z"
  },
  "0048000006172": {
   "name": "Whole Mackerel Fillet in Brine",
@@ -1478,6 +1494,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:43:36Z"
+ },
+ "0064100148819": {
+  "name": "White Cheddar baked snack crackers",
+  "brand": "Cheez-It",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:22:29Z"
  },
  "0064420000224": {
   "name": "Homogenized milk",
@@ -1958,6 +1982,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:31:17Z"
+ },
+ "0078000006490": {
+  "name": "Sundrop",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:22:32Z"
  },
  "0078000017663": {
   "name": "Citrus soda",
@@ -3495,6 +3527,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T03:26:47Z"
  },
+ "0720516023774": {
+  "name": "beetroot and turmeric wafer crackers",
+  "brand": "Orgran",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:22:35Z"
+ },
  "0721557731178": {
   "name": "Frozen Yogurt Brown Sugar Cheese",
   "brand": "Merino",
@@ -4159,6 +4199,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T13:25:33Z"
  },
+ "0810091780992": {
+  "name": "Maíz Corn Tortilla Chips Blue Corn",
+  "brand": "Siete",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:22:38Z"
+ },
+ "0810091781470": {
+  "name": "Spicy Dill Pickle Potato Chips",
+  "brand": "Siete",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:22:41Z"
+ },
  "0810095373596": {
   "name": "Goat Cubes",
   "brand": "Swift",
@@ -4302,6 +4358,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T13:44:26Z"
+ },
+ "0811657030407": {
+  "name": "Firehook Multi grain Za'atar Crackers",
+  "brand": "Firehook",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:22:44Z"
  },
  "0812664009158": {
   "name": "Tamarind concentrate paste",
@@ -4534,6 +4598,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T19:30:24Z"
+ },
+ "0841165109036": {
+  "name": "Sundrop Mango Drink",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:22:47Z"
  },
  "0846656009314": {
   "name": "Tamarind Premium",
@@ -5078,6 +5150,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:26:47Z"
+ },
+ "0855378004620": {
+  "name": "Dried Mango",
+  "brand": "Tropical fields",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:22:50Z"
  },
  "0855434000016": {
   "name": "Jam-e-Shirin concentrated syrup 2yrs prod",
@@ -6727,6 +6807,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T06:54:40Z"
  },
+ "4088600028880": {
+  "name": "Triple Chocolate Muffin",
+  "brand": "Holly Lane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:22:53Z"
+ },
  "4088600029108": {
   "name": "Angel Cake",
   "brand": "Aldi Holly Lane",
@@ -7494,6 +7582,30 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T06:30:14Z"
+ },
+ "5010292978357": {
+  "name": "Unearthed Classic Kabanos",
+  "brand": "Unearthed",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:22:55Z"
+ },
+ "5010482884727": {
+  "name": "Slimming world pork sausages",
+  "brand": "Iceland",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:22:58Z"
+ },
+ "5010975075120": {
+  "name": "Caramel Wafer Biscuit",
+  "brand": "Tunnock's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:23:01Z"
  },
  "5011005056645": {
   "name": "Mediterraneo Tomato and basil Tapas crackers",
@@ -8621,7 +8733,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T09:24:31Z"
+  "checked_at": "2026-12-30T10:23:04Z"
  },
  "5449000046390": {
   "name": "",
@@ -8742,6 +8854,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-17T04:20:45Z"
+ },
+ "59507475": {
+  "name": "Grain Free Tortilla Chips Sprinkle of Sea Salt",
+  "brand": "Siete",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:23:07Z"
  },
  "5999883716724": {
   "name": "Omega-3 1200 mg halolaj + E-vitamin",
@@ -9711,6 +9831,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:27:23Z"
  },
+ "6281016901725": {
+  "name": "Memories date cookies",
+  "brand": "MEMORIES",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:23:10Z"
+ },
  "6281018130154": {
   "name": "زبادي ندى",
   "brand": "",
@@ -10399,6 +10527,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T22:09:03Z"
  },
+ "8001090944634": {
+  "name": "Herbal essences 4634",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:23:13Z"
+ },
  "8001860010064": {
   "name": "Riso carnaroli",
   "brand": "Riso Scotti",
@@ -11039,6 +11175,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T04:31:43Z"
  },
+ "8901155106215": {
+  "name": "Gits Khatta Dhokla Mix",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:23:16Z"
+ },
  "8901155108219": {
   "name": "Gits Sambar",
   "brand": "Gits",
@@ -11054,6 +11198,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T03:27:09Z"
+ },
+ "8901155442313": {
+  "name": "Masala rice",
+  "brand": "Gits",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:23:19Z"
  },
  "8901207001888": {
   "name": "Dabur Honitus",
@@ -11823,6 +11975,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T20:21:08Z"
  },
+ "8997240600393": {
+  "name": "Oatside Oat Milk Barista Blend",
+  "brand": "Oatside",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:23:22Z"
+ },
+ "8997240600409": {
+  "name": "Chocolate Oat Milk",
+  "brand": "OATSIDE",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T10:23:25Z"
+ },
  "8997240600461": {
   "name": "Oat Milk Coffee",
   "brand": "Oatside",
@@ -12214,6 +12382,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T23:20:49Z"
+ },
+ "9310037145096": {
+  "name": "INGHAM CHIC MUNCHIES",
+  "brand": "Ingham's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:23:28Z"
  },
  "9310037148349": {
   "name": "Ingham’s Free Range Chicken Breast Nuggets",
@@ -12838,6 +13014,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-16T11:25:00Z"
+ },
+ "9339944003800": {
+  "name": "Cacao Nibs",
+  "brand": "Honestly To Goodness",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T10:23:31Z"
  },
  "9343787099050": {
   "name": "Vanilla Bean Organic Yogurt",
