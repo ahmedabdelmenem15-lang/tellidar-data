@@ -1623,6 +1623,22 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T22:15:39Z"
  },
+ "0066013143578": {
+  "name": "Creme sure",
+  "brand": "Gay Lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T16:24:41Z"
+ },
+ "0066013143608": {
+  "name": "Gold Sour Cream",
+  "brand": "Gay Lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T16:24:45Z"
+ },
  "0066013592277": {
   "name": "Grass-Fed Unsalted Butter",
   "brand": "Gay Lea",
@@ -1670,6 +1686,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T16:26:23Z"
+ },
+ "00690829": {
+  "name": "Everything but the Bagel Seasoned Kettle-Cooked Potato Chips",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T16:24:48Z"
  },
  "0069588612869": {
   "name": "Vegetable Oil",
@@ -5119,6 +5143,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T08:12:56Z"
  },
+ "0850791002444": {
+  "name": "PB2 Powdered Peanut butter",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T16:24:51Z"
+ },
  "0851139005431": {
   "name": "Single Serve Sachet Vanilla Flavored",
   "brand": "Kachava",
@@ -7183,6 +7215,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T07:46:43Z"
  },
+ "4099100112955": {
+  "name": "countryside creamery ghee",
+  "brand": "Aldi",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T16:24:55Z"
+ },
  "4099100113013": {
   "name": "Light Spreadable Butter",
   "brand": "Countryside Creamery",
@@ -8239,6 +8279,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T14:30:05Z"
  },
+ "5056053630867": {
+  "name": "Thai Green Chicken Noodle Soup",
+  "brand": "Yorkshire Provender",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T16:24:58Z"
+ },
  "5056357908136": {
   "name": "دايچيسايڤ بسكوت برتقال ٣٠٠ جرام",
   "brand": "Galaxy",
@@ -8527,6 +8575,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T07:46:51Z"
  },
+ "5060283761932": {
+  "name": "Proper corn",
+  "brand": "Proper",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T16:25:01Z"
+ },
  "5060360420783": {
   "name": "Lemon squares",
   "brand": "",
@@ -8661,7 +8717,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T15:24:55Z"
+  "checked_at": "2026-12-30T16:25:05Z"
  },
  "5281023015492": {
   "name": "Rim x Fruit Pineapple",
@@ -9477,7 +9533,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T15:24:58Z"
+  "checked_at": "2026-12-30T16:25:08Z"
  },
  "6130093062563": {
   "name": "just d'orange et mangle au last",
@@ -12959,6 +13015,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T18:18:46Z"
  },
+ "9310582204491": {
+  "name": "Crumbed Tenders",
+  "brand": "Ingham's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T16:25:11Z"
+ },
  "9310645241371": {
   "name": "COLES BAKERY WHITE FLATBREAD PB 6PK",
   "brand": "COLES BAKERY",
@@ -13367,6 +13431,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T10:23:31Z"
  },
+ "9342580000645": {
+  "name": "Sausages",
+  "brand": "Three aussie farmers",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T16:25:15Z"
+ },
  "9343787099050": {
   "name": "Vanilla Bean Organic Yogurt",
   "brand": "Fiveamorganic",
@@ -13502,6 +13574,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T12:16:57Z"
+ },
+ "9349809002381": {
+  "name": "Health Lab",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T16:25:18Z"
  },
  "9349809002404": {
   "name": "Health Lab",
