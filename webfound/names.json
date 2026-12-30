@@ -47,6 +47,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:24:38Z"
  },
+ "0007019000083": {
+  "name": "Papadums Lentil and Chickpea Crisps",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T13:37:07Z"
+ },
  "0007981000074": {
   "name": "Garlic Butter Irish Potato Chips",
   "brand": "Trader Joe's",
@@ -70,6 +78,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T12:15:54Z"
+ },
+ "0008260000068": {
+  "name": "Rolled Corn Tortilla Chips Nacho Cheese Flavored",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T13:37:09Z"
  },
  "0008277000099": {
   "name": "Sweet Chili Black-Eyed Pea Tempeh Chips",
@@ -150,6 +166,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T06:53:20Z"
+ },
+ "0011284005056": {
+  "name": "Crispy Rice Treats Home Style",
+  "brand": "JJ's Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:12Z"
+ },
+ "0011284005384": {
+  "name": "Crispy Rice Treats",
+  "brand": "JJ’s Bakery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:15Z"
  },
  "0011384250110": {
   "name": "Zoi Greek yogurt",
@@ -1437,7 +1469,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T12:16:58Z"
+  "checked_at": "2026-12-30T13:37:18Z"
  },
  "0062287067503": {
   "name": "Caesar Light / César Légère",
@@ -1598,6 +1630,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T12:16:09Z"
+ },
+ "0066013905527": {
+  "name": "Salted butter",
+  "brand": "Gay Lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:20Z"
  },
  "0068400371595": {
   "name": "Margarine Sans Lactose Et Gluten",
@@ -4215,6 +4255,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T07:46:31Z"
  },
+ "0810019603464": {
+  "name": "Mochi Gummies",
+  "brand": "Tropical Fields",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:23Z"
+ },
  "0810037670738": {
   "name": "Roasted Chicken Ramen",
   "brand": "Chef Woo",
@@ -6261,7 +6309,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T12:17:00Z"
+  "checked_at": "2026-12-30T13:37:26Z"
  },
  "3859052630133": {
   "name": "Vanilla Cinnamon",
@@ -6959,6 +7007,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T10:28:23Z"
  },
+ "4088600277240": {
+  "name": "coconut&raspberry tarts",
+  "brand": "holly lane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T13:37:29Z"
+ },
  "4088600282169": {
   "name": "SLICED COOKED CHICKEN",
   "brand": "BRANNAN'S",
@@ -7094,6 +7150,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T07:46:43Z"
+ },
+ "4099100113013": {
+  "name": "Light Spreadable Butter",
+  "brand": "Countryside Creamery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T13:37:31Z"
  },
  "4099100123340": {
   "name": "",
@@ -7342,6 +7406,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T17:24:53Z"
+ },
+ "4337256187343": {
+  "name": "Spaghetti aus Vollkorn",
+  "brand": "REWE Bio, REWE, ReweBio",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T13:37:34Z"
  },
  "4337256201162": {
   "name": "Bergbauern Butter",
@@ -7719,6 +7791,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-30T10:22:58Z"
  },
+ "5010718319818": {
+  "name": "Pastry Toastie",
+  "brand": "Ginsters",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:37Z"
+ },
+ "5010975020076": {
+  "name": "Chocolate Ambrosias WAFER CREAMS",
+  "brand": "tunnock's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:40Z"
+ },
  "5010975070477": {
   "name": "",
   "brand": "Tunnock's",
@@ -7726,6 +7814,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T12:16:39Z"
+ },
+ "5010975075076": {
+  "name": "Tunnocks Caramel log 8pk",
+  "brand": "Tunnock's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:42Z"
  },
  "5010975075120": {
   "name": "Caramel Wafer Biscuit",
@@ -7821,7 +7917,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T12:17:03Z"
+  "checked_at": "2026-12-30T13:37:45Z"
  },
  "5012035972646": {
   "name": "EXTRA +10% FREE Share Size HARIB Dalla Bites Kids",
@@ -7958,6 +8054,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:30:23Z"
+ },
+ "5028403155146": {
+  "name": "Proper Job - Cornish IPA",
+  "brand": "Proper Job",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T13:37:48Z"
  },
  "5032722313859": {
   "name": "Chocolate & Coconut Cocobella",
@@ -8455,6 +8559,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T09:38:27Z"
  },
+ "50866687": {
+  "name": "Ambrosias wafer creams",
+  "brand": "tunnock's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:37:51Z"
+ },
  "5099839696930": {
   "name": "The Happy Pear Blissful Burgers",
   "brand": "",
@@ -8830,6 +8942,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T08:34:37Z"
+ },
+ "5410471914020": {
+  "name": "Butter Waffles",
+  "brand": "Jules Destrooper",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T13:37:54Z"
  },
  "5411188140283": {
   "name": "Iced Coffee Karanell Soya",
@@ -10613,7 +10733,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T12:17:06Z"
+  "checked_at": "2026-12-30T13:37:56Z"
  },
  "7807910037194": {
   "name": "Café Liofilizado",
@@ -10629,7 +10749,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T12:17:09Z"
+  "checked_at": "2026-12-30T13:37:59Z"
  },
  "7809611718495": {
   "name": "Filetitos de Pechuga",
@@ -11014,6 +11134,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T04:31:40Z"
+ },
+ "8690123412044": {
+  "name": "Pinar",
+  "brand": "Pinar",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T13:38:02Z"
  },
  "8690504114161": {
   "name": "بسكوت بسكريم صغير",
