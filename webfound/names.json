@@ -6253,7 +6253,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T05:26:08Z"
+  "checked_at": "2026-12-30T05:30:20Z"
  },
  "4018862145803": {
   "name": "Sweet Potatoe Chips",
@@ -6734,6 +6734,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T19:30:57Z"
+ },
+ "4088600225692": {
+  "name": "SMOKED 6 TURKEY RASHERS",
+  "brand": "BRANNAN'S",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T05:30:47Z"
  },
  "4088600264523": {
   "name": "Duneen Blackberry and Blackcurrant Yogurt",
