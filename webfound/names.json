@@ -2303,6 +2303,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T09:29:20Z"
  },
+ "01410747": {
+  "name": "Butter Sticks",
+  "brand": "Gay Lea",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:30:58Z"
+ },
  "0144066964873": {
   "name": "ديليسيمو الجودة الطبيعي",
   "brand": "",
@@ -2390,6 +2398,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T10:27:18Z"
+ },
+ "0195515011501": {
+  "name": "Patio Potato Chips",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:01Z"
  },
  "0198168749982": {
   "name": "Original Beef Jerky",
@@ -2567,6 +2583,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:39Z"
  },
+ "04404460": {
+  "name": "veggie straws",
+  "brand": "Good Health",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:04Z"
+ },
  "04404709": {
   "name": "zoirjon",
   "brand": "",
@@ -2590,6 +2614,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-21T00:14:42Z"
+ },
+ "0539866008085": {
+  "name": "Serrano Sea Salt Vinegar Potato Chips",
+  "brand": "Siete",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:08Z"
  },
  "0544442007130": {
   "name": "100% Grass-Fed A2/A2 Milk",
@@ -3198,6 +3230,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T03:26:36Z"
+ },
+ "0679339001028": {
+  "name": "Chickpea Snack",
+  "brand": "Three Farmers",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:31:11Z"
  },
  "0680306266517": {
   "name": "Whole Wheat Halal Bread",
@@ -5943,6 +5983,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T13:41:32Z"
  },
+ "3580280806044": {
+  "name": "Sirop De Glucose",
+  "brand": "La Cuisine d'Autrefois",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:14Z"
+ },
  "3588050009640": {
   "name": "ZESPRI",
   "brand": "Zespri",
@@ -6303,6 +6351,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T10:28:12Z"
  },
+ "4056489511168": {
+  "name": "Nice Biscuits",
+  "brand": "Tower Gate",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:17Z"
+ },
  "4056489519928": {
   "name": "Manuka Honey",
   "brand": "Deluxe",
@@ -6646,6 +6702,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T06:54:40Z"
+ },
+ "4088600029108": {
+  "name": "Angel Cake",
+  "brand": "Aldi Holly Lane",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:31:21Z"
  },
  "4088600101507": {
   "name": "",
@@ -7815,6 +7879,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T09:30:16Z"
  },
+ "5060064700839": {
+  "name": "Cauliflower Soup with Fountains Gold Cheddar & Kale",
+  "brand": "Yorkshire Provender",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:31:24Z"
+ },
  "5060072990024": {
   "name": "CHAMP Mashed Potato with Spring Onion Steam Cooked for Flavour",
   "brand": "MASH DIRECT",
@@ -7902,6 +7974,22 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T17:24:57Z"
+ },
+ "5060092694674": {
+  "name": "Chipotle ketchup",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:31:27Z"
+ },
+ "5060092694896": {
+  "name": "Stokes BBQ",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:31:30Z"
  },
  "5060137770691": {
   "name": "Pom Wonderful 100% Pomegranate Juice",
@@ -10231,6 +10319,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-26T05:19:01Z"
  },
+ "7898655575935": {
+  "name": "espirulina - health labs",
+  "brand": "health labs",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:33Z"
+ },
  "8000500326527": {
   "name": "Schoko-Bons",
   "brand": "Kinder",
@@ -10318,6 +10414,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T23:20:00Z"
+ },
+ "8024046496018": {
+  "name": "Maïs",
+  "brand": "BioItalia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:37Z"
  },
  "8032551580610": {
   "name": "Spc flakes",
@@ -10550,6 +10654,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-17T02:11:20Z"
+ },
+ "8690123213061": {
+  "name": "pinar",
+  "brand": "Pinar",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:31:40Z"
  },
  "8690504114161": {
   "name": "بسكوت بسكريم صغير",
@@ -10854,6 +10966,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T12:21:49Z"
+ },
+ "8901155101210": {
+  "name": "Gulab Jamun",
+  "brand": "Gits",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T04:31:43Z"
  },
  "8901155108219": {
   "name": "Gits Sambar",
@@ -11638,6 +11758,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T20:21:08Z"
+ },
+ "8997240600461": {
+  "name": "Oat Milk Coffee",
+  "brand": "Oatside",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T04:31:46Z"
  },
  "9000159161639": {
   "name": "Riffels Sour Cream",
