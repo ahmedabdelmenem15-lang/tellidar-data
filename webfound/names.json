@@ -55,6 +55,22 @@
   "has_ingredients": true,
   "checked_at": "2026-12-30T13:37:07Z"
  },
+ "0007542000086": {
+  "name": "Organic Blue Corn Tortilla Chips",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:03Z"
+ },
+ "0007597000086": {
+  "name": "Green Olive Flats Italian Lingue Crackers",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:07Z"
+ },
  "0007981000074": {
   "name": "Garlic Butter Irish Potato Chips",
   "brand": "Trader Joe's",
@@ -1014,6 +1030,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T08:20:33Z"
+ },
+ "0042238780224": {
+  "name": "Haribo Gummy Bears, trsces of wheat and milk",
+  "brand": "Haribo",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:10Z"
  },
  "0042238780309": {
   "name": "Candy cane gummies",
@@ -2006,6 +2030,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:43:43Z"
+ },
+ "0073731086186": {
+  "name": "white tortilla chips",
+  "brand": "Mission",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:13Z"
  },
  "0074265001072": {
   "name": "Halal marshmallows",
@@ -3799,6 +3831,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T22:16:04Z"
  },
+ "07370830": {
+  "name": "Mission Tortilla Rounds",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:15Z"
+ },
  "0738529926487": {
   "name": "",
   "brand": "",
@@ -4311,6 +4351,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T13:37:23Z"
  },
+ "0810019603952": {
+  "name": "Sour Mochi Friends",
+  "brand": "Tropical Fields",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T18:15:18Z"
+ },
  "0810037670738": {
   "name": "Roasted Chicken Ramen",
   "brand": "Chef Woo",
@@ -4366,6 +4414,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-26T13:25:33Z"
+ },
+ "0810091780510": {
+  "name": "Kettle Cooked Potato Chips Variety Pack",
+  "brand": "Siete",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:21Z"
  },
  "0810091780992": {
   "name": "Maíz Corn Tortilla Chips Blue Corn",
@@ -6575,6 +6631,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T19:16:49Z"
  },
+ "4030011780154": {
+  "name": "Gâteau Russe fourré à la cerise",
+  "brand": "Steinhauer",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:24Z"
+ },
  "4030444616310": {
   "name": "Ginger Kombucha",
   "brand": "Roy Kombucha",
@@ -6702,6 +6766,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T23:07:41Z"
+ },
+ "4056489851486": {
+  "name": "Bourbon Creams",
+  "brand": "Tower Gate",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:26Z"
  },
  "4056489996897": {
   "name": "Edamame in der Schale",
@@ -6975,6 +7047,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-16T20:10:04Z"
  },
+ "4088500762228": {
+  "name": "Butter",
+  "brand": "Countryside Creamery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:29Z"
+ },
  "4088600012353": {
   "name": "Lean Round Steak Mince",
   "brand": "Butchers Selection",
@@ -7031,6 +7111,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T10:28:20Z"
  },
+ "4088600118581": {
+  "name": "Roast chicken breast carved",
+  "brand": "Brannan’s",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T18:15:32Z"
+ },
  "4088600124773": {
   "name": "Raspberry Trifle",
   "brand": "The Dessert Menu",
@@ -7038,6 +7126,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T19:30:57Z"
+ },
+ "4088600182315": {
+  "name": "Turkey Rashers",
+  "brand": "Brannan's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T18:15:34Z"
  },
  "4088600225692": {
   "name": "SMOKED 6 TURKEY RASHERS",
@@ -7070,6 +7166,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T13:37:29Z"
+ },
+ "4088600282039": {
+  "name": "Brannan's chicken breast pieces roasted",
+  "brand": "Brannan's (Aldi)",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T18:15:37Z"
  },
  "4088600282169": {
   "name": "SLICED COOKED CHICKEN",
@@ -7767,6 +7871,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T13:45:08Z"
  },
+ "5000354909221": {
+  "name": "Cup a Soup Cream of Vegetable with Croutons",
+  "brand": "Batchelors",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T18:15:40Z"
+ },
  "5010092235940": {
   "name": "Kingsmill",
   "brand": "",
@@ -8374,6 +8486,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T09:30:16Z"
+ },
+ "5060064700372": {
+  "name": "Tomato & Red Pepper Soup with Yorkshire Wensleydale Cheese",
+  "brand": "Yorkshire provender",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T18:15:43Z"
  },
  "5060064700839": {
   "name": "Cauliflower Soup with Fountains Gold Cheddar & Kale",
@@ -11558,6 +11678,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T04:31:43Z"
+ },
+ "8901155105225": {
+  "name": "Gits   Jalebi",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T18:15:45Z"
  },
  "8901155106215": {
   "name": "Gits Khatta Dhokla Mix",
