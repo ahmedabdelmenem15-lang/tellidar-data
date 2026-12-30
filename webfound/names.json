@@ -1069,7 +1069,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-23T03:22:12Z"
+  "checked_at": "2026-12-30T03:26:34Z"
  },
  "0050000211623": {
   "name": "Cauldron Cake",
@@ -3191,6 +3191,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:03:46Z"
  },
+ "0679339000816": {
+  "name": "Crunchy Lentil Topper",
+  "brand": "Three Farmers",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T03:26:36Z"
+ },
  "0680306266517": {
   "name": "Whole Wheat Halal Bread",
   "brand": "Midwest Bakery Halal",
@@ -3557,7 +3565,7 @@
   "in_off": false,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-23T03:22:15Z"
+  "checked_at": "2026-12-30T03:26:39Z"
  },
  "0742259063879": {
   "name": "Ground Lamb",
@@ -6111,6 +6119,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-20T04:17:03Z"
  },
+ "4006237642538": {
+  "name": "reis Natur",
+  "brand": "Reis-Fit",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T03:26:42Z"
+ },
  "4008088254687": {
   "name": "Maryland Walnusskerne",
   "brand": "Maryland",
@@ -6357,7 +6373,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T03:22:19Z"
+  "checked_at": "2026-12-30T03:26:44Z"
  },
  "4061458014724": {
   "name": "Eiweibreiches toastbrötchen",
@@ -7063,6 +7079,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-16T20:10:07Z"
  },
+ "4770299394703": {
+  "name": "Naturally Stokes cheese snacks fried onions",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T03:26:47Z"
+ },
  "4800092110016": {
   "name": "Rebisco Cream",
   "brand": "Rebisco",
@@ -7214,6 +7238,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T20:14:46Z"
+ },
+ "5000237126813": {
+  "name": "Butterkist",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T03:26:50Z"
  },
  "5000326010191": {
   "name": "Eggs",
@@ -10141,7 +10173,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T03:22:22Z"
+  "checked_at": "2026-12-30T03:26:53Z"
  },
  "7802955011345": {
   "name": "Yoghurt con Probiótico Sabor Frutos del Bosque Pote",
@@ -10301,7 +10333,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T01:43:39Z"
+  "checked_at": "2026-12-30T03:26:55Z"
  },
  "8052787251788": {
   "name": "крем дисана пистачела шам фъстък 1788",
@@ -10365,7 +10397,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T01:43:42Z"
+  "checked_at": "2026-12-30T03:26:58Z"
  },
  "8410199026071": {
   "name": "Doritos Bits Pizza Pepperoni",
@@ -10605,7 +10637,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T01:43:45Z"
+  "checked_at": "2026-12-30T03:27:01Z"
  },
  "8711258013675": {
   "name": "Holandse Honing Stroopwafels",
@@ -10677,7 +10709,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T03:22:25Z"
+  "checked_at": "2026-12-30T03:27:03Z"
  },
  "8850329140107": {
   "name": "Greek Style Yoghurt Natural Flavour",
@@ -10822,6 +10854,22 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T12:21:49Z"
+ },
+ "8901155108219": {
+  "name": "Gits Sambar",
+  "brand": "Gits",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T03:27:06Z"
+ },
+ "8901155411319": {
+  "name": "Gits Chana Masala Medium",
+  "brand": "Gits",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T03:27:09Z"
  },
  "8901207001888": {
   "name": "Dabur Honitus",
@@ -11565,7 +11613,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T01:43:48Z"
+  "checked_at": "2026-12-30T03:27:11Z"
  },
  "8994463170672": {
   "name": "Vitalife Magnesium Bisglycinate 500mg",
@@ -11966,6 +12014,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T23:20:49Z"
+ },
+ "9310037148349": {
+  "name": "Ingham’s Free Range Chicken Breast Nuggets",
+  "brand": "Ingham's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T03:27:14Z"
  },
  "9310047220813": {
   "name": "White wings fluten free all purpose flour",
@@ -12702,6 +12758,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T21:19:47Z"
+ },
+ "9349809002404": {
+  "name": "Health Lab",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T03:27:17Z"
  },
  "9350007001335": {
   "name": "Hart & Soul Tom Yum soup cup",
