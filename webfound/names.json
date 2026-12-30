@@ -47,6 +47,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:24:38Z"
  },
+ "0007981000074": {
+  "name": "Garlic Butter Irish Potato Chips",
+  "brand": "Trader Joe's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T07:46:28Z"
+ },
  "00080754": {
   "name": "",
   "brand": "",
@@ -4087,6 +4095,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T13:44:22Z"
  },
+ "0810019602986": {
+  "name": "Dried Mango",
+  "brand": "tropical fields",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T07:46:31Z"
+ },
  "0810037670738": {
   "name": "Roasted Chicken Ramen",
   "brand": "Chef Woo",
@@ -5751,6 +5767,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T16:26:55Z"
  },
+ "22993168": {
+  "name": "Tortilla Chips Street Corn",
+  "brand": "Siete",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T07:46:34Z"
+ },
  "2300010079545": {
   "name": "Chick-fil-a sauce",
   "brand": "",
@@ -6381,7 +6405,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T07:45:12Z"
+  "checked_at": "2026-12-30T07:46:37Z"
  },
  "4056489621829": {
   "name": "Garlic sausage",
@@ -6711,6 +6735,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T04:31:21Z"
  },
+ "4088600038766": {
+  "name": "Holly Lane Mini Marzipan Stollen",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T07:46:40Z"
+ },
  "4088600101507": {
   "name": "",
   "brand": "",
@@ -6870,6 +6902,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T08:34:11Z"
+ },
+ "4099100108996": {
+  "name": "Sweet Cream Unsalted Butter",
+  "brand": "Countryside Creamery",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T07:46:43Z"
  },
  "4099100123340": {
   "name": "",
@@ -7983,6 +8023,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T17:24:57Z"
  },
+ "5060092693677": {
+  "name": "Stokes Bloody Mary Ketchup, 325 g",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T07:46:46Z"
+ },
  "5060092694674": {
   "name": "Chipotle ketchup",
   "brand": "",
@@ -8070,6 +8118,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T11:25:55Z"
+ },
+ "5060283761734": {
+  "name": "Proper corn perfectly sweet",
+  "brand": "Proper",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T07:46:51Z"
  },
  "5060360420783": {
   "name": "Lemon squares",
@@ -10765,7 +10821,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-23T07:45:14Z"
+  "checked_at": "2026-12-30T07:46:57Z"
  },
  "8712800011989": {
   "name": "High Protein Greek Style Yoghurt 5% Fat",
@@ -11775,6 +11831,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-30T04:31:46Z"
  },
+ "8997240602878": {
+  "name": "Oatside Matcha",
+  "brand": "Oatside",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T07:47:00Z"
+ },
  "9000159161639": {
   "name": "Riffels Sour Cream",
   "brand": "Kelly's",
@@ -12158,6 +12222,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T03:27:14Z"
+ },
+ "9310037148660": {
+  "name": "Ingham's Turkey Breast Mince",
+  "brand": "Ingham's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-30T07:47:03Z"
  },
  "9310047220813": {
   "name": "White wings fluten free all purpose flour",
