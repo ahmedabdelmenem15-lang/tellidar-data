@@ -9743,6 +9743,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:30:51Z"
  },
+ "6291007901054": {
+  "name": "Milk Bikis",
+  "brand": "Britannia",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-30T01:43:25Z"
+ },
  "6291106840803": {
   "name": "Antioxidant Juice",
   "brand": "Fit Fresh",
