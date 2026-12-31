@@ -10632,12 +10632,12 @@
   "checked_at": "2026-12-26T10:11:55Z"
  },
  "6281100358107": {
-  "name": "ULKER fingers biscuits",
-  "brand": "Ülker",
-  "in_off": true,
+  "name": "",
+  "brand": "",
+  "in_off": false,
   "in_obf": false,
-  "has_ingredients": true,
-  "checked_at": "2026-12-23T23:15:35Z"
+  "has_ingredients": false,
+  "checked_at": "2026-12-31T00:08:43Z"
  },
  "6281100358527": {
   "name": "Biskrem cocoa",
