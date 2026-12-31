@@ -671,6 +671,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-27T00:01:50Z"
  },
+ "0027541007985": {
+  "name": "Purified Drinking Water",
+  "brand": "El Rancho",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T20:15:18Z"
+ },
  "0027800063141": {
   "name": "Chips deluxe minis",
   "brand": "Keebler",
@@ -6599,6 +6607,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:44:58Z"
  },
+ "4000521030896": {
+  "name": "Chocolate Chunks",
+  "brand": "Dr. Oetker",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T20:15:21Z"
+ },
  "4001518117170": {
   "name": "duo Keks Kakao",
   "brand": "Griesson",
@@ -6766,6 +6782,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T02:24:06Z"
+ },
+ "4025500302344": {
+  "name": "Just Food Cinnamon Roll",
+  "brand": "Just Food",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-31T20:15:24Z"
  },
  "4027400070835": {
   "name": "Kruiden Ketchup",
