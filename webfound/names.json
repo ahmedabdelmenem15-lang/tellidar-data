@@ -11415,6 +11415,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-26T21:08:08Z"
  },
+ "80037712": {
+  "name": "Panna Per Cucinare",
+  "brand": "Conad",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T15:24:02Z"
+ },
  "8005110518003": {
   "name": "Sugo con peperoncino",
   "brand": "Mutti",
