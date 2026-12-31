@@ -9015,6 +9015,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T17:25:34Z"
  },
+ "5060399850223": {
+  "name": "Vitamin D milk",
+  "brand": "Mc Queens",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T11:21:58Z"
+ },
  "5060406080742": {
   "name": "Latte",
   "brand": "Minor Figures",
@@ -11838,6 +11846,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T07:46:57Z"
+ },
+ "8712100711985": {
+  "name": "PG Tips Pyramid Tea Bags",
+  "brand": "Unilever",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T11:22:01Z"
  },
  "8712800011989": {
   "name": "High Protein Greek Style Yoghurt 5% Fat",
