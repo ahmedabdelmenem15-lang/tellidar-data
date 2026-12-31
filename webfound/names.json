@@ -6295,6 +6295,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-25T04:32:01Z"
  },
+ "3073781195132": {
+  "name": "Dip And Biscuits",
+  "brand": "La Vache qui rit",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T03:27:06Z"
+ },
  "3083681040579": {
   "name": "Haricots blancs cuisines facon cassoulet",
   "brand": "Bonduelle",
@@ -7750,6 +7758,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T17:09:05Z"
+ },
+ "4335619340923": {
+  "name": "Les Triangles Fondants",
+  "brand": "Lidl",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T03:27:09Z"
  },
  "4337185486500": {
   "name": "Birnennektar",
@@ -9501,7 +9517,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-24T01:43:58Z"
+  "checked_at": "2026-12-31T03:27:12Z"
  },
  "5601165005142": {
   "name": "Lipton Ice Tea -lemon",
@@ -9541,7 +9557,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-24T01:44:00Z"
+  "checked_at": "2026-12-31T03:27:14Z"
  },
  "56567595": {
   "name": "Garden Veggie Straws Zesty Ranch",
