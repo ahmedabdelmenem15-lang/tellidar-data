@@ -6359,6 +6359,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-15T22:50:47Z"
  },
+ "3256830007574": {
+  "name": "Patatas bravas",
+  "brand": "McCain",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T09:24:51Z"
+ },
  "3292070011483": {
   "name": "Blini au fromage frais & ail et fines herbes",
   "brand": "Boursin",
@@ -6382,6 +6390,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-27T11:07:49Z"
+ },
+ "3323290000961": {
+  "name": "Fromage St Jeanvrin moelleux",
+  "brand": "Orval",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T09:24:54Z"
  },
  "3330261045203": {
   "name": "Saveur vanille",
@@ -9630,6 +9646,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-17T04:20:45Z"
+ },
+ "5941194002553": {
+  "name": "Croco Crackers Salt Big",
+  "brand": "Mes Crocos",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T09:24:57Z"
  },
  "59507475": {
   "name": "Grain Free Tortilla Chips Sprinkle of Sea Salt",
