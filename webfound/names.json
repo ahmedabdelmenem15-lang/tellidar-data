@@ -6815,6 +6815,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-29T10:28:12Z"
  },
+ "4056489495260": {
+  "name": "Semi-dried tomatoes with garlic and herbs",
+  "brand": "MEADOW FRESH",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T07:48:54Z"
+ },
  "4056489511168": {
   "name": "Nice Biscuits",
   "brand": "Tower Gate",
@@ -7846,6 +7854,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-30T03:26:47Z"
+ },
+ "4771249824127": {
+  "name": "The Best of Arimex Diamond nut mix",
+  "brand": "Arimex",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T07:48:57Z"
  },
  "4800092110016": {
   "name": "Rebisco Cream",
@@ -11614,6 +11630,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T05:34:58Z"
+ },
+ "8592459003418": {
+  "name": "Chia seeds",
+  "brand": "IBK trade",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T07:49:00Z"
  },
  "86352635": {
   "name": "Sunbutter",
