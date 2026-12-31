@@ -8247,6 +8247,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-30T10:22:55Z"
  },
+ "5010317055483": {
+  "name": "Bristows EST 1879 OF DEVON TRADITIONAL TOFFEE BON",
+  "brand": "Bristow Of Devon",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T22:13:18Z"
+ },
  "5010357232011": {
   "name": "Ginsters Cheese & Onion Slice",
   "brand": "Ginsters",
@@ -9054,6 +9062,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-29T17:25:34Z"
+ },
+ "5060381000025": {
+  "name": "Just: 4 Good Seeded Rolls",
+  "brand": "",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": false,
+  "checked_at": "2026-12-31T22:13:21Z"
  },
  "5060399850223": {
   "name": "Vitamin D milk",
@@ -11254,6 +11270,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-26T08:20:28Z"
+ },
+ "7613312350232": {
+  "name": "Nature avec sel des aloes",
+  "brand": "Farm Chips",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2026-12-31T22:13:24Z"
  },
  "7622201121037": {
   "name": "White oreo",
