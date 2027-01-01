@@ -6367,6 +6367,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:05Z"
  },
+ "3229820791975": {
+  "name": "Pollen en pelotes",
+  "brand": "Gayelord Hauser",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-01T20:15:02Z"
+ },
  "3242272863151": {
   "name": "Sodebo sandwich simple&bon club 135g thon oeuf",
   "brand": "Sodebo, simple & bon club",
@@ -8158,6 +8166,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-30T18:15:40Z"
+ },
+ "5000396053845": {
+  "name": "Digestives rastops",
+  "brand": "McVitie's",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-01T20:15:05Z"
  },
  "5010092235940": {
   "name": "Kingsmill",
@@ -11262,6 +11278,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T20:20:31Z"
+ },
+ "7612100907429": {
+  "name": "Ovomaltine Original ohne Zuckerzusatz",
+  "brand": "Ovomaltine",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-01T20:15:08Z"
  },
  "7613031443000": {
   "name": "Nescafé",
