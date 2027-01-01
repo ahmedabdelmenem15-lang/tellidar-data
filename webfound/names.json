@@ -3263,6 +3263,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-21T00:14:45Z"
  },
+ "0643126940111": {
+  "name": "Organic banana",
+  "brand": "Dole",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-01T13:36:55Z"
+ },
  "0643556053757": {
   "name": "Chapli Kabob",
   "brand": "Aliyans",
