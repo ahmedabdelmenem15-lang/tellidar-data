@@ -9599,6 +9599,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T22:17:03Z"
  },
+ "5420006312825": {
+  "name": "Chocolate spread Hazelnuts",
+  "brand": "Leonidas",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-01T22:11:28Z"
+ },
  "5420033322545": {
   "name": "Filet poulet",
   "brand": "Leclerc",
@@ -12038,6 +12046,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-28T23:20:07Z"
+ },
+ "8850088601406": {
+  "name": "FRIED MACKERELS IN CHILLI SAUCE",
+  "brand": "Pumpui",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-01T22:11:32Z"
  },
  "8850291108792": {
   "name": "Unsweetened crunchy peanut butter",
