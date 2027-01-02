@@ -1229,7 +1229,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T04:22:12Z"
+  "checked_at": "2027-01-02T04:23:47Z"
  },
  "0048001703056": {
   "name": "Hollandaise sauce",
@@ -1921,11 +1921,11 @@
  },
  "0070074693484": {
   "name": "PediaSure Protein Nutrition Shake vanilla 6 pk",
-  "brand": "",
+  "brand": "PediaSure",
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:15Z"
+  "checked_at": "2027-01-02T04:23:50Z"
  },
  "0070221014063": {
   "name": "Toblerone Truffles",
@@ -2413,7 +2413,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T04:22:19Z"
+  "checked_at": "2027-01-02T04:23:54Z"
  },
  "0089686067019": {
   "name": "Pop Mie pangsit Jontor",
@@ -3037,7 +3037,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:22Z"
+  "checked_at": "2027-01-02T04:24:02Z"
  },
  "0624967012199": {
   "name": "Hickory Smoked Breakfast Beef",
@@ -3293,7 +3293,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:25Z"
+  "checked_at": "2027-01-02T04:24:06Z"
  },
  "0647086000267": {
   "name": "Thomas Farms 80/20 Ground Beef",
@@ -4357,7 +4357,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T04:22:28Z"
+  "checked_at": "2027-01-02T04:24:09Z"
  },
  "0797330004166": {
   "name": "Barney Almond Butter",
@@ -4549,7 +4549,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:31Z"
+  "checked_at": "2027-01-02T04:24:12Z"
  },
  "0810099202014": {
   "name": "Stew Meat",
@@ -4741,7 +4741,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:34Z"
+  "checked_at": "2027-01-02T04:24:15Z"
  },
  "0818745002445": {
   "name": "Beef Vindaloo with basmati rice",
@@ -5685,7 +5685,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T04:22:37Z"
+  "checked_at": "2027-01-02T04:24:18Z"
  },
  "0860009568358": {
   "name": "Boorek with cheese",
@@ -6375,6 +6375,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-17T00:06:05Z"
  },
+ "3179142040209": {
+  "name": "Coulis  Framboise",
+  "brand": "Vahiné",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T04:24:22Z"
+ },
  "3229820791975": {
   "name": "Pollen en pelotes",
   "brand": "Gayelord Hauser",
@@ -6861,7 +6869,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T04:22:40Z"
+  "checked_at": "2027-01-02T04:24:25Z"
  },
  "4056489108184": {
   "name": "Butterschmalz",
@@ -7709,7 +7717,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:43Z"
+  "checked_at": "2027-01-02T04:24:28Z"
  },
  "4251097405544": {
   "name": "Peperami",
@@ -9775,6 +9783,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-31T09:24:57Z"
  },
+ "5942105012111": {
+  "name": "Radler Tropical Mix",
+  "brand": "Ciuc",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T04:24:31Z"
+ },
  "59507475": {
   "name": "Grain Free Tortilla Chips Sprinkle of Sea Salt",
   "brand": "Siete",
@@ -10037,7 +10053,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:46Z"
+  "checked_at": "2027-01-02T04:24:35Z"
  },
  "6111266961326": {
   "name": "لانشون سيليكتا جودة",
@@ -10261,7 +10277,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:49Z"
+  "checked_at": "2027-01-02T04:24:38Z"
  },
  "6194019607542": {
   "name": "Boga bitter",
@@ -10997,7 +11013,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:52Z"
+  "checked_at": "2027-01-02T04:24:41Z"
  },
  "6291106897791": {
   "name": "Turkey Breakfast Sausage",
@@ -11653,7 +11669,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T04:22:55Z"
+  "checked_at": "2027-01-02T04:24:44Z"
  },
  "8410128777425": {
   "name": "Batido de chocolate sin lactosa",
@@ -11685,7 +11701,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:22:58Z"
+  "checked_at": "2027-01-02T04:24:47Z"
  },
  "8410280210051": {
   "name": "Zumo melocotón",
@@ -11709,7 +11725,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T04:23:01Z"
+  "checked_at": "2027-01-02T04:24:51Z"
  },
  "8410707175574": {
   "name": "Disfruta sin azúcar",
@@ -14631,6 +14647,14 @@
   "has_ingredients": false,
   "checked_at": "2026-12-29T22:12:57Z"
  },
+ "9378778629572": {
+  "name": "slim noodles",
+  "brand": "eat water",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T04:24:54Z"
+ },
  "9400550646276": {
   "name": "Pascall Family Pack Sweets Fruit Bursts",
   "brand": "Pascall",
@@ -14789,7 +14813,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T04:23:05Z"
+  "checked_at": "2027-01-02T04:24:57Z"
  },
  "96342481476673": {
   "name": "Jason's Deli, Three Bean Salad, For Salad Bar",
