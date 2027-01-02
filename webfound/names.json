@@ -2535,6 +2535,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-27T07:35:11Z"
  },
+ "0096619307531": {
+  "name": "Organic Quinoa",
+  "brand": "Costco, Kirkland Signature",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T07:34:00Z"
+ },
  "0096757001216": {
   "name": "Panela Touma Village Cheese",
   "brand": "Karoun Dairies",
@@ -6487,6 +6495,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T13:44:55Z"
  },
+ "3518161001370": {
+  "name": "Réglisses",
+  "brand": "Bon & Best",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T07:34:03Z"
+ },
  "3564884027715": {
   "name": "Café moulu saveur Noisette",
   "brand": "LE TEMPS DES CERISES",
@@ -9510,6 +9526,14 @@
   "in_obf": false,
   "has_ingredients": false,
   "checked_at": "2026-12-28T06:30:32Z"
+ },
+ "5410063041615": {
+  "name": "Hazelicious bars",
+  "brand": "Céréal",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T07:34:06Z"
  },
  "5410188037272": {
   "name": "Pepsi Max Zero Caffeine",
