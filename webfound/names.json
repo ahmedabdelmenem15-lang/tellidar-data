@@ -6295,6 +6295,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-28T11:25:05Z"
  },
+ "3067140040003": {
+  "name": "Chicorée soluble",
+  "brand": "Leroux",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T02:25:02Z"
+ },
  "3067163651286": {
   "name": "Foie gras de canard entier du sud ouest",
   "brand": "Terres Paysannes",
