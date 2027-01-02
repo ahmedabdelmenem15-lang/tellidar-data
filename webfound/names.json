@@ -885,7 +885,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T10:10:23Z"
+  "checked_at": "2027-01-02T10:11:29Z"
  },
  "0036933000336": {
   "name": "Tea Cake, Dark Chocolate",
@@ -909,7 +909,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:26Z"
+  "checked_at": "2027-01-02T10:11:32Z"
  },
  "0038000136016": {
   "name": "Original",
@@ -1277,7 +1277,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T10:10:29Z"
+  "checked_at": "2027-01-02T10:11:35Z"
  },
  "0051600002505": {
   "name": "Lea & Perrins Worcestershire Sauce",
@@ -1637,7 +1637,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:32Z"
+  "checked_at": "2027-01-02T10:11:37Z"
  },
  "0063100297480": {
   "name": "Chicken Bologna",
@@ -1845,7 +1845,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:34Z"
+  "checked_at": "2027-01-02T10:11:40Z"
  },
  "0070074678467": {
   "name": "Pedialyte Sport",
@@ -1853,7 +1853,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T10:10:37Z"
+  "checked_at": "2027-01-02T10:11:43Z"
  },
  "0070074680682": {
   "name": "Similac 360 Total Care",
@@ -1861,7 +1861,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T10:10:40Z"
+  "checked_at": "2027-01-02T10:11:46Z"
  },
  "0070074680712": {
   "name": "Similac 360 Total Care Sensitive",
@@ -1869,7 +1869,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T10:10:43Z"
+  "checked_at": "2027-01-02T10:11:49Z"
  },
  "0070074681764": {
   "name": "Glucerna protein smart Chocolate",
@@ -2141,7 +2141,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:46Z"
+  "checked_at": "2027-01-02T10:11:51Z"
  },
  "0075013222114": {
   "name": "Kefalotyri",
@@ -2652,8 +2652,8 @@
   "brand": "Buldak",
   "in_off": true,
   "in_obf": false,
-  "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:49Z"
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T10:11:54Z"
  },
  "0192699002042": {
   "name": "Buldak Original Ramen Big Bowl",
@@ -2997,7 +2997,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:52Z"
+  "checked_at": "2027-01-02T10:11:57Z"
  },
  "0613310983620": {
   "name": "Sweet bbq beef jerky halal",
@@ -3189,7 +3189,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:55Z"
+  "checked_at": "2027-01-02T10:12:00Z"
  },
  "0634052674874": {
   "name": "Chicken Patty",
@@ -3373,7 +3373,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:10:58Z"
+  "checked_at": "2027-01-02T10:12:03Z"
  },
  "0655471999225": {
   "name": "Ground Beef Burgers",
@@ -4109,7 +4109,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:00Z"
+  "checked_at": "2027-01-02T10:12:05Z"
  },
  "0764227205166": {
   "name": "Jalapeno Garlic Beef Jerky",
@@ -4269,7 +4269,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:03Z"
+  "checked_at": "2027-01-02T10:12:08Z"
  },
  "0791241396747": {
   "name": "Beef Breakfast Slices",
@@ -4309,7 +4309,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:06Z"
+  "checked_at": "2027-01-02T10:12:11Z"
  },
  "0794376100456": {
   "name": "Crushed Turmeric",
@@ -4501,7 +4501,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:09Z"
+  "checked_at": "2027-01-02T10:12:14Z"
  },
  "0810059620223": {
   "name": "Tempura Veggie Crisps",
@@ -4685,7 +4685,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:12Z"
+  "checked_at": "2027-01-02T10:12:16Z"
  },
  "0810975020886": {
   "name": "Chocolates Valor",
@@ -4757,7 +4757,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:15Z"
+  "checked_at": "2027-01-02T10:12:19Z"
  },
  "0818745007471": {
   "name": "Butter Chicken Mac & Cheese",
@@ -4765,7 +4765,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:17Z"
+  "checked_at": "2027-01-02T10:12:22Z"
  },
  "0818972023022": {
   "name": "Coconut water",
@@ -4789,7 +4789,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:20Z"
+  "checked_at": "2027-01-02T10:12:24Z"
  },
  "0819941020516": {
   "name": "Halal Turkey Patties",
@@ -4893,7 +4893,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": true,
-  "checked_at": "2026-12-26T10:11:23Z"
+  "checked_at": "2027-01-02T10:12:27Z"
  },
  "0840392300070": {
   "name": "Buffalo Pretzel Chips",
@@ -4989,7 +4989,7 @@
   "in_off": true,
   "in_obf": false,
   "has_ingredients": false,
-  "checked_at": "2026-12-26T10:11:26Z"
+  "checked_at": "2027-01-02T10:12:30Z"
  },
  "0850006687008": {
   "name": "Christmas Sequins",
@@ -6582,6 +6582,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-31T01:40:09Z"
+ },
+ "3700221101513": {
+  "name": "Methode minceur",
+  "brand": "Téléshopping",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T10:12:32Z"
  },
  "3700961301891": {
   "name": "Sauce ketchup",
@@ -12974,6 +12982,14 @@
   "in_obf": false,
   "has_ingredients": true,
   "checked_at": "2026-12-29T11:27:22Z"
+ },
+ "8908000106109": {
+  "name": "Tamarind Concentrate",
+  "brand": "Indira's Taste And Goodness",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T10:12:35Z"
  },
  "8908000738270": {
   "name": "Meriba",
