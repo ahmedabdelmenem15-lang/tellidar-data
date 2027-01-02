@@ -6543,6 +6543,14 @@
   "has_ingredients": true,
   "checked_at": "2026-12-31T01:40:09Z"
  },
+ "3700961301891": {
+  "name": "Sauce ketchup",
+  "brand": "Le Comptoir de Mathilde",
+  "in_off": true,
+  "in_obf": false,
+  "has_ingredients": true,
+  "checked_at": "2027-01-02T01:37:38Z"
+ },
  "3760029943562": {
   "name": "Crème de caramel au sel de Guérande",
   "brand": "Dame Cerise",
